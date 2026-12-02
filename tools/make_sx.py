@@ -310,6 +310,15 @@ src=[["BMWE – Beteiligte deutsche Unternehmen am IPCEI AST (Stand 30.06.2026, 
 TYPES=[dict(t) for t in pilot['types']]+[{"id":"media","cs":"Podcast / video","en":"Podcast / video","de":"Podcast / Video"},{"id":"finance","cs":"Finanční výsledky","en":"Financial results","de":"Finanzergebnisse"}]
 SRCK=[dict(x) for x in pilot['sourcesKinds']]+[{"id":"fair","cs":"Veletrh / konference","en":"Trade fair / conference","de":"Messe / Konferenz"},{"id":"youtube","cs":"YouTube kanál firmy","en":"Company YouTube channel","de":"YouTube-Kanal des Unternehmens"},{"id":"chippening","cs":"Podcast What's Chippening (Silicon Saxony)","en":"What's Chippening podcast (Silicon Saxony)","de":"Podcast What's Chippening (Silicon Saxony)"}]
 for x in SRCK: x.setdefault("de",{"linkedin":"LinkedIn-Unternehmensseite","web":"Unternehmenswebsite","press":"Presse / Medien","member":"vom Unternehmen gemeldet","cnsc":"CNSC-Kanäle"}.get(x["id"],x["en"]))
+# --- economics block (data/economics_sx.json, built by the CNSC research pipeline; Bavaria format: legal/emp_by/emp_g/rev as {cs,de,en}, rel, CZ-only source note) ---
+ECOF='data/economics_sx.json'
+if os.path.exists(ECOF):
+    ECO=json.load(open(ECOF,encoding='utf-8')); _n=0
+    for m in members:
+        e=ECO.get(m['id'])
+        if e: m['eco']=e; _n+=1
+    print('economics attached',_n,'of',len(members))
+    src.append(["Ekonomické údaje: veřejné zdroje (profily členů Silicon Saxony – velikostní pásma, výroční zprávy, firemní weby, rejstříky, tiskové zprávy; rešerše CNSC) / Wirtschaftsdaten: öffentliche Quellen (Silicon-Saxony-Mitgliederprofile – Größenklassen, Geschäftsberichte, Unternehmenswebsites, Register, Pressemitteilungen; CNSC-Recherche)","https://silicon-saxony.de/mitglieder/"])
 d={"meta":meta,"segments":SEG,"rings":pilot['rings'],"types":TYPES,"sourcesKinds":SRCK,"members":members,"centres":[],"news":N,"events":EV,"sources":src}
 json.dump(d,open('data/radar_sx.json','w'),ensure_ascii=False)
 print('members',len(members),cnt.most_common(),'news',len(N),'events',len(EV))

@@ -3621,18 +3621,23 @@
 },
 "accretech-europe-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Mnichov, založena 1989) · Tokyo Seimitsu Co., Ltd., Tokio (TSE 7729) – 100% dceřiná společnost; pobočky Itálie, Francie, UK, Maďarsko, Turecko",
+"de": "GmbH (München, gegründet 1989) · Tokyo Seimitsu Co., Ltd., Tokio (TSE 7729) – 100% Tochtergesellschaft; Niederlassungen Italien, Frankreich, UK, Ungarn, Turecko",
+"en": "GmbH (Munich, founded 1989) · Tokyo Seimitsu Co., Ltd., Tokyo (TSE 7729) – 100% subsidiary; branches Italy, France, UK, Hungary, Turecko"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "přes 3 000 (skupina Tokyo Seimitsu, profil Silicon Saxony)",
+"de": "über 3 000 (Konzern Tokyo Seimitsu, Profil Silicon Saxony)",
+"en": "over 3 000 (group Tokyo Seimitsu, profile Silicon Saxony)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/accretech-europe-gmbh/ (2025)"
+"rev": {
+"cs": "cca 167 mld. JPY (skupina, FY do 31. 3. 2026, agregátor, neověřeno)",
+"de": "ca. 167 Mrd. JPY (Konzern, GJ bis 31. 3. 2026, Aggregator, unbestätigt)",
+"en": "approx. 167 billion JPY (group, FY until 31. 3. 2026, aggregator, unverified)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Počet zaměstnanců skupiny z vlastního textu v profilu Silicon Saxony; obrat skupiny jen z agregátoru (neověřeno), konsolidované výkazy na accretech.com; vlastní čísla evropské společnosti nezveřejněna; sídlo Mnichov. Zdroj: https://silicon-saxony.de/mitglieder/accretech-europe-gmbh/ (2025)"
 },
 "actemium-controlmatic-mitte-gmbh": {
 "legal": {
@@ -3711,18 +3716,18 @@
 },
 "afpro-filters-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Bönen, Severní Porýní-Vestfálsko) · AFPRO Filters B.V., Alkmaar (Nizozemsko, založena 1979) – součást Filtration Group, kterou převzala Parker Hannifin",
+"de": "GmbH (Bönen, Nordrhein-Westfalen) · AFPRO Filters B.V., Alkmaar (Niederlande, gegründet 1979) – Teil von Filtration Group, kterou übernahm Parker Hannifin",
+"en": "GmbH (Bönen, North Rhine-Westphalia) · AFPRO Filters B.V., Alkmaar (Netherlands, founded 1979) – part of Filtration Group, kterou acquired Parker Hannifin"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 160 (skupina AFPRO, agregátor, neověřeno); AFPRO Filters B.V. 38 (výkaz dle agregátoru, neověřeno)",
+"de": "ca. 160 (Konzern AFPRO, Aggregator, unbestätigt); AFPRO Filters B.V. 38 (Angabe laut Aggregator, unbestätigt)",
+"en": "approx. 160 (group AFPRO, aggregator, unverified); AFPRO Filters B.V. 38 (figure per aggregator, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/afpro-filters-gmbh-2/ (2025)"
+"note": "Vlastnictví z firemního webu (zpráva o převzetí Filtration Group společností Parker Hannifin); počty zaměstnanců jen z agregátorů (neověřeno); obrat nezveřejněn; sídlo mimo Sasko. Zdroj: https://www.afprofilters.com/?p=281 (2025)"
 },
 "agc-electronics-america-german-office": {
 "emp_g": {
@@ -3826,39 +3831,49 @@
 },
 "amo-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "gemeinnützige GmbH (nezisková výzkumná společnost, Cáchy, založena 1993 s podporou spolkové země NRW) · nezisková organizace",
+"de": "gemeinnützige GmbH (gemeinnützige Forschungsgesellschaft, Aachen, gegründet 1993 mit Unterstützung des Landes NRW) · gemeinnützige Organisation",
+"en": "gemeinnützige GmbH (non-profit research company, Aachen, founded 1993 with support from the state of NRW) · non-profit organisation"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "30 (profil v adresáři IVAM, rok neuveden); 51–200 (pásmo, firemní profil)",
+"de": "30 (Profil im IVAM-Verzeichnis, Jahr nicht angegeben); 51–200 (Größenklasse, Firmenprofil)",
+"en": "30 (profile in the IVAM directory, year not stated); 51–200 (size class, company profile)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/amo-gmbh-2/ (2025)"
+"rev": {
+"cs": "3,5 mil. EUR (profil v adresáři IVAM, rok neuveden)",
+"de": "3,5 Mio. EUR (Profil im IVAM-Verzeichnis, Jahr nicht angegeben)",
+"en": "3.5 million EUR (profile in the IVAM directory, year not stated)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Údaje z členského profilu v adresáři IVAM (vlastní údaj organizace, bez roku); sídlo Cáchy, mimo Sasko. Zdroj: https://www.ivam.de/members/amo_gmbh?lang=en (neuveden)"
 },
 "ams-sensors-germany-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Jena, Durynsko) · ams-OSRAM AG, Premstätten (Rakousko) / Mnichov (SIX: AMS)",
+"de": "GmbH (Jena, Thüringen) · ams-OSRAM AG, Premstätten (Österreich) / München (SIX: AMS)",
+"en": "GmbH (Jena, Thuringia) · ams-OSRAM AG, Premstätten (Austria) / Munich (SIX: AMS)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 18 500 (skupina ams OSRAM, 2025); z toho cca 7 500 v Evropě",
+"de": "ca. 18 500 (Konzern ams OSRAM, 2025); davon ca. 7 500 in Europa",
+"en": "approx. 18 500 (group ams OSRAM, 2025); of which approx. 7 500 in Europe"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/ams-sensors-germany-gmbh-2/ (2025)"
+"rev": {
+"cs": "3 323 mil. EUR (skupina ams OSRAM, 2025)",
+"de": "3 323 Mio. EUR (Konzern ams OSRAM, 2025)",
+"en": "3 323 million EUR (group ams OSRAM, 2025)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Údaje skupiny z ad-hoc zprávy k výroční zprávě 2025 (20. 3. 2026) a výsledků Q4/2025; počet zaměstnanců v Jeně nezveřejněn; program Simplify (2026) se dotkne cca 2 000 míst. Zdroj: https://www.ots.at/presseaussendung/EQS_20260320_EQS0002/eqs-adhoc-ams-osram-ag-ams-osram-published-its-2025-annual-report (2025)"
 },
 "anlagenbau-austria-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (FN 525533v, sídlo Tamsweg, založena 2020; provozy Völkermarkt, Wals-Siezenheim, Graz) · soukromá rakouská společnost",
+"de": "GmbH (FN 525533v, Sitz Tamsweg, gegründet 2020; Betriebe Völkermarkt, Wals-Siezenheim, Graz) · private österreichische Gesellschaft",
+"en": "GmbH (FN 525533v, HQ Tamsweg, founded 2020; sites Völkermarkt, Wals-Siezenheim, Graz) · private Austrian company"
 },
 "emp_g": {
 "cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
@@ -3867,7 +3882,7 @@
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/anlagenbau-austria-gmbh-2/ (2025)"
+"note": "Nový provoz ve Völkermarktu za 9 mil. EUR (regionální tisk); počet zaměstnanců a obrat v použitých zdrojích neuvedeny; sídlo mimo Sasko. Zdroj: https://www.meinbezirk.at/voelkermarkt/c-wirtschaft/anlagenbau-austria-investiert-neun-millionen-euro-in-neuen-standort_a8750733 (2025)"
 },
 "arcadis": {
 "emp_g": {
@@ -3941,33 +3956,43 @@
 },
 "asys-automatic-systems-gmbh-co-kg": {
 "legal": {
-"cs": "GmbH & Co. KG",
-"de": "GmbH & Co. KG",
-"en": "GmbH & Co. KG"
+"cs": "GmbH & Co. KG (Dornstadt u Ulmu, Bádensko-Württembersko); holdingem skupiny je ASYS Automatisierungssysteme GmbH · soukromě vlastněná skupina ASYS Group (založena 1992)",
+"de": "GmbH & Co. KG (Dornstadt bei Ulmu, Baden-Württemberg); holdingem des Konzerns je ASYS Automatisierungssysteme GmbH · in Privatbesitz Konzern ASYS Group (gegründet 1992)",
+"en": "GmbH & Co. KG (Dornstadt near Ulmu, Baden-Württemberg); holdingem of the group je ASYS Automatisierungssysteme GmbH · privately owned group ASYS Group (founded 1992)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "1 001–5 000 (pásmo, profil zaměstnavatele StepStone); cca 1 250 (adresář ENF Solar, neověřeno)",
+"de": "1 001–5 000 (Größenklasse, Arbeitgeberprofil StepStone); ca. 1 250 (Verzeichnis ENF Solar, unbestätigt)",
+"en": "1 001–5 000 (size class, employer profile StepStone); approx. 1 250 (ENF Solar directory, unverified)"
+},
+"rev": {
+"cs": "203,6 mil. EUR (skupina, FY 2023, agregátor Craft, neověřeno)",
+"de": "203,6 Mio. EUR (Konzern, GJ 2023, Aggregator Craft, unbestätigt)",
+"en": "203.6 million EUR (group, FY 2023, aggregator Craft, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/asys-automatic-systems-gmbh-co-kg-2/ (2025)"
+"note": "Skupina ASYS (automatizace pro elektroniku, energetiku a life science; dceřiné společnosti EKRA, ASYS Tecton, ASYS Prozess- und Reinraumtechnik, ASYS Assembly Solutions); tržby jen z agregátoru, počet zaměstnanců jen pásmo; sídlo Dornstadt, mimo Sasko. Zdroj: https://craft.co/asys-group (2023)"
 },
 "atp-planungs-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "Planungs GmbH; holdingem skupiny je ATP Planungs- und Beteiligungs AG (Innsbruck, FN 186368x) · soukromě vlastněná skupina (partnerská struktura ATP)",
+"de": "Planungs GmbH; holdingem des Konzerns je ATP Planungs- und Beteiligungs AG (Innsbruck, FN 186368x) · in Privatbesitz Konzern (Partnerstruktur ATP)",
+"en": "Planungs GmbH; holdingem of the group je ATP Planungs- und Beteiligungs AG (Innsbruck, FN 186368x) · privately owned group (ATP partner structure)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "přes 1 500 (skupina ATP architekten ingenieure, 14 evropských poboček, údaj WKO 2026)",
+"de": "über 1 500 (Konzern ATP architekten ingenieure, 14 europäische Standorte, Angabe WKO 2026)",
+"en": "over 1 500 (group ATP architekten ingenieure, 14 European offices, figure WKO 2026)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/atp-planungs-gmbh-3/ (2025)"
+"rev": {
+"cs": "156 mil. EUR (skupina, profil ingenieur.de, rok neuveden, neověřeno)",
+"de": "156 Mio. EUR (Konzern, Profil ingenieur.de, Jahr nicht angegeben, unbestätigt)",
+"en": "156 million EUR (group, profile ingenieur.de, year not stated, unverified)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Integrální plánování s BIM (architektura + inženýring); zaměstnanci skupiny z profilu WKO (říjen 2026), tržby jen z agregátoru; pobočky v Innsbrucku, Vídni, Mnichově, Frankfurtu, Norimberku, Berlíně, Hamburku, Karlsruhe, Cáchách, Curychu a dalších; sídlo Innsbruck, mimo Sasko. Zdroj: https://www.wko.at/security-defence-aviation-technology-austria/atp-architekten-ingenieure (2026)"
 },
 "att-systems-gmbh": {
 "legal": {
@@ -4046,18 +4071,23 @@
 },
 "beneq-oy": {
 "legal": {
-"cs": "Oy (Finsko)",
-"de": "Oy (Finnland)",
-"en": "Oy (Finland)"
+"cs": "Oy (Espoo, Finsko; Y-tunnus 3229720-8) · soukromá společnost (investoři vč. Rusnano, Via Venture Partners)",
+"de": "Oy (Espoo, Finnland; Y-tunnus 3229720-8) · Privatgesellschaft (Investoren inkl. Rusnano, Via Venture Partners)",
+"en": "Oy (Espoo, Finland; Y-tunnus 3229720-8) · private company (investors incl. Rusnano, Via Venture Partners)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "143 (Beneq Oy, 2024, rejstříkový profil Asiakastieto); 100–250 (pásmo, Business Finland)",
+"de": "143 (Beneq Oy, 2024, Registerprofil Asiakastieto); 100–250 (Größenklasse, Business Finland)",
+"en": "143 (Beneq Oy, 2024, registry profile Asiakastieto); 100–250 (size class, Business Finland)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/beneq-oy-2/ (2025)"
+"rev": {
+"cs": "45,8 mil. EUR (Beneq Oy, 2024, Asiakastieto; provozní ztráta −1,6 mil. EUR)",
+"de": "45,8 Mio. EUR (Beneq Oy, 2024, Asiakastieto; Betriebsverlust −1,6 Mio. EUR)",
+"en": "45.8 million EUR (Beneq Oy, 2024, Asiakastieto; operating loss −1.6 million EUR)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Zařízení pro atomární vrstvení (ALD) pro polovodiče, optiku a funkční povlaky; údaje za rok 2024 z finského rejstříkového profilu; sídlo Espoo, mimo Sasko. Zdroj: https://www.asiakastieto.fi/yritykset/fi/beneq-oy/32297208/paattajat (2024)"
 },
 "bibus-gmbh": {
 "legal": {
@@ -4107,8 +4137,8 @@
 "bosch-rexroth-ag": {
 "legal": {
 "cs": "AG (akciová společnost) · 100% dcera Robert Bosch GmbH (Bosch Group, ~413 000 zaměstnanců celosvětově k 31. 12. 2025)",
-"de": "AG (Aktiengesellschaft) · 100% Tochter Robert Bosch GmbH (Bosch Group, ~413 000 Beschäftigte weltweit zu 31. 12. 2025)",
-"en": "AG (stock corporation) · 100% subsidiary Robert Bosch GmbH (Bosch Group, ~413 000 employees worldwide to 31. 12. 2025)"
+"de": "AG (Aktiengesellschaft) · 100% Tochter Robert Bosch GmbH (Bosch Group, ~413 000 Beschäftigte weltweit zum 31. 12. 2025)",
+"en": "AG (stock corporation) · 100% subsidiary Robert Bosch GmbH (Bosch Group, ~413 000 employees worldwide as at 31 Dec 2025)"
 },
 "emp_g": {
 "cs": "~31 900 (Bosch Rexroth celosvětově, konec 2025); ~13 200 v Německu",
@@ -4126,18 +4156,23 @@
 },
 "bosch-sensortec-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Reutlingen, Bádensko-Württembersko) · 100% dceřiná společnost Robert Bosch GmbH (Gerlingen)",
+"de": "GmbH (Reutlingen, Baden-Württemberg) · 100% Tochtergesellschaft Robert Bosch GmbH (Gerlingen)",
+"en": "GmbH (Reutlingen, Baden-Württemberg) · 100% subsidiary Robert Bosch GmbH (Gerlingen)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden (vlastní údaj Bosch Sensortec nezveřejněn); skupina Bosch v Reutlingenu cca 10 000 (2025)",
+"de": "neuveden (eigene Angabe Bosch Sensortec nicht veröffentlicht); Konzern Bosch in Reutlingenu ca. 10 000 (2025)",
+"en": "neuveden (own figure Bosch Sensortec not published); group Bosch in Reutlingenu approx. 10 000 (2025)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/bosch-sensortec-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno (dceřiná společnost nezveřejňuje samostatně); 2024 dodala přes 1 mld. MEMS senzorů",
+"de": "neuvedeno (Tochtergesellschaft weist nicht separat aus); 2024 über 1 Mrd. MEMS-Sensoren ausgeliefert",
+"en": "neuvedeno (subsidiary does not report separately); over 1 billion MEMS sensors shipped in 2024"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "MEMS senzory pro spotřební elektroniku (založena 2005); vlastní ekonomická čísla nezveřejňuje, údaj o 1 mld. dodaných MEMS senzorů (2024) z profilu BCC Research; počet zaměstnanců Bosch v Reutlingenu podle Stuttgarter Zeitung (2025); sídlo Reutlingen, mimo Sasko. Zdroj: https://www.bccresearch.com/company-index/profile/bosch-sensortec-gmbh (2024)"
 },
 "brandenburg-university-of-technology-cot": {
 "legal": {
@@ -4191,18 +4226,23 @@
 },
 "buhler-alzenau-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Alzenau, Bavorsko; do 2015 Leybold Optics GmbH) · Bühler Holding AG, Uzwil (Švýcarsko), rodinná skupina",
+"de": "GmbH (Alzenau, Bayern; bis 2015 Leybold Optics GmbH) · Bühler Holding AG, Uzwil (Schweiz), Familienunternehmensgruppe",
+"en": "GmbH (Alzenau, Bavaria; until 2015 Leybold Optics GmbH) · Bühler Holding AG, Uzwil (Switzerland), family-owned group"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "více než 240 v Alzenau (po přesunu divizí z Viernheimu, tisková zpráva Bühler); skupina Bühler přes 13 000",
+"de": "mehr als 240 in Alzenau (nach Verlagerung der Geschäftsbereiche aus Viernheim, Pressemitteilung Bühler); Konzern Bühler über 13 000",
+"en": "more than 240 in Alzenau (after relocation of the divisions from Viernheim, press release Bühler); group Bühler over 13 000"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/buehler-alzenau-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Bühler: příjem zakázek 2,7 mld. CHF (2025, výroční zpráva)",
+"de": "nicht separat ausgewiesen; Konzern Bühler: Auftragseingang 2,7 Mrd. CHF (2025, Geschäftsbericht)",
+"en": "not reported separately; group Bühler: order intake 2.7 billion CHF (2025, annual report)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Vakuové tenkovrstvé povlakovací systémy (Bühler Leybold Optics; cca 100 strojů ročně); zaměstnanci v Alzenau z tiskové zprávy k logistickému centru (rok neuveden), skupinové údaje z výroční zprávy 2025; sídlo Alzenau, mimo Sasko. Zdroj: https://annualreport-origin65.buhlergroup.com/reports/en_25/home/economy/group-report.html (2025)"
 },
 "c-s-chlorgas-gmbh": {
 "legal": {
@@ -4246,33 +4286,38 @@
 },
 "camline-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Petershausen u Mnichova; HRB 88821 Mnichov, založena 1989); mateřská Elisa camLine Holding GmbH · Elisa IndustrIQ / Elisa Oyj, Helsinky (od ledna 2021)",
+"de": "GmbH (Petershausen bei München; HRB 88821 München, gegründet 1989); Muttergesellschaft Elisa camLine Holding GmbH · Elisa IndustrIQ / Elisa Oyj, Helsinky (seit ledna 2021)",
+"en": "GmbH (Petershausen near Munich; HRB 88821 Munich, founded 1989); parent company Elisa camLine Holding GmbH · Elisa IndustrIQ / Elisa Oyj, Helsinky (since ledna 2021)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden (vlastní údaj nezveřejněn); přes 1 200 zákazníků v 50 zemích (vlastní údaj)",
+"de": "neuveden (eigene Angabe nicht veröffentlicht); über 1 200 Kunden in 50 Ländern (eigene Angabe)",
+"en": "neuveden (own figure not published); over 1.200 customers in 50 countries (own figure)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/camline-gmbh-2/ (2025)"
+"note": "Software pro výrobu (MES, SPC, LineWorks) – obchodní jednotka Elisa IndustrIQ; vlastní ekonomická čísla nezveřejňuje, pobočka v Drážďanech; sídlo Petershausen (Bavorsko), mimo Sasko. Zdroj: https://www.cbinsights.com/company/camline (neuveden)"
 },
 "carten-controls-ltd": {
 "legal": {
-"cs": "Ltd.",
-"de": "Ltd.",
-"en": "Ltd."
+"cs": "Limited (Waterford, Irsko; založena 1981) · soukromá společnost (skupina Carten s výrobou ve Waterfordu a v Connecticutu, USA)",
+"de": "Limited (Waterford, Irland; gegründet 1981) · Privatgesellschaft (Konzern Carten mit Fertigung in Waterford und Connecticut, USA)",
+"en": "Limited (Waterford, Ireland; founded 1981) · private company (group Carten with production in Waterford and Connecticut, USA)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 95–201 (agregátory, rozporné, neověřeno); pásmo 51–100 (agregátor)",
+"de": "ca. 95–201 (Aggregatoren, widersprüchlich, unbestätigt); Größenklasse 51–100 (Aggregator)",
+"en": "approx. 95–201 (aggregators, inconsistent, unverified); size class 51–100 (aggregator)"
+},
+"rev": {
+"cs": "cca 20 mil. USD (agregátor, rok neuveden, neověřeno)",
+"de": "ca. 20 Mio. USD (Aggregator, Jahr nicht angegeben, unbestätigt)",
+"en": "approx. 20 million USD (aggregator, year not stated, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/carten-controls-ltd-2/ (2025)"
+"note": "Ventily a komponenty pro ultračisté rozvody plynů a kapalin; údaje jen z agregátorů s rozpornými čísly; sídlo Waterford, mimo Sasko. Zdroj: https://bebee.com/ie/companies/carten-controls (neuveden)"
 },
 "ce-mat-gmbh": {
 "legal": {
@@ -4396,33 +4441,33 @@
 },
 "cosmic-services-germany-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (dříve RoodMicrotec GmbH; sídlo Stuttgart podle adresáře SEMI, laboratoř v Drážďanech) · skupina Cosmic (podle členského profilu SEMI)",
+"de": "GmbH (früher RoodMicrotec GmbH; Sitz Stuttgart laut Verzeichnis SEMI, Labor in Dresden) · Konzern Cosmic (laut Mitglieds- Profil SEMI)",
+"en": "GmbH (formerly RoodMicrotec GmbH; HQ Stuttgart per directory SEMI, laboratory in Dresden) · group Cosmic (per member profile SEMI)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/roodmicrotec-gmbh-2/ (2025)"
+"note": "Testovací a kvalifikační služby pro mikroelektroniku a optoelektroniku (přes 55 let historie, dříve RoodMicrotec); žádný veřejný údaj o počtu zaměstnanců ani obratu; sídlo Stuttgart, mimo Sasko. Zdroj: https://www.semi.org/en/resources/member-directory/cosmic-services-germany-gmbh (neuveden)"
 },
 "crc-clean-room-consulting-gmbh-gesellsch": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Freiburg im Breisgau, HRB 3886; založena 1983; pobočky Drážďany, Augsburg, Řezno, od 2026 Saarlouis) · soukromá společnost",
+"de": "GmbH (Freiburg im Breisgau, HRB 3886; gegründet 1983; Niederlassungen Dresden, Augsburg, Regensburg, seit 2026 Saarlouis) · Privatgesellschaft",
+"en": "GmbH (Freiburg im Breisgau, HRB 3886; founded 1983; branches Dresden, Augsburg, Regensburg, since 2026 Saarlouis) · private company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "100–200 (pásmo, profil zaměstnavatele, neověřeno)",
+"de": "100–200 (Größenklasse, Arbeitgeberprofil, unbestätigt)",
+"en": "100–200 (size class, employer profile, unverified)"
+},
+"rev": {
+"cs": "5–<10 mil. EUR (pásmo, profil v databázi Bayern International, rok neuveden)",
+"de": "5–<10 Mio. EUR (Größenklasse, Profil in der Datenbank Bayern International, Jahr nicht angegeben)",
+"en": "5–<10 million EUR (size class, profile in the Bayern International database, year not stated)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/crc-clean-room-consulting-gmbh-gesellschaft-fuer-reinraumtechnik-2/ (2025)"
+"note": "Plánování čistých prostor, laboratoří a wafer-fabů (TGA, reinstmedia, generální plánování); jen pásmové údaje; sídlo Freiburg, mimo Sasko. Zdroj: https://www.bayern-international.de/en/company-database/company-details/crc-clean-room-consulting-gmbh-6918 (neuveden)"
 },
 "crest-technology": {
 "emp_g": {
@@ -4451,48 +4496,48 @@
 },
 "cs-clean-solutions-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (Ismaning u Mnichova); sesterská CS CLEAN SYSTEMS AG · soukromá společnost (CS Clean Systems)",
+"de": "GmbH (Ismaning bei München); Schwester- CS CLEAN SYSTEMS AG · Privatgesellschaft (CS Clean Systems)",
+"en": "GmbH (Ismaning near Munich); sister CS CLEAN SYSTEMS AG · private company (CS Clean Systems)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/cs-clean-solutions-ag-2/ (2025)"
+"note": "Systémy čištění odpadních plynů (abatement) pro polovodičovou a optoelektronickou výrobu; rejstříkový profil uvádí jen kategorii „střední podnik“ a bilanční sumu cca 30 mil. EUR (rok neuveden, neověřeno); sídlo Ismaning, mimo Sasko. Zdroj: https://implisense.com/en/companies/cs-clean-solutions-gmbh-ismaning-DE2VXSWR4G80 (neuveden)"
 },
 "cts-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Burgkirchen an der Alz, Bavorsko; HRB 16883 Traunstein; založena 2006) · soukromá společnost (skupina cts, 12 poboček ve 4 zemích)",
+"de": "GmbH (Burgkirchen an der Alz, Bayern; HRB 16883 Traunstein; gegründet 2006) · Privatgesellschaft (Konzern cts, 12 Niederlassungen in 4 Ländern)",
+"en": "GmbH (Burgkirchen an der Alz, Bavaria; HRB 16883 Traunstein; founded 2006) · private company (group cts, 12 branches in 4 countries)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "více než 350 (skupina cts, vlastní údaj v profilu Silicon Saxony a rozhovor Wirtschaftsforum, rok neuveden)",
+"de": "mehr als 350 (Konzern cts, eigene Angabe im Silicon-Saxony-Profil und Interview Wirtschaftsforum, Jahr nicht angegeben)",
+"en": "more than 350 (group cts, own figure in the Silicon Saxony profile and interview Wirtschaftsforum, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/cts-gmbh/ (2025)"
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Procesní a výrobní automatizace, rozvaděče, software pro sběr dat (slogan more.than.automation), pro polovodiče např. autobagging tool pro FOSB; obrat nezveřejněn; pozor: web v kmenových datech (cts-umweltsimulation.de) patří jiné firmě CTS Clima Temperatur Systeme GmbH z Hechingenu – správný web www.group-cts.de; sídlo Burgkirchen, mimo Sasko. Zdroj: https://silicon-saxony.de/mitglieder/cts-gmbh-business-unit-fa (neuveden)"
 },
 "daikin-chemical-europe-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Düsseldorf, HRB 28249; založena 1992; evropská centrála chemické divize Daikin) · 100% dceřiná společnost DAIKIN INDUSTRIES Ltd., Ósaka (Japonsko)",
+"de": "GmbH (Düsseldorf, HRB 28249; gegründet 1992; europäische Zentrale der Chemiesparte Daikin) · 100% Tochtergesellschaft DAIKIN INDUSTRIES Ltd., Ósaka (Japan)",
+"en": "GmbH (Düsseldorf, HRB 28249; founded 1992; European headquarters of the Daikin chemicals division) · 100% subsidiary DAIKIN INDUSTRIES Ltd., Ósaka (Japan)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "137 v průměru (Daikin Chemical Europe GmbH, FY 2024/25, výroční zpráva); předchozí rok 127",
+"de": "137 im Durchschnitt (Daikin Chemical Europe GmbH, GJ 2024/25, Geschäftsbericht); Vorjahr 127",
+"en": "137 on average (Daikin Chemical Europe GmbH, FY 2024/25, annual report); previous year 127"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/daikin-chemical-europe-gmbh-2/ (2025)"
+"rev": {
+"cs": "385,3 mil. EUR (Daikin Chemical Europe GmbH, FY 1. 4. 2024 – 31. 3. 2025, výroční zpráva)",
+"de": "385,3 Mio. EUR (Daikin Chemical Europe GmbH, GJ 1. 4. 2024 – 31. 3. 2025, Geschäftsbericht)",
+"en": "385.3 million EUR (Daikin Chemical Europe GmbH, FY 1. 4. 2024 – 31. 3. 2025, annual report)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Distribuce fluorpolymerů a fluorchemikálií v Evropě; holding pro evropské výrobní závody Daikin Chemical (Francie, Frankfurt) a inovační centrum v Dortmundu; údaje z Offenlegungsexemplar výroční zprávy FY 2024/25 (Unternehmensregister, zveřejněno v Lobbyregistru); sídlo Düsseldorf, mimo Sasko. Zdroj: https://www.lobbyregister.bundestag.de/media/b5/0c/717040/201518759-Offenlegungsexemplar-mit-Bestaetigungsvermerk.pdf (2024/25)"
 },
 "demcon-germany-gmbh": {
 "legal": {
@@ -4511,18 +4556,18 @@
 },
 "derivados-del-fluor-s-a-u": {
 "legal": {
-"cs": "S.A.",
-"de": "S.A.",
-"en": "S.A."
+"cs": "S.A.U. (jednočlenná akciová společnost; závod Ontón, Castro Urdiales, Kantábrie; rejstřík Vizcaya; založena 1947) · Grupo Minersa (Minerales y Productos Derivados, S.A., Getxo) – 100 %",
+"de": "S.A.U. (Einpersonen-Aktiengesellschaft; Werk Ontón, Castro Urdiales, Kantabrien; Handelsregister Vizcaya; gegründet 1947) · Grupo Minersa (Minerales y Productos Derivados, S.A., Getxo) – 100 %",
+"en": "S.A.U. (single-shareholder stock corporation; Ontón plant, Castro Urdiales, Cantabria; Vizcaya commercial register; founded 1947) · Grupo Minersa (Minerales y Productos Derivados, S.A., Getxo) – 100 %"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "51–200 (pásmo, vlastní profil v adresáři chemeurope.com)",
+"de": "51–200 (Größenklasse, eigenes Profil im Verzeichnis chemeurope.com)",
+"en": "51–200 (size class, own profile in the chemeurope.com directory)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/derivados-del-fluor-s-a-u-2/ (2025)"
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Výrobce kyseliny fluorovodíkové (vč. elektronické čistoty) a anorganických fluorochemikálií; vlastnictví skupinou Minersa (těžba fluoritu ve Španělsku a JAR) podle vlastního profilu; agregátory uvádějí jen nekonzistentní odhady obratu; sídlo Kantábrie/Getxo, mimo Sasko. Zdroj: https://www.chemeurope.com/en/companies/18348/derivados-del-fluor-s-a-u.html (neuveden)"
 },
 "deutsche-gesellschaft-fur-materialkunde-": {
 "legal": {
@@ -4591,18 +4636,18 @@
 },
 "dream-chip-technologies-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Garbsen u Hannoveru; založena 1990 jako Sican, od 2010 management buy-out) · Tessolve Semiconductor (Indie) – akvizice oznámena v listopadu 2024",
+"de": "GmbH (Garbsen bei Hannoveru; gegründet 1990 als Sican, seit 2010 management buy-out) · Tessolve Semiconductor (Indie) – Übernahme angekündigt in listopadu 2024",
+"en": "GmbH (Garbsen near Hannoveru; founded 1990 as Sican, since 2010 management buy-out) · Tessolve Semiconductor (Indie) – acquisition announced in listopadu 2024"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "více než 120 inženýrů v Německu a Nizozemsku (vlastní profil v katalogu Design & Reuse, rok neuveden); 74 (agregátor, neověřeno)",
+"de": "mehr als 120 Ingenieure in Deutschland und den Niederlanden (eigenes Profil im Katalog Design & Reuse, Jahr nicht angegeben); 74 (Aggregator, unbestätigt)",
+"en": "more than 120 engineers in Germany and the Netherlands (own profile in the Design & Reuse catalogue, year not stated); 74 (aggregator, unverified)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/dream-chip-technologies-gmbh-2/ (2025)"
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Fabless návrh ASIC/SoC a embedded software (automotive vision); dříve vlastnili Infineon (2000) a Silicon Image (2006); obrat nezveřejněn; sídlo Garbsen (Dolní Sasko), mimo Sasko. Zdroj: https://design-reuse.com/sip/supplier/1052/dream-chip-technologies (neuveden)"
 },
 "edacentrum-e-v": {
 "legal": {
@@ -4636,18 +4681,23 @@
 },
 "edwards-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Feldkirchen u Mnichova, HRB 124685 Mnichov; kanceláře Drážďany, Jena, Feldkirchen) · Atlas Copco Group, Stockholm (NASDAQ Stockholm: ATCO) – divize Vacuum Technique (značka Edwards)",
+"de": "GmbH (Feldkirchen bei München, HRB 124685 München; Büros Dresden, Jena, Feldkirchen) · Atlas Copco Group, Stockholm (NASDAQ Stockholm: ATCO) – Sparte Vacuum Technique (Marke Edwards)",
+"en": "GmbH (Feldkirchen near Munich, HRB 124685 Munich; offices Dresden, Jena, Feldkirchen) · Atlas Copco Group, Stockholm (NASDAQ Stockholm: ATCO) – division Vacuum Technique (brand Edwards)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 5 000 (Edwards Vakuum, profil zaměstnavatele, rok neuveden); divize Vacuum Technique 12 571 (konec 2025)",
+"de": "ca. 5 000 (Edwards Vakuum, Arbeitgeberprofil, Jahr nicht angegeben); Sparte Vacuum Technique 12 571 (Ende 2025)",
+"en": "approx. 5 000 (Edwards Vakuum, employer profile, year not stated); division Vacuum Technique 12 571 (end of 2025)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/edwards-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; divize Atlas Copco Vacuum Technique 36,7 mld. SEK ≈ 3,3 mld. EUR (2025)",
+"de": "nicht separat ausgewiesen; Sparte Atlas Copco Vacuum Technique 36,7 Mrd. SEK ≈ 3,3 Mrd. EUR (2025)",
+"en": "not reported separately; division Atlas Copco Vacuum Technique 36.7 billion SEK ≈ 3.3 billion EUR (2025)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Vakuová technika a čištění odpadních plynů pro polovodičovou výrobu; divizní údaje z webu skupiny Atlas Copco (2025), počet zaměstnanců Edwards z profilu zaměstnavatele; německá pobočka v Drážďanech bez zveřejněného počtu zaměstnanců; sídlo Feldkirchen, mimo Sasko. Zdroj: https://www.atlascopcogroup.com/en/about-us/business-areas (2025)"
 },
 "electron-mec-srl": {
 "legal": {
@@ -4686,33 +4736,28 @@
 },
 "ep-roznov-a-s": {
 "legal": {
-"cs": "a.s.",
-"de": "a.s.",
-"en": "a.s."
+"cs": "a.s. (Rožnov pod Radhoštěm; IČO 45193631; založena 1992, dříve Elektroprojekta Rožnov); dceřiné EPIGON spol. s r.o. a PIPE SYSTEMS s.r.o. · ČEZ ESCO, a.s. (Skupina ČEZ) – akvizice 2021 (schválena ÚOHS)",
+"de": "a.s. (Rožnov pod Radhoštěm; IČO 45193631; gegründet 1992, früher Elektroprojekta Rožnov); Tochtergesellschaften EPIGON spol. s r.o. und PIPE SYSTEMS s.r.o. · ČEZ ESCO, a.s. (ČEZ-Gruppe) – Übernahme 2021 (genehmigt durch das ÚOHS)",
+"en": "a.s. (Rožnov pod Radhoštěm; IČO 45193631; founded 1992, formerly Elektroprojekta Rožnov); subsidiaries EPIGON spol. s r.o. and PIPE SYSTEMS s.r.o. · ČEZ ESCO, a.s. (ČEZ Group) – acquisition 2021 (approved by the ÚOHS)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "více než 150 (tisková zpráva ČEZ ESCO k akvizici, 2021); třetinu tvoří projekční inženýři",
+"de": "mehr als 150 (Pressemitteilung von ČEZ ESCO zur Übernahme, 2021); ein Drittel davon Planungsingenieure",
+"en": "more than 150 (ČEZ ESCO press release on the acquisition, 2021); one third of them design engineers"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/ep-roznov-a-s-2/ (2025)"
+"rel": "verified",
+"relraw": "verified",
+"note": "Projekce a realizace čistých prostor na klíč (onsemi Rožnov, ZF, CEITEC, nemocnice), vlastní výroba vestaveb; obrat nezveřejněn v použitých zdrojích; sídlo Rožnov pod Radhoštěm (CZ), mimo Sasko. Zdroj: https://www.cez.cz/cs/pro-media/tiskove-zpravy/cez-esco-ziskala-firmu-ep-roznov-specialistu-na-ciste-prostory.-akvizice-otevre-dvere-narocnym-zakazkam-v-mnoha-oborech-147108 (2021)"
 },
 "etna-valley-semi-s-r-l": {
 "legal": {
-"cs": "S.r.l. (Itálie)",
-"de": "S.r.l. (Italien)",
-"en": "S.r.l. (Italy)"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "S.r.l. (Misterbianco u Katánie, Sicílie; založena 2002) · soukromá společnost",
+"de": "S.r.l. (Misterbianco bei Catania, Sizilien; gegründet 2002) · Privatgesellschaft",
+"en": "S.r.l. (Misterbianco near Catania, Sicily; founded 2002) · private company"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/etna-valley-semi-s-r-l-2/ (2025)"
+"note": "Technické poradenství a zastoupení výrobců v oblasti iontové implantace, suchého leptání a vakuových systémů pro polovodičový a farmaceutický průmysl; žádný veřejný údaj o počtu zaměstnanců ani obratu; sídlo Misterbianco (IT), mimo Sasko. Zdroj: https://silicon-saxony.de/en/mitglieder/etna-valley-semi-s-r-l-2/ (neuveden)"
 },
 "eumetrys-gmbh": {
 "legal": {
@@ -4731,33 +4776,38 @@
 },
 "eurofins-maser-b-v": {
 "legal": {
-"cs": "B.V. (Nizozemsko)",
-"de": "B.V. (Niederlande)",
-"en": "B.V. (Netherlands)"
+"cs": "B.V. (Enschede, Nizozemsko) · Eurofins Scientific SE, Lucemburk (Euronext Paris: ERF)",
+"de": "B.V. (Enschede, Niederlande) · Eurofins Scientific SE, Lucemburk (Euronext Paris: ERF)",
+"en": "B.V. (Enschede, Netherlands) · Eurofins Scientific SE, Lucemburk (Euronext Paris: ERF)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Eurofins přes 65 000 (2025)",
+"de": "nicht separat ausgewiesen; Konzern Eurofins über 65 000 (2025)",
+"en": "not reported separately; group Eurofins over 65 000 (2025)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/eag-laboratories-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Eurofins 7 296 mil. EUR (FY 2025)",
+"de": "nicht separat ausgewiesen; Konzern Eurofins 7 296 Mio. EUR (GJ 2025)",
+"en": "not reported separately; group Eurofins 7 296 million EUR (FY 2025)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Laboratoř pro testování a analýzu elektroniky a polovodičů (failure analysis, kvalifikace); vlastní čísla nezveřejněna, skupinové údaje z webu Eurofins Scientific (FY 2025); sídlo Enschede (NL), mimo Sasko. Zdroj: https://www.eurofins.com/our-services/ (2025)"
 },
 "evatec-europe-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Aschheim-Dornach u Mnichova) – evropská prodejní a servisní pobočka · Evatec AG, Trübbach (Švýcarsko), soukromá společnost",
+"de": "GmbH (Aschheim-Dornach bei München) – europäische Vertriebs- und Service- Niederlassung · Evatec AG, Trübbach (Schweiz), Privatgesellschaft",
+"en": "GmbH (Aschheim-Dornach near Munich) – European sales and service branch · Evatec AG, Trübbach (Switzerland), private company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 700 (skupina Evatec, agregátor Revelio Labs, březen 2026, neověřeno); přes 150 prodejních a servisních pracovníků v 15 zemích (vlastní údaj)",
+"de": "ca. 700 (Konzern Evatec, Aggregator Revelio Labs, März 2026, unbestätigt); über 150 Vertriebs- und Servicemitarbeiter in 15 Ländern (eigene Angabe)",
+"en": "approx. 700 (group Evatec, aggregator Revelio Labs, March 2026, unverified); over 150 sales and service staff in 15 countries (own figure)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/evatec-europe-gmbh-2/ (2025)"
+"note": "Zařízení pro tenké vrstvy (PVD/CVD, platformy CLUSTERLINE) pro pokročilé pouzdření, výkonové součástky, MEMS a fotoniku; skupinový obrat nezveřejněn, agregátory uvádějí nekonzistentní odhady; sídlo Aschheim, mimo Sasko. Zdroj: https://www.reveliolabs.com/companies/evatec/employees (2026)"
 },
 "exateq-gmbh": {
 "legal": {
@@ -4816,33 +4866,43 @@
 },
 "fei-germany-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Dreieich u Frankfurtu) – německá dceřiná společnost pro elektronovou mikroskopii (dříve FEI Company) · Thermo Fisher Scientific Inc., Waltham, MA (NYSE: TMO)",
+"de": "GmbH (Dreieich bei Frankfurt) – deutsche Tochtergesellschaft für elektronovou mikroskopii (früher FEI Company) · Thermo Fisher Scientific Inc., Waltham, MA (NYSE: TMO)",
+"en": "GmbH (Dreieich near Frankfurt) – German subsidiary for elektronovou mikroskopii (formerly FEI Company) · Thermo Fisher Scientific Inc., Waltham, MA (NYSE: TMO)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Thermo Fisher cca 125 000 (2025)",
+"de": "nicht separat ausgewiesen; Konzern Thermo Fisher ca. 125 000 (2025)",
+"en": "not reported separately; group Thermo Fisher approx. 125 000 (2025)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/fei-germany-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Thermo Fisher 44,56 mld. USD (FY 2025)",
+"de": "nicht separat ausgewiesen; Konzern Thermo Fisher 44,56 Mrd. USD (GJ 2025)",
+"en": "not reported separately; group Thermo Fisher 44.56 billion USD (FY 2025)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Elektronové mikroskopy a FIB/SEM systémy pro analýzu polovodičů (divize Analytical Instruments); skupinové údaje z výsledků FY 2025 (tisková zpráva 29. 1. 2026), počet zaměstnanců skupiny podle finanční datové služby; sídlo Dreieich (Hesensko), mimo Sasko. Zdroj: https://www.businesswire.com/news/home/20260129692126/en (2025)"
 },
 "ferrotec-europe-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (hlavní sídlo Frankfurt nad Mohanem – The Squaire; výroba a prodej Unterensingen u Stuttgartu) · Ferrotec Corporation (do 7/2025 Ferrotec Holdings), Tokio (TSE: 6890)",
+"de": "GmbH (Haupt- Sitz Frankfurt am Main – The Squaire; Fertigung und Verkauf Unterensingen bei Stuttgartu) · Ferrotec Corporation (bis 7/2025 Ferrotec Holdings), Tokio (TSE: 6890)",
+"en": "GmbH (main HQ Frankfurt am Main – The Squaire; manufacturing and sale Unterensingen near Stuttgartu) · Ferrotec Corporation (until 7/2025 Ferrotec Holdings), Tokyo (TSE: 6890)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Ferrotec cca 15 980 (FY 2024/25, finanční datová služba)",
+"de": "nicht separat ausgewiesen; Konzern Ferrotec ca. 15 980 (GJ 2024/25, Finanzdatendienst)",
+"en": "not reported separately; group Ferrotec approx. 15 980 (FY 2024/25, financial data service)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/ferrotec-europe-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Ferrotec 274,4 mld. JPY (FY do 31. 3. 2025, +23 %)",
+"de": "nicht separat ausgewiesen; Konzern Ferrotec 274,4 Mrd. JPY (GJ bis 31. 3. 2025, +23 %)",
+"en": "not reported separately; group Ferrotec 274.4 billion JPY (FY until 31. 3. 2025, +23 %)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Vakuové průchodky, elektronové odpařovače, termoelektrické moduly a keramické/křemíkové díly pro polovodičová zařízení; skupinové údaje z finanční datové služby podle výsledků FY 2024/25; sídlo Frankfurt/Unterensingen, mimo Sasko. Zdroj: https://stockanalysis.com/quote/fra/FER/revenue (2024/25)"
 },
 "fraunhofer-institut-fur-produktionstechn": {
 "legal": {
@@ -4901,18 +4961,23 @@
 },
 "hoenle-uv-disinfection-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (dříve uv-technik Speziallampen GmbH; přejmenována v rámci skupiny Hoenle) · Dr. Hönle AG / Hoenle AG, Gilching u Mnichova (kotovaná, Frankfurt: HNL)",
+"de": "GmbH (früher uv-technik Speziallampen GmbH; umbenannt im Rahmen des Konzerns Hoenle) · Dr. Hönle AG / Hoenle AG, Gilching bei München (börsennotiert, Frankfurt: HNL)",
+"en": "GmbH (formerly uv-technik Speziallampen GmbH; renamed within of the group Hoenle) · Dr. Hönle AG / Hoenle AG, Gilching near Munich (listed, Frankfurt: HNL)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Hönle cca 600 (2025)",
+"de": "nicht separat ausgewiesen; Konzern Hönle ca. 600 (2025)",
+"en": "not reported separately; group Hönle approx. 600 (2025)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/uv-technik-speziallampen-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Hönle 98,7 mil. EUR (FY 2023/24); výhled FY 2024/25 92–94 mil. EUR",
+"de": "nicht separat ausgewiesen; Konzern Hönle 98,7 Mio. EUR (GJ 2023/24); Ausblick GJ 2024/25 92–94 Mio. EUR",
+"en": "not reported separately; group Hönle 98.7 million EUR (FY 2023/24); outlook FY 2024/25 92–94 million EUR"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "UV lampy a systémy pro dezinfekci (nízkotlaké, střednětlaké, LED, pulzní UV) vč. ultračisté vody; skupinové údaje z burzovních zpráv Dr. Hönle AG (květen/srpen 2025); sídlo mimo Sasko. Zdroj: https://www.hoenle.com/press-article/pta-news-dr-honle-ag-business-activity-picks-up-in-the-second-quarter/ (2023/24)"
 },
 "hq-dielectrics-gmbh": {
 "legal": {
@@ -4931,18 +4996,18 @@
 },
 "htv-alter-technology-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (dříve HTV Halbleiter-Test & Vertriebs-GmbH; Bensheim, HRB 21790 Darmstadt; založena 1986); sesterská HTV Conservation GmbH · ALTER TECHNOLOGY – dceřiná společnost TÜV NORD GROUP, Hannover (většinový podíl od 2023)",
+"de": "GmbH (früher HTV Halbleiter-Test & Vertriebs-GmbH; Bensheim, HRB 21790 Darmstadt; gegründet 1986); Schwester- HTV Conservation GmbH · ALTER TECHNOLOGY – Tochtergesellschaft TÜV NORD GROUP, Hannover (Mehrheitsanteil seit 2023)",
+"en": "GmbH (formerly HTV Halbleiter-Test & Vertriebs-GmbH; Bensheim, HRB 21790 Darmstadt; founded 1986); sister HTV Conservation GmbH · ALTER TECHNOLOGY – subsidiary TÜV NORD GROUP, Hannover (majority stake since 2023)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "21–50 (pásmo, agregátor, neověřeno); skupina TÜV NORD cca 13 000",
+"de": "21–50 (Größenklasse, Aggregator, unbestätigt); Konzern TÜV NORD ca. 13 000",
+"en": "21–50 (size class, aggregator, unverified); group TÜV NORD approx. 13 000"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/htv-halbleiter-test-vertriebs-gmbh-2/ (2025)"
+"note": "Testování a kvalifikace součástek, programování, dlouhodobé skladování a konzervace elektroniky, detekce padělků, HTV-Akademie; vlastní čísla nezveřejněna; sídlo Bensheim (Hesensko), mimo Sasko. Zdroj: https://silicon-saxony.de/mitglieder/htv-halbleiter-test-vertriebs-gmbh (neuveden)"
 },
 "hxql-solutions-gmbh": {
 "legal": {
@@ -5126,48 +5191,33 @@
 },
 "innolas-semiconductor-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (Inning am Ammersee, Bavorsko; dříve Krailling; samostatná od 1. 1. 2009 odštěpením od InnoLas GmbH, založené 1995) · soukromá společnost",
+"de": "GmbH (Inning am Ammersee, Bayern; früher Krailling; eigenständig seit 1. 1. 2009 durch Abspaltung von InnoLas GmbH, gegründet 1995) · Privatgesellschaft",
+"en": "GmbH (Inning am Ammersee, Bavaria; formerly Krailling; independent since 1 Jan 2009 by spin-off from InnoLas GmbH, founded 1995) · private company"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/innolas-semiconductor-gmbh-2/ (2025)"
+"note": "Laserové značení, třídění a inspekce waferů; vlastní počet zaměstnanců a obrat nezveřejněny (sesterské firmy InnoLas Solutions/InnoLas Laser nejsou součástí); sídlo Inning am Ammersee, mimo Sasko. Zdroj: https://silicon-saxony.de/mitglieder/innolas-semiconductor-gmbh/ (neuveden)"
 },
 "inova-semiconductors-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (Mnichov; od ledna 2025 nové sídlo Zielstattstraße; založena 1999) · soukromá společnost (fabless)",
+"de": "GmbH (München; seit ledna 2025 neu Sitz Zielstattstraße; gegründet 1999) · Privatgesellschaft (fabless)",
+"en": "GmbH (Munich; since ledna 2025 new HQ Zielstattstraße; founded 1999) · private company (fabless)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/inova-semiconductors-gmbh-2/ (2025)"
+"note": "Fabless výrobce čipů pro sériový gigabitový přenos dat a osvětlení v automobilech (APIX, ISELED, ILaS); 2025 zařazena mezi nejrychleji rostoucí firmy Evropy (žebříček FT/Statista podle oborového tisku); vlastní čísla nezveřejněna; sídlo Mnichov, mimo Sasko. Zdroj: https://silicon-saxony.de/mitglieder/inova-semiconductors-gmbh/ (neuveden)"
 },
 "integrated-dynamics-engineering-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (Raunheim u Frankfurtu; založena 1990 ve Flörsheimu); skupina IDE s pobočkami v USA (Randolph, MA) a Japonsku · Aalberts N.V., Utrecht (Euronext Amsterdam) – od 2008, divize Aalberts advanced mechatronics / SMT",
+"de": "GmbH (Raunheim bei Frankfurt; gegründet 1990 in Flörsheimu); Konzern IDE mit Niederlassungen in USA (Randolph, MA) und Japonsku · Aalberts N.V., Utrecht (Euronext Amsterdam) – seit 2008, Sparte Aalberts advanced mechatronics / SMT",
+"en": "GmbH (Raunheim near Frankfurt; founded 1990 in Flörsheimu); group IDE with branches in USA (Randolph, MA) and Japonsku · Aalberts N.V., Utrecht (Euronext Amsterdam) – since 2008, division Aalberts advanced mechatronics / SMT"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/integrated-dynamics-engineering-gmbh-2/ (2025)"
+"note": "Aktivní a pasivní izolace vibrací, kompenzace EMI a manipulace se substráty pro polovodičové OEM; v roce 2024 nová výrobní hala v Raunheimu; vlastní čísla nezveřejněna; sídlo Raunheim (Hesensko), mimo Sasko. Zdroj: https://aalberts-am.com/ide/ (neuveden)"
 },
 "international-green-technology": {
 "emp_g": {
@@ -5196,18 +5246,23 @@
 },
 "isel-germany-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (dříve isel Germany AG; Eichenzell a Eiterfeld, Hesensko; HRB 8643 Fulda) · Aalberts N.V., Utrecht – od února 2022 (přes Integrated Dynamics Engineering GmbH, divize Aalberts SMT)",
+"de": "GmbH (früher isel Germany AG; Eichenzell und Eiterfeld, Hessen; HRB 8643 Fulda) · Aalberts N.V., Utrecht – seit Februar 2022 (über Integrated Dynamics Engineering GmbH, Sparte Aalberts SMT)",
+"en": "GmbH (formerly isel Germany AG; Eichenzell and Eiterfeld, Hesse; HRB 8643 Fulda) · Aalberts N.V., Utrecht – since February 2022 (over Integrated Dynamics Engineering GmbH, division Aalberts SMT)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "201–500 (pásmo, agregátor, neověřeno)",
+"de": "201–500 (Größenklasse, Aggregator, unbestätigt)",
+"en": "201–500 (size class, aggregator, unverified)"
+},
+"rev": {
+"cs": "cca 19,3 mil. USD (agregátor, rok neuveden, neověřeno)",
+"de": "ca. 19,3 Mio. USD (Aggregator, Jahr nicht angegeben, unbestätigt)",
+"en": "approx. 19.3 million USD (aggregator, year not stated, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/isel-germany-ag-2/ (2025)"
+"note": "CNC technika, lineární jednotky, roboty a prealignery pro manipulaci s wafery (isel Robotik); přes 51 000 m² výrobních a skladových ploch (vlastní údaj); čísla jen z agregátorů; sídlo Eichenzell, mimo Sasko. Zdroj: https://www.isel.com/en/contactus/distributions/about-us.html (neuveden)"
 },
 "item-industrietechnik-gmbh": {
 "legal": {
@@ -5241,18 +5296,18 @@
 },
 "jat-jenaer-antriebstechnik-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Jena, Durynsko; založena 1990 bývalými zaměstnanci Zeiss) · soukromá společnost",
+"de": "GmbH (Jena, Thüringen; gegründet 1990 ehemaligen Beschäftigte Zeiss) · Privatgesellschaft",
+"en": "GmbH (Jena, Thuringia; founded 1990 former employees Zeiss) · private company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "130 (vlastní firemní profil v tiskovém servisu, rok neuveden); nový výrobní a technologický komplex v Jeně pro cca 140 pracovníků (2019)",
+"de": "130 (eigenes Firmenprofil im Presseportal, Jahr nicht angegeben); neuer Produktions- und Technologiekomplex in Jena für ca. 140 Beschäftigte (2019)",
+"en": "130 (own company profile on and press portal, year not stated); new production and technology complex in Jena for approx. 140 staff (2019)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/jat-jenaer-antriebstechnik-gmbh-2/ (2025)"
+"rel": "verified",
+"relraw": "verified",
+"note": "Servokomponenty, polohovací a pohybové systémy (vč. vzduchových ložisek) pro polovodičový průmysl, tiskové stroje a medicínskou techniku; obrat nezveřejněn; sídlo Jena, mimo Sasko. Zdroj: https://www.pressebox.de/newsroom/jenaer-antriebstechnik-gmbh (neuveden)"
 },
 "keyence-deutschland-gmbh": {
 "legal": {
@@ -5276,18 +5331,23 @@
 },
 "kinetics-germany-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Eschau-Hobbach, Dolní Franky, Bavorsko; založena 1987); mateřská Kinetics Holding GmbH · skupina Kinetics (dříve ve vlastnictví Quadriga Capital); převzetí skupiny Kinetics společností Exyte (Stuttgart) podle oborových zpráv z roku 2024",
+"de": "GmbH (Eschau-Hobbach, Unterfranken, Bayern; gegründet 1987); Muttergesellschaft Kinetics Holding GmbH · Konzern Kinetics (früher in Besitz Quadriga Capital); Übernahme der Kinetics-Gruppe durch Exyte (Stuttgart) laut Branchenmeldungen aus 2024",
+"en": "GmbH (Eschau-Hobbach, Lower Franconia, Bavaria; founded 1987); parent company Kinetics Holding GmbH · group Kinetics (formerly in ownership Quadriga Capital); takeover of the Kinetics group by Exyte (Stuttgart) per trade reports from 2024"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "90 na pobočce (profil v databázi Bayern International, rok neuveden); skupina Kinetics cca 2 000 v 17 regionálních pobočkách (vlastní profil)",
+"de": "90 am Standort (Profil in der Datenbank Bayern International, Jahr nicht angegeben); Konzern Kinetics ca. 2 000 in 17 regionalen Niederlassungen (eigenes Profil)",
+"en": "90 at the site (profile in the Bayern International database, year not stated); group Kinetics approx. 2 000 in 17 regional offices (own profile)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/kinetics-germany-gmbh-2/ (2025)"
+"rev": {
+"cs": "5–<10 mil. EUR (pásmo, profil Bayern International, rok neuveden)",
+"de": "5–<10 Mio. EUR (Größenklasse, Profil Bayern International, Jahr nicht angegeben)",
+"en": "5–<10 million EUR (size class, profile Bayern International, year not stated)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Rozvody ultračistých médií (plyny, chemikálie, slurry), nasazení procesních zařízení (hook-up) a facility management pro polovodičové fabriky; skupinové údaje z vlastního profilu, bez roku; sídlo Eschau, mimo Sasko. Zdroj: https://www.keytobavaria.com/company-details/kinetics-germany-gmbh-3998 (neuveden)"
 },
 "kisco-deutschland-gmbh": {
 "legal": {
@@ -5351,18 +5411,23 @@
 },
 "kretz-wahl-gebaudetechnik-gmbh-co-kg": {
 "legal": {
-"cs": "GmbH & Co. KG",
-"de": "GmbH & Co. KG",
-"en": "GmbH & Co. KG"
+"cs": "GmbH & Co. KG (Fernwald-Steinbach u Gießenu, Hesensko; HRA 1497 Gießen; založena 1979); holding KLE Holding GmbH, sesterská Kretz + Wahl Service GmbH & Co. KG · skupina KLE; podle M&A databáze s účastí investora Hannover Finanz",
+"de": "GmbH & Co. KG (Fernwald-Steinbach bei Gießenu, Hessen; HRA 1497 Gießen; gegründet 1979); holding KLE Holding GmbH, Schwester- Kretz + Wahl Service GmbH & Co. KG · Konzern KLE; laut M&A-Datenbank mit Beteiligung des Investors Hannover Finanz",
+"en": "GmbH & Co. KG (Fernwald-Steinbach near Gießenu, Hesse; HRA 1497 Gießen; founded 1979); holding KLE Holding GmbH, sister Kretz + Wahl Service GmbH & Co. KG · group KLE; per M&A database with participation of investor Hannover Finanz"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 140 (rozhovor s vedením skupiny KLE, Wirtschaftsforum, rok neuveden)",
+"de": "ca. 140 (Interview mit der Geschäftsführung der KLE-Gruppe, Wirtschaftsforum, Jahr nicht angegeben)",
+"en": "approx. 140 (interview with KLE group management, Wirtschaftsforum, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/kretz-wahl-gebaeudetechnik-gmbh-co-kg-2/ (2025)"
+"rev": {
+"cs": "cca 40 mil. EUR ročně (rozhovor s vedením skupiny KLE, Wirtschaftsforum, rok neuveden)",
+"de": "ca. 40 Mio. EUR für Jahr (Interview mit der Geschäftsführung der KLE-Gruppe, Wirtschaftsforum, Jahr nicht angegeben)",
+"en": "approx. 40 million EUR per year (interview with KLE group management, Wirtschaftsforum, year not stated)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Klimatizační a vzduchotechnická technika, čisté prostory na klíč (FFU, stěny, propusti), pobočka Mnichov; údaje z rozhovoru s jednatelem skupiny bez uvedení roku; sídlo Fernwald, mimo Sasko. Zdroj: https://www.wirtschaftsforum.de/interviews/kle-gruppe/die-gebaeudetechnik-der-zukunft (neuveden)"
 },
 "kuka-deutschland-gmbh": {
 "legal": {
@@ -5386,18 +5451,23 @@
 },
 "lam-research-salzburg-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Salcburk, Rakousko) – vývojové/kompetenční centrum · Lam Research Corporation, Fremont, CA (NASDAQ: LRCX)",
+"de": "GmbH (Salcburk, Österreich) – Entwicklungs-/Kompetenzzentrum · Lam Research Corporation, Fremont, CA (NASDAQ: LRCX)",
+"en": "GmbH (Salcburk, Austria) – development/competence centre · Lam Research Corporation, Fremont, CA (NASDAQ: LRCX)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Lam Research cca 19 000 (k 29. 6. 2025)",
+"de": "nicht separat ausgewiesen; Konzern Lam Research ca. 19 000 (zu 29. 6. 2025)",
+"en": "not reported separately; group Lam Research approx. 19 000 (to 29. 6. 2025)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/lam-salzburg2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Lam Research 18,44 mld. USD (FY 2025 do 29. 6. 2025, +23,7 %)",
+"de": "nicht separat ausgewiesen; Konzern Lam Research 18,44 Mrd. USD (GJ 2025 bis 29. 6. 2025, +23,7 %)",
+"en": "not reported separately; group Lam Research 18.44 billion USD (FY 2025 until 29. 6. 2025, +23.7 %)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Zařízení pro leptání a depozici (wafer fab equipment); skupinové údaje z výroční zprávy 10-K za FY 2025, počet zaměstnanců skupiny podle finanční datové služby; rakouský standort rozšiřuje kompetenční centrum (WKO Salzburg); sídlo Salcburk, mimo Sasko. Zdroj: https://www.webull.com/news/13319427509216256 (2025)"
 },
 "lasertec-u-s-a-inc": {
 "legal": {
@@ -5456,18 +5526,23 @@
 },
 "life-safety-germany-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Německo) – společnost skupiny Honeywell pro požární a bezpečnostní techniku · Honeywell International Inc., Charlotte, NC (NASDAQ: HON)",
+"de": "GmbH (Deutschland) – Gesellschaft der Honeywell-Gruppe für Brand- und Sicherheitstechnik · Honeywell International Inc., Charlotte, NC (NASDAQ: HON)",
+"en": "GmbH (Germany) – Honeywell group company for fire and security technology · Honeywell International Inc., Charlotte, NC (NASDAQ: HON)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Honeywell – počet zaměstnanců ve výsledkové zprávě neuveden",
+"de": "nicht separat ausgewiesen; Konzern Honeywell – Beschäftigtenzahl im Ergebnisbericht nicht angegeben",
+"en": "not reported separately; group Honeywell – headcount not stated in the results release"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/life-safety-germany-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Honeywell 37,4 mld. USD (FY 2025, pokračující činnosti po odštěpení Advanced Materials)",
+"de": "nicht separat ausgewiesen; Konzern Honeywell 37,4 Mrd. USD (GJ 2025, fortgeführte Geschäftsbereiche nach Abspaltung von Advanced Materials)",
+"en": "not reported separately; group Honeywell 37.4 billion USD (FY 2025, continuing operations after the Advanced Materials spin-off)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Požární detekce, evakuační a bezpečnostní systémy (divize Honeywell Building Automation, regionální centrála DACH Ratingen od 2025); vlastní čísla nezveřejněna, skupinový obrat z výsledkové zprávy za rok 2025 (29. 1. 2026); sídlo mimo Sasko. Zdroj: https://investor.honeywell.com/news-releases/news-release-details/honeywell-reports-fourth-quarter-2025-results-adjusted-sales-and (2025)"
 },
 "linde-electronics-gmbh-co-kg": {
 "legal": {
@@ -5541,18 +5616,18 @@
 },
 "lr-pure-systems-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Ditzingen-Heimerdingen u Stuttgartu; založena 2015); sesterská LR Pure Beilngries GmbH (dříve Biersack Aerospace) · soukromá společnost",
+"de": "GmbH (Ditzingen-Heimerdingen bei Stuttgartu; gegründet 2015); Schwester- LR Pure Beilngries GmbH (früher Biersack Aerospace) · Privatgesellschaft",
+"en": "GmbH (Ditzingen-Heimerdingen near Stuttgartu; founded 2015); sister LR Pure Beilngries GmbH (formerly Biersack Aerospace) · private company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "50–100 (pásmo, profil zaměstnavatele, neověřeno); přes 50 (agregátor)",
+"de": "50–100 (Größenklasse, Arbeitgeberprofil, unbestätigt); über 50 (Aggregator)",
+"en": "50–100 (size class, employer profile, unverified); over 50 (aggregator)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/lr-pure-systems-gmbh-2/ (2025)"
+"note": "Ultračisté plynové a kapalinové systémy (UHP), čištění komponent v čistých prostorách (kapacita zdvojnásobena v Heimerdingenu), montážní servis i v Sasku; vlastní čísla nezveřejněna; sídlo Ditzingen, mimo Sasko. Zdroj: https://silicon-saxony.de/en/mitglieder/lr-pure-systems-gmbh-2/ (neuveden)"
 },
 "m-o-t-mikro-und-oberflachentechnik-gmbh": {
 "legal": {
@@ -5636,18 +5711,18 @@
 },
 "mcrt-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (MCRT Micro CleanRoom Technology GmbH; Heuchelheim u Gießenu, Hesensko; založena 1999) · soukromá společnost",
+"de": "GmbH (MCRT Micro CleanRoom Technology GmbH; Heuchelheim bei Gießenu, Hessen; gegründet 1999) · Privatgesellschaft",
+"en": "GmbH (MCRT Micro CleanRoom Technology GmbH; Heuchelheim near Gießenu, Hesse; founded 1999) · private company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 40 (vlastní údaj v profilu Silicon Saxony, rok neuveden)",
+"de": "ca. 40 (eigene Angabe im Silicon-Saxony-Profil, Jahr nicht angegeben)",
+"en": "approx. 40 (own figure in the Silicon Saxony profile, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/mcrt-gmbh-2/ (2025)"
+"rel": "verified",
+"relraw": "verified",
+"note": "Minienvironmenty, laminární jednotky, čisté zóny a AMC filtrace pro mikroelektroniku a farmacii, školení a kvalifikace čistých prostor; obrat nezveřejněn; sídlo Heuchelheim, mimo Sasko. Zdroj: https://silicon-saxony.de/mitglieder/mcrt-gmbh/ (neuveden)"
 },
 "mea-metall-und-elektroausbildung-ggmbh": {
 "legal": {
@@ -5666,18 +5741,18 @@
 },
 "mechatronic-systemtechnik-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Villach / Fürnitz, Korutany, Rakousko; FN 177165m; založena 1998) · Accuron Technologies, Singapur (podle profilu zaměstnavatele a databáze Crunchbase)",
+"de": "GmbH (Villach / Fürnitz, Korutany, Österreich; FN 177165m; gegründet 1998) · Accuron Technologies, Singapur (laut Arbeitgeberprofil und Crunchbase-Datenbank)",
+"en": "GmbH (Villach / Fürnitz, Korutany, Austria; FN 177165m; founded 1998) · Accuron Technologies, Singapore (per employer profile and Crunchbase database)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "51–250 (pásmo, profil zaměstnavatele); 72 (agregátor, neověřeno)",
+"de": "51–250 (Größenklasse, Arbeitgeberprofil); 72 (Aggregator, unbestätigt)",
+"en": "51–250 (size class, employer profile); 72 (aggregator, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/mechatronic-systemtechnik-gmbh-2/ (2025)"
+"note": "Automatizované systémy pro manipulaci s wafery (vč. tenkých waferů) pro polovodičovou výrobu; vlastní čísla nezveřejněna; sídlo Villach/Fürnitz (AT), mimo Sasko. Zdroj: https://www.stepstone.at/cmp/de/mechatronic-systemtechnik-gmbh-24048/jobs.html (neuveden)"
 },
 "medium-control-systeme-franke-hagenest-g": {
 "legal": {
@@ -5756,18 +5831,23 @@
 },
 "messer-industriegase-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Bad Soden am Taunus) – německá provozní společnost skupiny Messer · Messer SE & Co. KGaA, Bad Soden – rodinná skupina (založena 1898)",
+"de": "GmbH (Bad Soden am Taunus) – deutsche operative Gesellschaft des Konzerns Messer · Messer SE & Co. KGaA, Bad Soden – Familienunternehmensgruppe (gegründet 1898)",
+"en": "GmbH (Bad Soden am Taunus) – German operating company of the group Messer · Messer SE & Co. KGaA, Bad Soden – family-owned group (founded 1898)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Messer 12 257 FTE (2025)",
+"de": "nicht separat ausgewiesen; Konzern Messer 12 257 FTE (2025)",
+"en": "not reported separately; group Messer 12 257 FTE (2025)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/messer-industriegase-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Messer 4,5 mld. EUR (2025, EBITDA 1,4 mld. EUR, investice 747 mil. EUR)",
+"de": "nicht separat ausgewiesen; Konzern Messer 4,5 Mrd. EUR (2025, EBITDA 1,4 Mrd. EUR, Investition 747 Mio. EUR)",
+"en": "not reported separately; group Messer 4.5 billion EUR (2025, EBITDA 1.4 billion EUR, investment 747 million EUR)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Průmyslové, medicinální a speciální plyny vč. dodávek pro elektroniku; skupinové klíčové ukazatele 2025 z webu skupiny Messer (zveřejněno 31. 3. 2026); sídlo Bad Soden (Hesensko), mimo Sasko. Zdroj: https://corporate.messergroup.com/kennzahlen (2025)"
 },
 "mi2-factory-gmbh": {
 "legal": {
@@ -5866,18 +5946,18 @@
 },
 "mk-versuchsanlagen-gmbh-co-kg": {
 "legal": {
-"cs": "GmbH & Co. KG",
-"de": "GmbH & Co. KG",
-"en": "GmbH & Co. KG"
+"cs": "GmbH & Co. KG (od 1. 1. 2025; dříve MK Versuchsanlagen und Laborbedarf e.K.; Mücke-Merlau, Hesensko; založena 1988) · rodinná firma",
+"de": "GmbH & Co. KG (seit 1. 1. 2025; früher MK Versuchsanlagen und Laborbedarf e.K.; Mücke-Merlau, Hessen; gegründet 1988) · Familienunternehmen",
+"en": "GmbH & Co. KG (since 1. 1. 2025; formerly MK Versuchsanlagen und Laborbedarf e.K.; Mücke-Merlau, Hesse; founded 1988) · family-owned company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "více než 220 (vlastní údaj, profil pro uchazeče, rok neuveden); 250 (tamtéž, hlavička profilu)",
+"de": "mehr als 220 (eigene Angabe, Bewerberprofil, Jahr nicht angegeben); 250 (ebenda, Profilkopf)",
+"en": "more than 220 (own figure, applicant profile, year not stated); 250 (ibid., profile header)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/mk-versuchsanlagen-und-laborbedarf-e-k-2/ (2025)"
+"rel": "verified",
+"relraw": "verified",
+"note": "Bezkovové (plastové) procesní zařízení a mokré lavice pro polovodičovou výrobu, laboratorní systémy, měřicí a zkušební přístroje pro farmacii; obrat nezveřejněn; nezaměňovat se skupinou mk Technology Group; sídlo Mücke-Merlau, mimo Sasko. Zdroj: https://www.ausbildung.de/unternehmen/mk-versuchsanlagen/stellen/ (neuveden)"
 },
 "mks-instruments-deutschland-gmbh": {
 "legal": {
@@ -5916,48 +5996,58 @@
 },
 "murata-machinery-europe-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Německo) – evropská dceřiná společnost · Murata Machinery, Ltd. (Muratec), Kjóto (Japonsko), soukromá společnost založená 1935",
+"de": "GmbH (Deutschland) – europäische Tochtergesellschaft · Murata Machinery, Ltd. (Muratec), Kyoto (Japan), Privatgesellschaft gegründet 1935",
+"en": "GmbH (Germany) – European subsidiary · Murata Machinery, Ltd. (Muratec), Kyoto (Japan), private company founded 1935"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Murata Machinery přes 8 500 celosvětově (vlastní údaj Muratec USA, rok neuveden)",
+"de": "nicht separat ausgewiesen; Konzern Murata Machinery über 8 500 weltweit (eigene Angabe Muratec USA, Jahr nicht angegeben)",
+"en": "not reported separately; group Murata Machinery over 8 500 worldwide (own figure Muratec USA, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/murata-machinery-europe-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina cca 3,46 mld. USD (2024, agregátor BCC Research, neověřeno)",
+"de": "nicht separat ausgewiesen; Konzern ca. 3,46 Mrd. USD (2024, Aggregator BCC Research, unbestätigt)",
+"en": "not reported separately; group approx. 3.46 billion USD (2024, aggregator BCC Research, unverified)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Automatizované systémy manipulace s materiálem (AMHS/OHT) pro čisté prostory polovodičových fabrik, logistická automatizace; skupinové údaje z webu Muratec USA a agregátoru; sídlo mimo Sasko. Zdroj: https://www.muratec-usa.com/about/ (neuveden)"
 },
 "nanofocus-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (dříve NanoFocus AG, Oberhausen; akcie staženy z burzy v prosinci 2025; založena 1994) · skupina Mahr (Göttingen) – 96,8 % k 28. 2. 2025 (89,6 % k 31. 12. 2024)",
+"de": "GmbH (früher NanoFocus AG, Oberhausen; Delisting im Dezember 2025; gegründet 1994) · Konzern Mahr (Göttingen) – 96,8 % zu 28. 2. 2025 (89,6 % zu 31. 12. 2024)",
+"en": "GmbH (formerly NanoFocus AG, Oberhausen; delisted in December 2025; founded 1994) · group Mahr (Göttingen) – 96.8 % to 28. 2. 2025 (89.6 % to 31. 12. 2024)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "45 v průměru (NanoFocus AG, 2024, výroční zpráva); předchozí rok 46",
+"de": "45 im Durchschnitt (NanoFocus AG, 2024, Geschäftsbericht); Vorjahr 46",
+"en": "45 on average (NanoFocus AG, 2024, annual report); previous year 46"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/nanofocus-ag-2/ (2025)"
+"rev": {
+"cs": "7,5 mil. EUR (NanoFocus AG, 2024, výroční zpráva); 2023: 7,19 mil. EUR",
+"de": "7,5 Mio. EUR (NanoFocus AG, 2024, Geschäftsbericht); 2023: 7,19 Mio. EUR",
+"en": "7.5 million EUR (NanoFocus AG, 2024, annual report); 2023: 7.19 million EUR"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Optické 3D měření povrchů (konfokální mikroskopie) pro polovodiče, solární a tiskový průmysl; údaje z výroční zprávy 2024 (Lagebericht); sídlo Oberhausen (Severní Porýní-Vestfálsko), mimo Sasko. Zdroj: https://www.hauptversammlung.de/fileadmin/public/user_upload/NanoFocus_JA24.pdf (2024)"
 },
 "nash-technologies-germany-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (pobočky Kolín nad Rýnem, Norimberk, Stuttgart, Böblingen, Mnichov)",
+"de": "GmbH (Niederlassungen Köln, Nürnberg, Stuttgart, Böblingen, München)",
+"en": "GmbH (branches Cologne, Nuremberg, Stuttgart, Böblingen, Munich)"
 },
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"rev": {
+"cs": "cca 13,2 mil. EUR (FY 2022, agregátor Craft, neověřeno)",
+"de": "ca. 13,2 Mio. EUR (GJ 2022, Aggregator Craft, unbestätigt)",
+"en": "approx. 13.2 million EUR (FY 2022, aggregator Craft, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/nash-technologies-germany-gmbh-2/ (2025)"
+"note": "Embedded software a ATE engineering pro testování polovodičů (nezaměňovat s Nash – vakuová čerpadla Ingersoll Rand v Norimberku); počet zaměstnanců nezveřejněn; sídlo mimo Sasko. Zdroj: https://craft.co/nash-technologies (2022)"
 },
 "naya-ls": {
 "emp_g": {
@@ -5971,18 +6061,13 @@
 },
 "nexgen-wafer-systems-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (Villach, Rakousko) – evropská pobočka · NexGen Wafer Systems Pte. Ltd., Singapur (databáze Dealroom uvádí stav „acquired“ bez uvedení nabyvatele)",
+"de": "GmbH (Villach, Österreich) – europäische Niederlassung · NexGen Wafer Systems Pte. Ltd., Singapur (Datenbank Dealroom nennt Status „acquired“ ohne Angabe des Erwerbers)",
+"en": "GmbH (Villach, Austria) – European branch · NexGen Wafer Systems Pte. Ltd., Singapore (Dealroom database shows status “acquired” without naming the acquirer)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/nexgen-wafer-systems-gmbh-2/ (2025)"
+"note": "Zařízení pro mokré leptání a čištění jednotlivých waferů (FEOL/BEOL); vlastní čísla nezveřejněna; sídlo Villach (AT), mimo Sasko. Zdroj: https://www.semi.org/en/resources/member-directory/nexgen-wafer-systems-pte-ltd (neuveden)"
 },
 "okmetic-oy": {
 "legal": {
@@ -6056,33 +6141,23 @@
 },
 "orbitalum-tools-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (Singen am Hohentwiel, Bádensko-Württembersko; 2010 fúze s Orbimatic GmbH) · ITW Welding Group – Illinois Tool Works Inc., Glenview, IL (NYSE: ITW)",
+"de": "GmbH (Singen am Hohentwiel, Baden-Württemberg; 2010 Fusion mit Orbimatic GmbH) · ITW Welding Group – Illinois Tool Works Inc., Glenview, IL (NYSE: ITW)",
+"en": "GmbH (Singen am Hohentwiel, Baden-Württemberg; 2010 merger with Orbimatic GmbH) · ITW Welding Group – Illinois Tool Works Inc., Glenview, IL (NYSE: ITW)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/orbitalum-tools-gmbh-2/ (2025)"
+"note": "Orbitální řezání, úkosování a svařování trubek vč. svařovacích hlav pro polovodičové rozvody (semicon welding heads); vlastní čísla nezveřejněna (součást skupiny ITW); sídlo Singen, mimo Sasko. Zdroj: https://silicon-saxony.de/mitglieder/orbitalum-tools-gmbh/ (neuveden)"
 },
 "ovivo-deutschland-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (Ditzingen u Stuttgartu) · skupina Ovivo, Montreal (Kanada)",
+"de": "GmbH (Ditzingen bei Stuttgartu) · Konzern Ovivo, Montreal (Kanada)",
+"en": "GmbH (Ditzingen near Stuttgartu) · group Ovivo, Montreal (Kanada)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/ovivo-deutschland-gmbh-2/ (2025)"
+"note": "Úprava vody a ultračisté vody (UPW) a čištění odpadních vod pro polovodičové fabriky; rejstříkový profil uvádí jen kategorii „střední podnik“ a bilanční sumu cca 30 mil. EUR (rok neuveden, neověřeno); sídlo Ditzingen, mimo Sasko. Zdroj: https://implisense.com/en/companies/ovivo-deutschland-gmbh-ditzingen-DE7JS4M8RD02 (neuveden)"
 },
 "pace-tec-gmbh": {
 "legal": {
@@ -6326,18 +6401,23 @@
 },
 "psg-germany-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Duisburg) – pobočka PSG (Pump Solutions Group), značky Quantex, Almatec aj. · Dover Corporation, Downers Grove, IL (NYSE: DOV) – segment Pumps & Process Solutions",
+"de": "GmbH (Duisburg) – Niederlassung PSG (Pump Solutions Group), Marken Quantex, Almatec u. a. · Dover Corporation, Downers Grove, IL (NYSE: DOV) – segment Pumps & Process Solutions",
+"en": "GmbH (Duisburg) – branch PSG (Pump Solutions Group), brands Quantex, Almatec etc. · Dover Corporation, Downers Grove, IL (NYSE: DOV) – segment Pumps & Process Solutions"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Dover přes 23 000 (vlastní údaj v inzerci, rok neuveden)",
+"de": "nicht separat ausgewiesen; Konzern Dover über 23 000 (eigene Angabe in inzerci, Jahr nicht angegeben)",
+"en": "not reported separately; group Dover over 23 000 (own figure in inzerci, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/psg-germany-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Dover cca 7 mld. USD ročně (vlastní údaj v inzerci, rok neuveden)",
+"de": "nicht separat ausgewiesen; Konzern Dover ca. 7 Mrd. USD für Jahr (eigene Angabe in inzerci, Jahr nicht angegeben)",
+"en": "not reported separately; group Dover approx. 7 billion USD per year (own figure in inzerci, year not stated)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Čerpadla a dávkovací systémy pro přepravu kritických a vysoce čistých kapalin a koncentrovaných chemikálií; skupinové údaje jen orientační z firemní inzerce; sídlo Duisburg, mimo Sasko. Zdroj: https://www.jobleads.com/de/job/development-engineer-electronic--duisburg--e4c02831fead4c3a5bc7e0bddda89263e (neuveden)"
 },
 "purequartzinnovation-gmbh": {
 "legal": {
@@ -6366,18 +6446,23 @@
 },
 "recom-recycling-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Aschaffenburg, Bavorsko; výroba a logistika v průmyslové zóně Hafen West) · rodinná firma bez cizího financování (probíhá generační výměna)",
+"de": "GmbH (Aschaffenburg, Bayern; Fertigung und Logistik im Gewerbegebiet Hafen West) · Familienunternehmen ohne Fremdfinanzierung (Generationswechsel läuft)",
+"en": "GmbH (Aschaffenburg, Bavaria; production and logistics in the Hafen West industrial estate) · family-owned company without external financing (generational handover under way)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 50 (rozhovor s projektovým manažerem, Wirtschaftsforum, rok neuveden)",
+"de": "ca. 50 (Interview mit dem Projektmanager, Wirtschaftsforum, Jahr nicht angegeben)",
+"en": "approx. 50 (interview with the project manager, Wirtschaftsforum, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/recom-recycling-gmbh-2/ (2025)"
+"rev": {
+"cs": "trojciferný milionový obrat v EUR (rozhovor, Wirtschaftsforum, rok neuveden – řádová informace)",
+"de": "dreistelliger Millionenumsatz in EUR (Interview, Wirtschaftsforum, Jahr nicht angegeben – Größenordnung)",
+"en": "three-digit million EUR revenue (interview, Wirtschaftsforum, year not stated – order of magnitude)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Recyklace drahých kovů z elektroniky, chemie a medicínské techniky ve spolupráci s rafineriemi; údaje z rozhovoru bez uvedení roku; sídlo Aschaffenburg, mimo Sasko. Zdroj: https://www.wirtschaftsforum.de/news/recycling-mit-performance (neuveden)"
 },
 "rena-technologies-gmbh": {
 "legal": {
@@ -6416,18 +6501,23 @@
 },
 "rigaku-europe-se": {
 "legal": {
-"cs": "SE (evropská společnost)",
-"de": "SE (Europäische Gesellschaft)",
-"en": "SE (European company)"
+"cs": "SE (Neu-Isenburg u Frankfurtu; založena 2010 v Berlíně) – centrála pro EMEA · Rigaku Holdings Corporation, Akishima/Tokio (TSE: 268A)",
+"de": "SE (Neu-Isenburg bei Frankfurt; gegründet 2010 in Berlin) – Zentrale für EMEA · Rigaku Holdings Corporation, Akishima/Tokio (TSE: 268A)",
+"en": "SE (Neu-Isenburg near Frankfurt; founded 2010 in Berlin) – headquarters for EMEA · Rigaku Holdings Corporation, Akishima/Tokyo (TSE: 268A)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "více než 100 (Rigaku Europe SE, vlastní web, 2025); skupina Rigaku 1 971 (k 31. 12. 2025, finanční datová služba)",
+"de": "mehr als 100 (Rigaku Europe SE, eigene Website, 2025); Konzern Rigaku 1 971 (zum 31. 12. 2025, Finanzdatendienst)",
+"en": "more than 100 (Rigaku Europe SE, own website, 2025); group Rigaku 1 971 (as at 31 Dec 2025, financial data service)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/rigaku-europe-se-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Rigaku 94,19 mld. JPY (2025, +3,9 %, finanční datová služba)",
+"de": "nicht separat ausgewiesen; Konzern Rigaku 94,19 Mrd. JPY (2025, +3,9 %, Finanzdatendienst)",
+"en": "not reported separately; group Rigaku 94.19 billion JPY (2025, +3.9 %, financial data service)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Rentgenová analytika (XRD, XRF, XRT, CT) vč. metrologie pro polovodiče; vlastní počet zaměstnanců z webu Rigaku, skupinové údaje za rok 2025 z finanční datové služby; sídlo Neu-Isenburg (Hesensko), mimo Sasko. Zdroj: https://rigaku.com/about/rigaku-divisions/rigaku-europe-se?hsLang=en (2025)"
 },
 "riken-keiki-gmbh": {
 "legal": {
@@ -6446,18 +6536,18 @@
 },
 "rikutec-germany-gmbh-co-kg": {
 "legal": {
-"cs": "GmbH & Co. KG",
-"de": "GmbH & Co. KG",
-"en": "GmbH & Co. KG"
+"cs": "GmbH & Co. KG (Altenkirchen, Westerwald, Porýní-Falc); skupina vznikla z RIKUTEC Richter Kunststofftechnik GmbH & Co. KG (založena 1986) · rodinná skupina RIKUTEC (5 lokalit celosvětově, vč. Rikutec America)",
+"de": "GmbH & Co. KG (Altenkirchen, Westerwald, Rheinland-Pfalz); Konzern vznikla aus RIKUTEC Richter Kunststofftechnik GmbH & Co. KG (gegründet 1986) · Familienunternehmensgruppe RIKUTEC (5 Standorte weltweit, inkl. Rikutec America)",
+"en": "GmbH & Co. KG (Altenkirchen, Westerwald, Rhineland-Palatinate); group vznikla from RIKUTEC Richter Kunststofftechnik GmbH & Co. KG (founded 1986) · family-owned group RIKUTEC (5 sites worldwide, incl. Rikutec America)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "přes 245 (skupina RIKUTEC, vlastní údaj v profilu Silicon Saxony, rok neuveden)",
+"de": "über 245 (Konzern RIKUTEC, eigene Angabe im Silicon-Saxony-Profil, Jahr nicht angegeben)",
+"en": "over 245 (group RIKUTEC, own figure in the Silicon Saxony profile, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/rikutec-germany-gmbh-co-kg-2/ (2025)"
+"rel": "verified",
+"relraw": "verified",
+"note": "Vícevrstvé vyfukované plastové obaly a kontejnery pro vysoce čisté chemikálie (polovodiče, chemie, farmacie) a stavba strojů; obrat nezveřejněn; sídlo Altenkirchen, mimo Sasko. Zdroj: https://silicon-saxony.de/en/mitglieder/rikutec-germany-gmbh-co-kg-2/ (neuveden)"
 },
 "rotarex-ceodeux-s-a": {
 "legal": {
@@ -6481,18 +6571,13 @@
 },
 "rudolf-gutbrod-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "GmbH (Dettingen an der Erms, Bádensko-Württembersko) · soukromá společnost",
+"de": "GmbH (Dettingen an der Erms, Baden-Württemberg) · Privatgesellschaft",
+"en": "GmbH (Dettingen an der Erms, Baden-Württemberg) · private company"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/rudolf-gutbrod-gmbh-2/ (2025)"
+"note": "Fluoropolymerové (PTFE/PFA) povlaky a zpracování fluorpolymerů pro chemii a polovodiče; žádný veřejný údaj o počtu zaměstnanců ani obratu (profily jiných firem Gutbrod se netýkají); sídlo Dettingen/Erms, mimo Sasko. Zdroj: https://www.chemie.de/firmen/2300/rudolf-gutbrod-gmbh.html (neuveden)"
 },
 "rochling-industrial-lahnstein-se-co-kg": {
 "legal": {
@@ -6611,18 +6696,23 @@
 },
 "sentech-instruments-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Berlín-Adlershof; založena 1990); prodejní sesterská SENTECH Gesellschaft für Sensortechnik mbH, Krailling · soukromá společnost",
+"de": "GmbH (Berlin-Adlershof; gegründet 1990); Vertriebs- Schwester- SENTECH Gesellschaft für Sensortechnik mbH, Krailling · Privatgesellschaft",
+"en": "GmbH (Berlin-Adlershof; founded 1990); sales sister SENTECH Gesellschaft für Sensortechnik mbH, Krailling · private company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "60 (vlastní údaj v profilu Silicon Saxony, rok neuveden)",
+"de": "60 (eigene Angabe im Silicon-Saxony-Profil, Jahr nicht angegeben)",
+"en": "60 (own figure in the Silicon Saxony profile, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/sentech-instruments-gmbh-2/ (2025)"
+"rev": {
+"cs": "cca 11,1 mil. USD (agregátor, rok neuveden, neověřeno)",
+"de": "ca. 11,1 Mio. USD (Aggregator, Jahr nicht angegeben, unbestätigt)",
+"en": "approx. 11.1 million USD (aggregator, year not stated, unverified)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Plazmové procesní systémy (leptání, PECVD, ALD/ALE) a tenkovrstvá metrologie (elipsometrie, reflektometrie); vývoj a výroba v Berlíně; sídlo Berlín, mimo Sasko. Zdroj: https://silicon-saxony.de/en/?p=7225 (neuveden)"
 },
 "servomex-gmbh": {
 "legal": {
@@ -6671,38 +6761,53 @@
 },
 "sico-technology-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Bad Bleiberg, Korutany, Rakousko; FN 110690f; založena 1981/zapsána 1994) · soukromá společnost",
+"de": "GmbH (Bad Bleiberg, Korutany, Österreich; FN 110690f; gegründet 1981/eingetragen 1994) · Privatgesellschaft",
+"en": "GmbH (Bad Bleiberg, Korutany, Austria; FN 110690f; founded 1981/registered 1994) · private company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "90 (adresář Laser Focus World, rok neuveden, neověřeno); 21–50 (agregátor)",
+"de": "90 (Verzeichnis Laser Focus World, Jahr nicht angegeben, unbestätigt); 21–50 (Aggregator)",
+"en": "90 (directory Laser Focus World, year not stated, unverified); 21–50 (aggregator)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/sico-technology-gmbh-2/ (2025)"
+"note": "Vysoce čisté křemíkové, křemenné a keramické díly pro polovodičová zařízení (procesní trubice, injektory, nosiče waferů), kvalifikace u Tokyo Electron (2025); údaje jen z adresářů; sídlo Bad Bleiberg (AT), mimo Sasko. Zdroj: https://silicon-saxony.de/mitglieder/sico-technology-gmbh (neuveden)"
 },
 "siconnex": {
+"legal": {
+"cs": "siconnex customized solutions GmbH (Hof bei Salzburg, Rakousko; FN 226345k; založena 2002); pobočky Penang, Singapur, Plano (TX), Tokio · soukromá společnost",
+"de": "siconnex customized solutions GmbH (Hof bei Salzburg, Österreich; FN 226345k; gegründet 2002); Niederlassungen Penang, Singapur, Plano (TX), Tokio · Privatgesellschaft",
+"en": "siconnex customized solutions GmbH (Hof bei Salzburg, Austria; FN 226345k; founded 2002); branches Penang, Singapore, Plano (TX), Tokyo · private company"
+},
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "101–500 (pásmo, profil zaměstnavatele karriere.at); 51–100 (agregátor)",
+"de": "101–500 (Größenklasse, Arbeitgeberprofil karriere.at); 51–100 (Aggregator)",
+"en": "101–500 (size class, employer profile karriere.at); 51–100 (aggregator)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/siconnex-customized-solutions-gmbh-2/ (2025)"
+"note": "Polo- a plně automatizovaná zařízení pro mokré chemické procesy (leptání, čištění, stripování rezistu, BATCHSPRAY); vlastní čísla nezveřejněna; sídlo Hof bei Salzburg (AT), mimo Sasko. Zdroj: https://www.karriere.at/f/siconnex-customized-solutions-gmbh (neuveden)"
 },
 "siemens-eda": {
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"legal": {
+"cs": "obchodní jednotka Siemens Digital Industries Software (Plano, Texas; dříve Mentor Graphics) – německé zastoupení v Mnichově · Siemens AG, Mnichov (Xetra: SIE)",
+"de": "Geschäfts- Einheit Siemens Digital Industries Software (Plano, Texas; früher Mentor Graphics) – deutsche Vertretung in München · Siemens AG, München (Xetra: SIE)",
+"en": "business unit Siemens Digital Industries Software (Plano, Texas; formerly Mentor Graphics) – German representation in Munich · Siemens AG, Munich (Xetra: SIE)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/siemens-eda-2/ (2025)"
+"emp_g": {
+"cs": "neuveden samostatně; Siemens Digital Industries cca 70 000 (vlastní údaj v tiskové zprávě, 2026)",
+"de": "nicht separat ausgewiesen; Siemens Digital Industries ca. 70 000 (eigene Angabe in der Pressemitteilung, 2026)",
+"en": "not reported separately; Siemens Digital Industries approx. 70 000 (own figure in the press release, 2026)"
+},
+"rev": {
+"cs": "neuvedeno samostatně; software Digital Industries: ARR 5,3 mld. EUR (FY 2025); skupina Siemens 78,9 mld. EUR (FY 2025, podle oborového tisku)",
+"de": "nicht separat ausgewiesen; software Digital Industries: ARR 5,3 Mrd. EUR (GJ 2025); Konzern Siemens 78,9 Mrd. EUR (GJ 2025, laut Fachpresse)",
+"en": "not reported separately; software Digital Industries: ARR 5.3 billion EUR (FY 2025); group Siemens 78.9 billion EUR (FY 2025, per trade press)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Software pro návrh čipů (EDA: Calibre, Questa, Tessent aj.), akvizice Defacto Technologies (2026); vlastní čísla EDA nezveřejňována, skupinové údaje z tiskové zprávy Siemens ONE Tech (13. 11. 2025); sídlo mimo Sasko. Zdroj: https://press.siemens.com/jp/en/pressrelease/pr-20251113 (2025)"
 },
 "sigma-process-automation-gmbh": {
 "legal": {
@@ -6796,18 +6901,18 @@
 },
 "smb-industries-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (dříve SMB Industrieanlagen GmbH; Hart bei Graz, Štýrsko, Rakousko); holding SMB Holding GmbH · rodinná skupina SMB (od 1968, koncernová struktura od 2020)",
+"de": "GmbH (früher SMB Industrieanlagen GmbH; Hart bei Graz, Steiermark, Österreich); holding SMB Holding GmbH · Familienunternehmensgruppe SMB (seit 1968, Konzernstruktur seit 2020)",
+"en": "GmbH (formerly SMB Industrieanlagen GmbH; Hart bei Graz, Styria, Austria); holding SMB Holding GmbH · family-owned group SMB (since 1968, group structure since 2020)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina SMB 501–2 500 (pásmo, profil zaměstnavatele karriere.at)",
+"de": "nicht separat ausgewiesen; Konzern SMB 501–2 500 (Größenklasse, Arbeitgeberprofil karriere.at)",
+"en": "not reported separately; group SMB 501–2 500 (size class, employer profile karriere.at)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/smb-industries-gmbh/ (2025)"
+"note": "Plánování a realizace průmyslových zařízení (potrubní systémy, ocelové konstrukce, rozvody médií) vč. polovodičových a farmaceutických provozů v regionu DACH; vlastní čísla nezveřejněna; sídlo Hart bei Graz (AT), mimo Sasko. Zdroj: https://www.karriere.at/f/smb-industrieanlagenbau (neuveden)"
 },
 "smc-deutschland-gmbh": {
 "legal": {
@@ -6841,18 +6946,18 @@
 },
 "sonotec-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Halle/Saale, Sasko-Anhaltsko; založena 1991); dceřiná společnost v USA · rodinná firma (zakladatelská rodina ve vedení)",
+"de": "GmbH (Halle/Saale, Sachsen-Anhaltsko; gegründet 1991); Tochtergesellschaft in USA · Familienunternehmen (Gründerfamilie in der Geschäftsführung)",
+"en": "GmbH (Halle/Saale, Saxony-Anhaltsko; founded 1991); subsidiary in USA · family-owned company (founding family in management)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 200 (vlastní údaj v inzerci a profilech, 2025); 180 (2021, tisková zpráva k 30. výročí)",
+"de": "ca. 200 (eigene Angabe in inzerci und profilech, 2025); 180 (2021, Pressemitteilung zum 30. Jubiläum)",
+"en": "approx. 200 (own figure in inzerci and profilech, 2025); 180 (2021, press release for the 30th anniversary)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/sonotec-gmbh-2/ (2025)"
+"rel": "verified",
+"relraw": "verified",
+"note": "Ultrazvuková měřicí a zkušební technika (senzory pro průtok a bubliny, zkoušení materiálů) vč. aplikací pro polovodiče a biotech; nová centrála 2024 a rozšíření areálu 2025 v Halle; obrat nezveřejněn; sídlo Halle (Saale), mimo Sasko. Zdroj: https://silicon-saxony.de/en/sonotec-extension-of-the-company-premises-to-expand-production-on-thueringer-strasse-in-halle-saale/ (2025)"
 },
 "spacetek-technology-ag": {
 "legal": {
@@ -6871,18 +6976,23 @@
 },
 "spea-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Německo) – dceřiná společnost SPEA S.p.A., Volpiano u Turína (Itálie; založena 1976) · SPEA S.p.A., soukromá společnost (Volpiano)",
+"de": "GmbH (Deutschland) – Tochtergesellschaft SPEA S.p.A., Volpiano bei Turin (Italien; gegründet 1976) · SPEA S.p.A., Privatgesellschaft (Volpiano)",
+"en": "GmbH (Germany) – subsidiary SPEA S.p.A., Volpiano near Turin (Italy; founded 1976) · SPEA S.p.A., private company (Volpiano)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; SPEA S.p.A. 959 (2024, účetní závěrka); přes 1 000 celosvětově (vlastní údaj)",
+"de": "nicht separat ausgewiesen; SPEA S.p.A. 959 (2024, Jahresabschluss); über 1 000 weltweit (eigene Angabe)",
+"en": "not reported separately; SPEA S.p.A. 959 (2024, financial statements); over 1 000 worldwide (own figure)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/spea-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; SPEA S.p.A. 143,0 mil. EUR (2024, −21,6 %; 2023: 182,3 mil. EUR; účetní závěrka)",
+"de": "nicht separat ausgewiesen; SPEA S.p.A. 143,0 Mio. EUR (2024, −21,6 %; 2023: 182,3 Mio. EUR; Jahresabschluss)",
+"en": "not reported separately; SPEA S.p.A. 143.0 million EUR (2024, −21.6 %; 2023: 182.3 million EUR; financial statements)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Testovací systémy pro čipy, MEMS a elektronické desky (ATE, flying probe); údaje mateřské společnosti z italské účetní závěrky 2024 (rejstříkový profil); sídlo mimo Sasko. Zdroj: https://www.aziende.it/spea-s-p-a (2024)"
 },
 "spie-efficient-facilities-gmbh": {
 "legal": {
@@ -6910,14 +7020,19 @@
 "note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/sps-group-bv-2/ (2025)"
 },
 "streicher-advanced-vacuum": {
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"legal": {
+"cs": "značka (od listopadu 2025) sdružující STREICHER Maschinenbau GmbH & Co. KG (Deggendorf; samostatná od 1988), STREICHER spol. s r.o. Plzeň (Štěnovice) a MAX STREICHER GmbH & Co. KG aA · skupina STREICHER (Deggendorf), rodinná",
+"de": "Marke (seit November 2025) für STREICHER Maschinenbau GmbH & Co. KG (Deggendorf; eigenständig seit 1988), STREICHER spol. s r.o. Plzeň (Štěnovice) und MAX STREICHER GmbH & Co. KG aA · Konzern STREICHER (Deggendorf), Familien-",
+"en": "brand (since November 2025) uniting STREICHER Maschinenbau GmbH & Co. KG (Deggendorf; stand-alone since 1988), STREICHER spol. s r.o. Plzeň (Štěnovice) and MAX STREICHER GmbH & Co. KG aA · group STREICHER (Deggendorf), family-owned"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/streicher-maschinenbau-gmbh-co-kg-2/ (2025)"
+"emp_g": {
+"cs": "cca 540 v Deggendorfu, Plzni a Freibergu (vlastní profil vystavovatele Cleanzone, rok neuveden)",
+"de": "ca. 540 in Deggendorfu, Plzni und Freibergu (eigenes Profil vystavovatele Cleanzone, Jahr nicht angegeben)",
+"en": "approx. 540 in Deggendorfu, Plzni and Freibergu (own profile vystavovatele Cleanzone, year not stated)"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Zakázkové UHV/UCV vakuové komory a systémy, aparáty z nerezu, 1 407 m² čistých prostor do ISO 5; výrobní pracoviště ve Freibergu (Sasko) bez zveřejněného počtu zaměstnanců; sídlo Deggendorf (Bavorsko). Zdroj: https://cleanzone.messefrankfurt.com/frankfurt/en/exhibitor-search.detail.html/streicher-maschinenbau-gmbh--co-kg.html (neuveden)"
 },
 "staubli-tec-systems-gmbh": {
 "legal": {
@@ -6961,18 +7076,23 @@
 },
 "takenaka-europe-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Düsseldorf, HRB 4453; založena 1973) – evropská centrála s pobočkami ve 13 zemích (vč. Slovenska, Polska, Maďarska) · Takenaka Corporation, Ósaka (Japonsko), rodinná skupina (zakladatelská rodina)",
+"de": "GmbH (Düsseldorf, HRB 4453; gegründet 1973) – europäische Zentrale mit Niederlassungen in 13 Ländern (inkl. Slowakei, Polen, Ungarn) · Takenaka Corporation, Ósaka (Japan), Familienkonzern (Gründerfamilie)",
+"en": "GmbH (Düsseldorf, HRB 4453; founded 1973) – European headquarters with branches in 13 countries (incl. Slovakia, Poland, Hungary) · Takenaka Corporation, Ósaka (Japan), family-owned group (founding family)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "cca 600 v Evropě, z toho 90 v Düsseldorfu, Frankfurtu a Hamburku (rozhovor s vedením, EME Outlook, rok neuveden); skupina Takenaka cca 7 500 (starší údaj)",
+"de": "ca. 600 in Europa, davon 90 in Düsseldorfu, Frankfurt und Hamburku (Interview mit der Geschäftsführung, EME Outlook, Jahr nicht angegeben); Konzern Takenaka ca. 7 500 (ältere Angabe)",
+"en": "approx. 600 in Europe, of which 90 in Düsseldorfu, Frankfurt and Hamburku (interview with management, EME Outlook, year not stated); group Takenaka approx. 7 500 (older figure)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/takenaka-europe-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; slovenská pobočka uvádí pásmo 50–300 mil. EUR (2024)",
+"de": "nicht separat ausgewiesen; slowakische Niederlassung nennt Größenklasse 50–300 Mio. EUR (2024)",
+"en": "not reported separately; Slovak branch states and band 50–300 million EUR (2024)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Architektura, inženýring a generální dodávky průmyslových staveb (vč. čistých prostor a výzkumných center, např. Daikin Chemical Dortmund); údaje z rozhovoru s vedením bez uvedení roku; sídlo Düsseldorf, mimo Sasko. Zdroj: https://issuu.com/outlookpublishing/docs/takenaka-europe (neuveden)"
 },
 "techno-horizon-co-ltd": {
 "legal": {
@@ -6991,33 +7111,28 @@
 },
 "tegraic-b-v": {
 "legal": {
-"cs": "B.V. (Nizozemsko)",
-"de": "B.V. (Niederlande)",
-"en": "B.V. (Netherlands)"
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "B.V. (Eindhoven, Nizozemsko) – společný podnik ElectraIC a ATEK MIDAS · joint venture ElectraIC a ATEK MIDAS (Turecko) – podle vlastního profilu",
+"de": "B.V. (Eindhoven, Niederlande) – gemeinsam Unternehmen ElectraIC und ATEK MIDAS · joint venture ElectraIC und ATEK MIDAS (Turecko) – laut eigenen Profil",
+"en": "B.V. (Eindhoven, Netherlands) – joint enterprise ElectraIC and ATEK MIDAS · joint venture ElectraIC and ATEK MIDAS (Turecko) – per own profile"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/tegraic-b-v-2/ (2025)"
+"note": "Design house pro analogové/RF, AMS a digitální IC, IP cores až po řešení na úrovni zařízení; vlastní čísla nezveřejněna; sídlo Eindhoven (NL), mimo Sasko. Zdroj: https://silicon-saxony.de/en/mitglieder/tegraic-b-v-2/ (neuveden)"
 },
 "teltec-semiconductor-technic-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Mainhardt, Bádensko-Württembersko; HRB 570510 Stuttgart; založena 1983); skupina TELTEC International GmbH, pobočky vč. Drážďan a Mnichova · rodinná firma (od 1983)",
+"de": "GmbH (Mainhardt, Baden-Württemberg; HRB 570510 Stuttgart; gegründet 1983); Konzern TELTEC International GmbH, Niederlassungen inkl. Dresden und München · Familienunternehmen (seit 1983)",
+"en": "GmbH (Mainhardt, Baden-Württemberg; HRB 570510 Stuttgart; founded 1983); group TELTEC International GmbH, branches incl. Dresden and Munich · family-owned company (since 1983)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "150 (skupina TELTEC, vlastní profil v adresáři SEMI, rok neuveden)",
+"de": "150 (Konzern TELTEC, eigenes Profil im SEMI-Verzeichnis, Jahr nicht angegeben)",
+"en": "150 (group TELTEC, own profile in the SEMI directory, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/teltec-semiconductor-technic-gmbh-2/ (2025)"
+"rel": "verified",
+"relraw": "verified",
+"note": "Distributor a zástupce výrobců zařízení a materiálů pro polovodičovou a PV výrobu (8 poboček v Evropě a Asii vč. Drážďan); obrat nezveřejněn; sídlo Mainhardt, mimo Sasko. Zdroj: https://www.semi.org/jp/resources/member-directory?page=131 (neuveden)"
 },
 "thk-gmbh": {
 "legal": {
@@ -7031,33 +7146,43 @@
 },
 "tofwerk-ag": {
 "legal": {
-"cs": "AG (akciová společnost)",
-"de": "AG (Aktiengesellschaft)",
-"en": "AG (stock corporation)"
+"cs": "AG (Thun/Gwatt, Švýcarsko; CHE-109.807.630; založena 2002) · Bruker Corporation, Billerica, MA (NASDAQ: BRKR) – akvizice oznámena v lednu 2026",
+"de": "AG (Thun/Gwatt, Schweiz; CHE-109.807.630; gegründet 2002) · Bruker Corporation, Billerica, MA (NASDAQ: BRKR) – Übernahme angekündigt in lednu 2026",
+"en": "AG (Thun/Gwatt, Switzerland; CHE-109.807.630; founded 2002) · Bruker Corporation, Billerica, MA (NASDAQ: BRKR) – acquisition announced in lednu 2026"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "51–200 (pásmo, agregátor, neověřeno)",
+"de": "51–200 (Größenklasse, Aggregator, unbestätigt)",
+"en": "51–200 (size class, aggregator, unverified)"
+},
+"rev": {
+"cs": "cca 19 mil. USD (agregátor, rok neuveden, neověřeno)",
+"de": "ca. 19 Mio. USD (Aggregator, Jahr nicht angegeben, unbestätigt)",
+"en": "approx. 19 million USD (aggregator, year not stated, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/tofwerk-ag-2/ (2025)"
+"note": "Time-of-flight hmotnostní spektrometry a procesní analyzátory pro polovodičový výzkum a výrobu; vlastní čísla nezveřejněna, převzetí skupinou Bruker podle databáze CB Insights (leden 2026); sídlo Thun (CH), mimo Sasko. Zdroj: https://www.cbinsights.com/company/tofwerk (2026)"
 },
 "toyo-tanso-germany-gmbh-ttg": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Německo) – evropská dceřiná společnost (v Evropě též GTD Graphit Technologie GmbH) · Toyo Tanso Co., Ltd., Ósaka (TSE: 5310)",
+"de": "GmbH (Deutschland) – europäische Tochtergesellschaft (in Europa auch GTD Graphit Technologie GmbH) · Toyo Tanso Co., Ltd., Ósaka (TSE: 5310)",
+"en": "GmbH (Germany) – European subsidiary (in Europe also GTD Graphit Technologie GmbH) · Toyo Tanso Co., Ltd., Ósaka (TSE: 5310)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Toyo Tanso cca 1 680–1 785 (2024/25, finanční datové služby)",
+"de": "nicht separat ausgewiesen; Konzern Toyo Tanso ca. 1 680–1 785 (2024/25, Finanzdatendienste)",
+"en": "not reported separately; group Toyo Tanso approx. 1 680–1 785 (2024/25, financial data services)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/gtd-graphit-technologie-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Toyo Tanso 46,19 mld. JPY (2025, −13 %; 2024: 53,09 mld. JPY)",
+"de": "nicht separat ausgewiesen; Konzern Toyo Tanso 46,19 Mrd. JPY (2025, −13 %; 2024: 53,09 Mrd. JPY)",
+"en": "not reported separately; group Toyo Tanso 46.19 billion JPY (2025, −13 %; 2024: 53.09 billion JPY)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Izostatický grafit, SiC povlakované grafitové díly a kompozity pro polovodičové a solární procesy; skupinové údaje z finanční datové služby; sídlo mimo Sasko. Zdroj: https://stockanalysis.com/quote/fra/T9T/financials (2025)"
 },
 "trelleborg-sealing-solutions-germany-gmb": {
 "legal": {
@@ -7067,8 +7192,8 @@
 },
 "emp_g": {
 "cs": "15 756 (skupina Trelleborg, k 31. 12. 2025; agregátor, neověřeno)",
-"de": "15 756 (Konzern Trelleborg, zu 31. 12. 2025; Aggregator, unbestätigt)",
-"en": "15 756 (group Trelleborg, to 31. 12. 2025; aggregator, unverified)"
+"de": "15 756 (Konzern Trelleborg, zum 31. 12. 2025; Aggregator, unbestätigt)",
+"en": "15 756 (group Trelleborg, as at 31 Dec 2025; aggregator, unverified)"
 },
 "rev": {
 "cs": "34 329 mil. SEK (skupina Trelleborg, 2025)",
@@ -7091,18 +7216,23 @@
 },
 "trymax-semiconductor-equipment-bv": {
 "legal": {
-"cs": "B.V. (Nizozemsko)",
-"de": "B.V. (Niederlande)",
-"en": "B.V. (Netherlands)"
+"cs": "B.V. (Nijmegen, Nizozemsko; KvK 09199226; založena 2003); pobočky Suzhou (Čína) a Milán · soukromá společnost (zakladatelé), od 2019 menšinový podíl NIBC Bank",
+"de": "B.V. (Nijmegen, Niederlande; KvK 09199226; gegründet 2003); Niederlassungen Suzhou (China) und Mailand · Privatgesellschaft (Gründer), seit 2019 Minderheitsbeteiligung NIBC Bank",
+"en": "B.V. (Nijmegen, Netherlands; KvK 09199226; founded 2003); branches Suzhou (China) and Milan · private company (founders), since 2019 minority stake NIBC Bank"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "110 (2023, rozhovor s vedením, Atomic Limits); 88 (2024, rejstříkový profil liza.nl)",
+"de": "110 (2023, Interview mit der Geschäftsführung, Atomic Limits); 88 (2024, Registerprofil liza.nl)",
+"en": "110 (2023, interview with management, Atomic Limits); 88 (2024, registry profile liza.nl)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/trymax-semiconductor-equipment-bv-2/ (2025)"
+"rev": {
+"cs": "cca 16 mil. USD (agregátor, rok neuveden, neověřeno)",
+"de": "ca. 16 Mio. USD (Aggregator, Jahr nicht angegeben, unbestätigt)",
+"en": "approx. 16 million USD (aggregator, year not stated, unverified)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Plazmová zařízení pro odstraňování rezistu, čištění povrchů a UV vytvrzování (řada NEO); 500. procesní komora instalována v Asii (2025); sídlo Nijmegen (NL), mimo Sasko. Zdroj: https://www.atomiclimits.com/2023/07/14/atomic-limits-company-talk-trymax-and-their-innovative-plasma-based-equipment-solutions/ (2023)"
 },
 "ulvac-gmbh": {
 "legal": {
@@ -7171,18 +7301,23 @@
 },
 "veolia-water-technologies-deutschland-gm": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Celle, Dolní Sasko) – německá společnost divize Veolia Water Technologies · Veolia Environnement S.A., Paříž (Euronext: VIE)",
+"de": "GmbH (Celle, Niedersachsen) – deutsche Gesellschaft Sparte Veolia Water Technologies · Veolia Environnement S.A., Paris (Euronext: VIE)",
+"en": "GmbH (Celle, Lower Saxony) – German company division Veolia Water Technologies · Veolia Environnement S.A., Paris (Euronext: VIE)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Veolia 215 000 (2025); divize Water Technologies přes 17 000 (vlastní údaj, rok neuveden)",
+"de": "nicht separat ausgewiesen; Konzern Veolia 215 000 (2025); Sparte Water Technologies über 17 000 (eigene Angabe, Jahr nicht angegeben)",
+"en": "not reported separately; group Veolia 215 000 (2025); division Water Technologies over 17 000 (own figure, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/veolia-water-technologies-deutschland-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Veolia 44,4 mld. EUR (2025), z toho vodní technologie 5,0 mld. EUR",
+"de": "nicht separat ausgewiesen; Konzern Veolia 44,4 Mrd. EUR (2025), davon Wassertechnologien 5,0 Mrd. EUR",
+"en": "not reported separately; group Veolia 44.4 billion EUR (2025), of which water technologies 5.0 billion EUR"
+},
+"rel": "verified",
+"relraw": "verified",
+"note": "Úprava ultračisté vody a čištění odpadních vod pro průmysl vč. polovodičových fabrik; skupinové údaje z webu Veolia (výsledky 2025); sídlo Celle, mimo Sasko. Zdroj: https://www.veolia.com/en/our-company (2025)"
 },
 "veonis-technologies-gmbh": {
 "legal": {
@@ -7201,18 +7336,13 @@
 },
 "verax-limited": {
 "legal": {
-"cs": "Ltd.",
-"de": "Ltd.",
-"en": "Ltd."
-},
-"emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "Limited (Celbridge, Kildare, Irsko) · soukromá společnost",
+"de": "Limited (Celbridge, Kildare, Irland) · Privatgesellschaft",
+"en": "Limited (Celbridge, Kildare, Ireland) · private company"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/verax-limited-jasmine-house-2/ (2025)"
+"note": "Inženýrské služby pro polovodičovou výrobu (instalace zařízení, hook-up, projektové řízení); žádný veřejný údaj o počtu zaměstnanců ani obratu (nezaměňovat s britskou Verax Limited, Farnborough); sídlo Celbridge (IE), mimo Sasko. Zdroj: https://silicon-saxony.de/en/mitglieder/verax-limited-jasmine-house-2/ (neuveden)"
 },
 "viconnis-test-technologie-gmbh": {
 "legal": {
@@ -7336,18 +7466,18 @@
 },
 "vx-instruments-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Landshut, Bavorsko; od 1998, původně Ingenieurbüro založené 1989); od 7/2026 dceřiná VX Instruments Asia Pte. Ltd., Singapur · rodinná firma",
+"de": "GmbH (Landshut, Bayern; seit 1998, ursprünglich Ingenieurbüro gegründet 1989); seit 7/2026 Tochter- VX Instruments Asia Pte. Ltd., Singapur · Familienunternehmen",
+"en": "GmbH (Landshut, Bavaria; since 1998, originally Ingenieurbüro founded 1989); since 7/2026 subsidiary VX Instruments Asia Pte. Ltd., Singapore · family-owned company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "21–50 (pásmo, agregátor, neověřeno)",
+"de": "21–50 (Größenklasse, Aggregator, unbestätigt)",
+"en": "21–50 (size class, aggregator, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/vx-instruments-gmbh-2/ (2025)"
+"note": "Měřicí a testovací technika (ATE, testery výkonových polovodičů); vlastní čísla nezveřejněna; sídlo Landshut, mimo Sasko. Zdroj: https://silicon-saxony.de/en/mitglieder/vx-instruments-gmbh-2/ (neuveden)"
 },
 "watlow": {
 "emp_g": {
@@ -7361,18 +7491,18 @@
 },
 "weiss-klimatechnik-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Reiskirchen-Lindenstruth u Gießenu, Hesensko); součást Weiss Technik / Weiss Group · Schunk Group, Heuchelheim (od 1978)",
+"de": "GmbH (Reiskirchen-Lindenstruth bei Gießenu, Hessen); Teil von Weiss Technik / Weiss Group · Schunk Group, Heuchelheim (seit 1978)",
+"en": "GmbH (Reiskirchen-Lindenstruth near Gießenu, Hesse); part of Weiss Technik / Weiss Group · Schunk Group, Heuchelheim (since 1978)"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "dobrých 250 v Reiskirchenu (oborový článek haustechnikdialog, rok neuveden); skupina Schunk přes 7 000 (tamtéž)",
+"de": "gut 250 in Reiskirchen (Fachartikel haustechnikdialog, Jahr nicht angegeben); Konzern Schunk über 7 000 (ebenda)",
+"en": "and good 250 in Reiskirchen (trade article haustechnikdialog, year not stated); group Schunk over 7 000 (ibid.)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/weiss-klimatechnik-gmbh-2/ (2025)"
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Klimatizační, chladicí a čistoprostorová technika pro průmysl, nemocnice a datová centra; údaje z oborového článku bez uvedení roku; sídlo Reiskirchen, mimo Sasko. Zdroj: https://www.haustechnikdialog.de/News/2772/Perfektes-Klima-wird-in-Reiskirchen-gemacht?print=1 (neuveden)"
 },
 "werner-electronic": {
 "emp_by": {
@@ -7386,33 +7516,38 @@
 },
 "winkler-ag": {
 "legal": {
-"cs": "AG (akciová společnost)",
-"de": "AG (Aktiengesellschaft)",
-"en": "AG (stock corporation)"
+"cs": "AG (dříve Winkler GmbH; Heidelberg; založena 1979) · soukromá společnost",
+"de": "AG (früher Winkler GmbH; Heidelberg; gegründet 1979) · Privatgesellschaft",
+"en": "AG (formerly Winkler GmbH; Heidelberg; founded 1979) · private company"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "přes 200 (vlastní profil v adresáři chemeurope.com, rok neuveden)",
+"de": "über 200 (eigenes Profil im Verzeichnis chemeurope.com, Jahr nicht angegeben)",
+"en": "over 200 (own profile in the chemeurope.com directory, year not stated)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/winkler-ag-2/ (2025)"
+"rel": "verified",
+"relraw": "verified",
+"note": "Flexibilní elektrické topné systémy do 900 °C (topné manžety, vyhřívané hadice, regulátory) vč. řešení pro polovodičovou výrobu a Ex-prostředí; obrat nezveřejněn; sídlo Heidelberg, mimo Sasko. Zdroj: https://www.chemeurope.com/en/companies/2217 (neuveden)"
 },
 "won-ik-quartz-europe-gmbh": {
 "legal": {
-"cs": "GmbH",
-"de": "GmbH",
-"en": "GmbH"
+"cs": "GmbH (Geesthacht u Hamburku; založena v 50. letech jako Westdeutsche Quarzschmelze) · WONIK QnC Corporation, Gumi (Jižní Korea; KOSDAQ: 074600) – skupina WONIK",
+"de": "GmbH (Geesthacht bei Hamburku; gegründet in 50. letech als Westdeutsche Quarzschmelze) · WONIK QnC Corporation, Gumi (Südkorea; KOSDAQ: 074600) – Konzern WONIK",
+"en": "GmbH (Geesthacht near Hamburku; founded in 50. letech as Westdeutsche Quarzschmelze) · WONIK QnC Corporation, Gumi (South Korea; KOSDAQ: 074600) – group WONIK"
 },
 "emp_g": {
-"cs": "<250 nebo <50 mil. EUR (pásmo Silicon Saxony)",
-"de": "<250 oder <50 Mio. EUR (Größenklasse Silicon Saxony)",
-"en": "<250 or <50 million EUR (Silicon Saxony size class)"
+"cs": "neuveden samostatně; skupina Wonik QnC cca 1 200 (2025, databáze EMIS)",
+"de": "nicht separat ausgewiesen; Konzern Wonik QnC ca. 1 200 (2025, Datenbank EMIS)",
+"en": "not reported separately; group Wonik QnC approx. 1 200 (2025, database EMIS)"
 },
-"rel": "estimated",
-"relraw": "estimated",
-"note": "Pásmo/kategorie dle profilu Silicon Saxony; sídlo mimo Sasko – detailní ekonomické údaje nezjišťovány; počet zaměstnanců a obrat nezveřejněny v použitých zdrojích. Zdroj: https://silicon-saxony.de/en/mitglieder/won-ik-quartz-europe-gmbh-2/ (2025)"
+"rev": {
+"cs": "neuvedeno samostatně; skupina Wonik QnC 943,6 mld. KRW (2025, agregátor Craft; 2024: 891,5 mld. KRW podle finanční datové služby)",
+"de": "nicht separat ausgewiesen; Konzern Wonik QnC 943,6 Mrd. KRW (2025, Aggregator Craft; 2024: 891,5 Mrd. KRW laut Finanzdatendienste)",
+"en": "not reported separately; group Wonik QnC 943.6 billion KRW (2025, aggregator Craft; 2024: 891.5 billion KRW per financial data services)"
+},
+"rel": "mixed",
+"relraw": "mixed",
+"note": "Technicky náročné křemenné sklo a díly pro polovodičovou výrobu; skupinové údaje z agregátorů finančních dat (výsledky 2025); pozor: web v kmenových datech (wonik.de) nutno ověřit; sídlo Geesthacht (Šlesvicko-Holštýnsko), mimo Sasko. Zdroj: https://craft.co/wonik-qnc (2025)"
 },
 "x-fab-semiconductor-foundries-gmbh": {
 "legal": {

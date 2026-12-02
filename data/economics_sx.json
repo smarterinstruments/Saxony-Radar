@@ -112,8 +112,8 @@
 "robert-bosch-semiconductor-manufacturing": {
 "legal": {
 "cs": "GmbH · součást skupiny Bosch (Robert Bosch GmbH, Gerlingen)",
-"de": "GmbH · Teil von des Konzerns Bosch (Robert Bosch GmbH, Gerlingen)",
-"en": "GmbH · part of of the group Bosch (Robert Bosch GmbH, Gerlingen)"
+"de": "GmbH · Teil des Konzerns Bosch (Robert Bosch GmbH, Gerlingen)",
+"en": "GmbH · part of the group Bosch (Robert Bosch GmbH, Gerlingen)"
 },
 "emp_by": {
 "cs": "~700 (Drážďany, cílový stav; ~250 při otevření 2021)",
@@ -167,8 +167,8 @@
 "xenon-automatisierungstechnik-gmbh": {
 "legal": {
 "cs": "GmbH · soukromá firma (MBO z Robotronu 1990), sídlo Drážďany",
-"de": "GmbH · Privatunternehmen (MBO aus Robotronu 1990), Sitz Dresden",
-"en": "GmbH · private company (MBO from Robotronu 1990), HQ Dresden"
+"de": "GmbH · Privatunternehmen (MBO aus Robotron 1990), Sitz Dresden",
+"en": "GmbH · private company (MBO from Robotron 1990), HQ Dresden"
 },
 "emp_by": {
 "cs": "313 (Drážďany, futureSAX) / > 400 celkem",
@@ -192,8 +192,8 @@
 "zeiss": {
 "legal": {
 "cs": "GmbH (Carl Zeiss Digital Innovation GmbH) + ZEISS Innovation Hub Dresden · součást skupiny ZEISS (Carl Zeiss AG, Oberkochen); Saxonia Systems AG převzata 2020",
-"de": "GmbH (Carl Zeiss Digital Innovation GmbH) + ZEISS Innovation Hub Dresden · Teil von des Konzerns ZEISS (Carl Zeiss AG, Oberkochen); Saxonia Systems AG übernommen 2020",
-"en": "GmbH (Carl Zeiss Digital Innovation GmbH) + ZEISS Innovation Hub Dresden · part of of the group ZEISS (Carl Zeiss AG, Oberkochen); Saxonia Systems AG acquired 2020"
+"de": "GmbH (Carl Zeiss Digital Innovation GmbH) + ZEISS Innovation Hub Dresden · Teil des Konzerns ZEISS (Carl Zeiss AG, Oberkochen); Saxonia Systems AG übernommen 2020",
+"en": "GmbH (Carl Zeiss Digital Innovation GmbH) + ZEISS Innovation Hub Dresden · part of the group ZEISS (Carl Zeiss AG, Oberkochen); Saxonia Systems AG acquired 2020"
 },
 "emp_by": {
 "cs": "> 230 (ZEISS Digital Innovation Dresden) + 12 (Innovation Hub)",
@@ -247,8 +247,8 @@
 "horiba-europe-gmbh": {
 "legal": {
 "cs": "GmbH · součást skupiny HORIBA, Ltd. (Kjóto); 50 společností ve 29 zemích",
-"de": "GmbH · Teil von des Konzerns HORIBA, Ltd. (Kyoto); 50 Gesellschaft in 29 Ländern",
-"en": "GmbH · part of of the group HORIBA, Ltd. (Kyoto); 50 company in 29 countries"
+"de": "GmbH · Teil des Konzerns HORIBA, Ltd. (Kyoto); 50 Gesellschaft in 29 Ländern",
+"en": "GmbH · part of the group HORIBA, Ltd. (Kyoto); 50 company in 29 countries"
 },
 "rel": "estimated",
 "relraw": "estimated",
@@ -752,7 +752,7 @@
 "technologiezentrumdresden-gmbh": {
 "legal": {
 "cs": "GmbH · sídlo Drážďany (Gostritzer Str. 61); technologické a zakladatelské centrum; partner TUD|excite (MoU 05/2025)",
-"de": "GmbH · Sitz Dresden (Gostritzer Str. 61); Technologie- und Gründer- Zentrum; partner TUD|excite (MoU 05/2025)",
+"de": "GmbH · Sitz Dresden (Gostritzer Str. 61); Technologie- und Gründer- Zentrum; Partner TUD|excite (MoU 05/2025)",
 "en": "GmbH · HQ Dresden (Gostritzer Str. 61); technology and founding centre; partner TUD|excite (MoU 05/2025)"
 },
 "rel": "estimated",
@@ -812,7 +812,7 @@
 },
 "rev": {
 "cs": "~4,7 mld. EUR ročně (EBARA Corporation)",
-"de": "~4,7 Mrd. EUR für Jahr (EBARA Corporation)",
+"de": "~4,7 Mrd. EUR pro Jahr (EBARA Corporation)",
 "en": "~4.7 billion EUR per year (EBARA Corporation)"
 },
 "rel": "verified",
@@ -1337,8 +1337,8 @@
 "4source-electronics-ag": {
 "legal": {
 "cs": "AG (nekotovaná, soukromá; sídlo Drážďany, Glacisstraße 2–6; založena 1999) · soukromí akcionáři; nezávislý distributor elektronických součástek",
-"de": "AG (nicht börsennotiert, privat; Sitz Dresden, Glacisstraße 2–6; gegründet 1999) · private Aktionäre; unabhängig distributor elektronische Bauelemente",
-"en": "AG (not listed, private; HQ Dresden, Glacisstraße 2–6; founded 1999) · private shareholders; independent distributor electronic components"
+"de": "AG (nicht börsennotiert, privat; Sitz Dresden, Glacisstraße 2–6; gegründet 1999) · private Aktionäre; unabhängiger Distributor elektronischer Bauelemente",
+"en": "AG (not listed, private; HQ Dresden, Glacisstraße 2–6; founded 1999) · private shareholders; independent distributor of electronic components"
 },
 "rev": {
 "cs": "51,7 mil. EUR (2023)",
@@ -1367,8 +1367,8 @@
 "nxp-semiconductors-germany-gmbh": {
 "legal": {
 "cs": "GmbH (NXP Semiconductors Germany GmbH, pracoviště Drážďany; dcera NXP Semiconductors N.V., Eindhoven, NASDAQ: NXPI) · NXP Semiconductors N.V.; německá VaV kompetenční centra Hamburg, Mnichov, Drážďany (radar, RF, komunikace; IPCEI ME/CT); Prager Str. 2a",
-"de": "GmbH (NXP Semiconductors Germany GmbH, Standort Dresden; Tochter NXP Semiconductors N.V., Eindhoven, NASDAQ: NXPI) · NXP Semiconductors N.V.; deutsche VaV Kompetenz- Zentrum Hamburg, München, Dresden (radar, RF, Kommunikation; IPCEI ME/CT); Prager Str. 2a",
-"en": "GmbH (NXP Semiconductors Germany GmbH, Dresden site; subsidiary NXP Semiconductors N.V., Eindhoven, NASDAQ: NXPI) · NXP Semiconductors N.V.; German VaV competence centre Hamburg, Munich, Dresden (radar, RF, communications; IPCEI ME/CT); Prager Str. 2a"
+"de": "GmbH (NXP Semiconductors Germany GmbH, Standort Dresden; Tochter NXP Semiconductors N.V., Eindhoven, NASDAQ: NXPI) · NXP Semiconductors N.V.; deutsche F&E Kompetenz- Zentrum Hamburg, München, Dresden (Radar, RF, Kommunikation; IPCEI ME/CT); Prager Str. 2a",
+"en": "GmbH (NXP Semiconductors Germany GmbH, Dresden site; subsidiary NXP Semiconductors N.V., Eindhoven, NASDAQ: NXPI) · NXP Semiconductors N.V.; German R&D competence centre Hamburg, Munich, Dresden (radar, RF, communications; IPCEI ME/CT); Prager Str. 2a"
 },
 "emp_by": {
 "cs": "<250 (pásmo Silicon Saxony)",
@@ -1417,7 +1417,7 @@
 "tekscend-photomask-germany-gmbh": {
 "legal": {
 "cs": "GmbH (dříve Toppan Photomasks Germany GmbH; dcera Tekscend Photomask Corp., Japonsko – ex-Toppan Photomask, s účastí Integral Corporation) · Tekscend Photomask Corp. (Tokio; ~2 000 zaměstnanců celosvětově; investor Integral Corp.); Drážďany Rähnitzer Allee 9 – největší komerční dodavatel EUV masek na světě; společný kampus s AMTC (JV GF + Tekscend)",
-"de": "GmbH (früher Toppan Photomasks Germany GmbH; Tochter Tekscend Photomask Corp., Japan – ex-Toppan Photomask, mit Beteiligung Integral Corporation) · Tekscend Photomask Corp. (Tokio; ~2 000 Beschäftigte weltweit; investor Integral Corp.); Dresden Rähnitzer Allee 9 – größte kommerziell Lieferant EUV Masken auf Welt; gemeinsam Campus mit AMTC (JV GF + Tekscend)",
+"de": "GmbH (früher Toppan Photomasks Germany GmbH; Tochter Tekscend Photomask Corp., Japan – ex-Toppan Photomask, mit Beteiligung Integral Corporation) · Tekscend Photomask Corp. (Tokio; ~2 000 Beschäftigte weltweit; Investor Integral Corp.); Dresden Rähnitzer Allee 9 – größte kommerziell Lieferant EUV Masken auf Welt; gemeinsam Campus mit AMTC (JV GF + Tekscend)",
 "en": "GmbH (formerly Toppan Photomasks Germany GmbH; subsidiary Tekscend Photomask Corp., Japan – ex-Toppan Photomask, with participation Integral Corporation) · Tekscend Photomask Corp. (Tokyo; ~2 000 employees worldwide; investor Integral Corp.); Dresden Rähnitzer Allee 9 – largest commercial supplier EUV masks on world; joint campus with AMTC (JV GF + Tekscend)"
 },
 "emp_by": {
@@ -1677,7 +1677,7 @@
 "fath-gmbh": {
 "legal": {
 "cs": "GmbH (rodinná Fäth Group, založena 2004; od 2016 strategický partner Bürkert Fluid Control Systems) · rodinný podnik (Fäth Group), sídlo Klipphausen u Drážďan; 8 lokalit; partner Bürkert",
-"de": "GmbH (Familien- Fäth Group, gegründet 2004; seit 2016 strategischer partner Bürkert Fluid Control Systems) · Familienunternehmen (Fäth Group), Sitz Klipphausen bei Dresden; 8 Standorte; partner Bürkert",
+"de": "GmbH (Familien- Fäth Group, gegründet 2004; seit 2016 strategischer Partner Bürkert Fluid Control Systems) · Familienunternehmen (Fäth Group), Sitz Klipphausen bei Dresden; 8 Standorte; Partner Bürkert",
 "en": "GmbH (family-owned Fäth Group, founded 2004; since 2016 strategic partner Bürkert Fluid Control Systems) · family business (Fäth Group), HQ Klipphausen near Dresden; 8 sites; partner Bürkert"
 },
 "emp_by": {
@@ -1747,8 +1747,8 @@
 },
 "emp_by": {
 "cs": ">30 (sídlo Drážďany; údaj z profilu na job portálu HTW Dresden, neaktuální)",
-"de": ">30 (Sitz Dresden; Angabe aus Profil auf job Portal HTW Dresden, veraltet)",
-"en": ">30 (HQ Dresden; figure from profile on job portal HTW Dresden, outdated)"
+"de": ">30 (Sitz Dresden; Angabe aus dem Profil auf dem Jobportal der HTW Dresden, veraltet)",
+"en": ">30 (HQ Dresden; figure from the profile on the job portal of HTW Dresden, outdated)"
 },
 "rel": "estimated",
 "relraw": "estimated",
@@ -1913,7 +1913,7 @@
 "legal": {
 "cs": "GmbH (evropská pobočka PEER Group Inc., Kitchener-Waterloo, Kanada; sídlo Drážďany) · PEER Group Inc. (soukromě vlastněná, založena 1992)",
 "de": "GmbH (europäische Niederlassung PEER Group Inc., Kitchener-Waterloo, Kanada; Sitz Dresden) · PEER Group Inc. (in Privatbesitz, gegründet 1992)",
-"en": "GmbH (European branch PEER Group Inc., Kitchener-Waterloo, Kanada; HQ Dresden) · PEER Group Inc. (privately owned, founded 1992)"
+"en": "GmbH (European branch PEER Group Inc., Kitchener-Waterloo, Canada; HQ Dresden) · PEER Group Inc. (privately owned, founded 1992)"
 },
 "emp_by": {
 "cs": "<50 nebo <10 mil. EUR (pásmo Silicon Saxony; počet v Drážďanech nezveřejněn)",
@@ -2252,8 +2252,8 @@
 "cws-cleanrooms-deutschland-gmbh-co-kg": {
 "legal": {
 "cs": "GmbH & Co. KG (sídlo Dreieich, HRA 42883 Offenbach; komplementář CWS Cleanrooms International GmbH, Duisburg); reinraumová prádelna Radeburg u Drážďan (otevřena 9/2017) · CWS Group (Duisburg; Haniel); prádelna v Radeburgu postavena jako Initial Cleanrooms, od fúze s CWS-boco součást CWS",
-"de": "GmbH & Co. KG (Sitz Dreieich, HRA 42883 Offenbach; Komplementär CWS Cleanrooms International GmbH, Duisburg); Reinraum- Wäscherei Radeburg bei Dresden (eröffnet 9/2017) · CWS Group (Duisburg; Haniel); Wäscherei in Radeburgu gebaut als Initial Cleanrooms, seit Fusion mit CWS-boco Teil von CWS",
-"en": "GmbH & Co. KG (HQ Dreieich, HRA 42883 Offenbach; general partner CWS Cleanrooms International GmbH, Duisburg); cleanroom laundry Radeburg near Dresden (opened 9/2017) · CWS Group (Duisburg; Haniel); laundry in Radeburgu built as Initial Cleanrooms, since merger with CWS-boco part of CWS"
+"de": "GmbH & Co. KG (Sitz Dreieich, HRA 42883 Offenbach; Komplementär CWS Cleanrooms International GmbH, Duisburg); Reinraum- Wäscherei Radeburg bei Dresden (eröffnet 9/2017) · CWS Group (Duisburg; Haniel); Wäscherei in Radeburg gebaut als Initial Cleanrooms, seit Fusion mit CWS-boco Teil von CWS",
+"en": "GmbH & Co. KG (HQ Dreieich, HRA 42883 Offenbach; general partner CWS Cleanrooms International GmbH, Duisburg); cleanroom laundry Radeburg near Dresden (opened 9/2017) · CWS Group (Duisburg; Haniel); laundry in Radeburg built as Initial Cleanrooms, since merger with CWS-boco part of CWS"
 },
 "emp_by": {
 "cs": "~70 pracovních míst plánováno při výstavbě prádelny Radeburg (2016)",
@@ -2407,7 +2407,7 @@
 },
 "rev": {
 "cs": ">60 mil. EUR (ročně; dle profilu Silicon Saxony DE – EN verze uvádí 200 zam. a >50 mil. EUR)",
-"de": ">60 Mio. EUR (für Jahr; laut Profil Silicon Saxony DE – EN Version nennt 200 MA und >50 Mio. EUR)",
+"de": ">60 Mio. EUR (pro Jahr; laut Profil Silicon Saxony DE – EN Version nennt 200 MA und >50 Mio. EUR)",
 "en": ">60 million EUR (per year; per profile Silicon Saxony DE – EN version lists 200 staff and >50 million EUR)"
 },
 "rel": "verified",
@@ -2712,7 +2712,7 @@
 "flexora-gmbh": {
 "legal": {
 "cs": "GmbH (založena 2022 jako spin-off TU Dresden/IAP; HRB 43411 Dresden) · Zakladatelé; seed investoři TGFS Technologiegründerfonds Sachsen, TUDAG a soukromý investor (11/2024, sedmimístná částka)",
-"de": "GmbH (gegründet 2022 als spin-off TU Dresden/IAP; HRB 43411 Dresden) · Gründer; seed Investoren TGFS Technologiegründerfonds Sachsen, TUDAG und privat investor (11/2024, siebenstelliger Betrag)",
+"de": "GmbH (gegründet 2022 als spin-off TU Dresden/IAP; HRB 43411 Dresden) · Gründer; seed Investoren TGFS Technologiegründerfonds Sachsen, TUDAG und privater Investor (11/2024, siebenstelliger Betrag)",
 "en": "GmbH (founded 2022 as spin-off TU Dresden/IAP; HRB 43411 Dresden) · founders; seed investors TGFS Technologiegründerfonds Sachsen, TUDAG and private investor (11/2024, seven-figure amount)"
 },
 "emp_by": {
@@ -2877,7 +2877,7 @@
 "danco-technik-anlagen-und-komponententec": {
 "legal": {
 "cs": "GmbH (DANCO-Technik GmbH; založena 1996; sídlo Heidenau) · Soukromě vlastněná; partner švédského výrobce HEMI Heating",
-"de": "GmbH (DANCO-Technik GmbH; gegründet 1996; Sitz Heidenau) · in Privatbesitz; partner des schwedischen Hersteller HEMI Heating",
+"de": "GmbH (DANCO-Technik GmbH; gegründet 1996; Sitz Heidenau) · in Privatbesitz; Partner des schwedischen Herstellers HEMI Heating",
 "en": "GmbH (DANCO-Technik GmbH; founded 1996; HQ Heidenau) · privately owned; partner of the Swedish manufacturer HEMI Heating"
 },
 "emp_by": {
@@ -3337,8 +3337,8 @@
 "flowlogix-gmbh": {
 "legal": {
 "cs": "GmbH (HRB 38570 Dresden, zapsána 22. 1. 2019; spin-off Institutu technické logistiky TU Dresden) · Soukromě vlastněná (zakladatelé – absolventi TU Dresden); bez externího financování dle agregátoru",
-"de": "GmbH (HRB 38570 Dresden, eingetragen 22. 1. 2019; spin-off Institutu technische Logistik TU Dresden) · in Privatbesitz (Gründer – Absolventen TU Dresden); ohne externe Finanzierung laut Aggregator",
-"en": "GmbH (HRB 38570 Dresden, registered 22. 1. 2019; spin-off Institutu technical logistics TU Dresden) · privately owned (founders – alumni TU Dresden); no external funding per aggregator"
+"de": "GmbH (HRB 38570 Dresden, eingetragen 22. 1. 2019; Spin-off des Instituts für Technische Logistik der TU Dresden) · in Privatbesitz (Gründer – Absolventen TU Dresden); ohne externe Finanzierung laut Aggregator",
+"en": "GmbH (HRB 38570 Dresden, registered 22. 1. 2019; spin-off of the Institute of Technical Logistics at TU Dresden) · privately owned (founders – alumni TU Dresden); no external funding per aggregator"
 },
 "emp_by": {
 "cs": "8 (dle profilu techl.eu; rok neuveden) – pásmo Silicon Saxony <50",
@@ -3622,8 +3622,8 @@
 "accretech-europe-gmbh": {
 "legal": {
 "cs": "GmbH (Mnichov, založena 1989) · Tokyo Seimitsu Co., Ltd., Tokio (TSE 7729) – 100% dceřiná společnost; pobočky Itálie, Francie, UK, Maďarsko, Turecko",
-"de": "GmbH (München, gegründet 1989) · Tokyo Seimitsu Co., Ltd., Tokio (TSE 7729) – 100% Tochtergesellschaft; Niederlassungen Italien, Frankreich, UK, Ungarn, Turecko",
-"en": "GmbH (Munich, founded 1989) · Tokyo Seimitsu Co., Ltd., Tokyo (TSE 7729) – 100% subsidiary; branches Italy, France, UK, Hungary, Turecko"
+"de": "GmbH (München, gegründet 1989) · Tokyo Seimitsu Co., Ltd., Tokio (TSE 7729) – 100% Tochtergesellschaft; Niederlassungen Italien, Frankreich, UK, Ungarn, Türkei",
+"en": "GmbH (Munich, founded 1989) · Tokyo Seimitsu Co., Ltd., Tokyo (TSE 7729) – 100% subsidiary; branches Italy, France, UK, Hungary, Turkey"
 },
 "emp_g": {
 "cs": "přes 3 000 (skupina Tokyo Seimitsu, profil Silicon Saxony)",
@@ -3647,12 +3647,12 @@
 },
 "emp_g": {
 "cs": "~19 000 (síť Actemium celosvětově, 300 business units, 35 zemí; vlastní text v profilu Silicon Saxony)",
-"de": "~19 000 (Netzwerk Actemium weltweit, 300 business units, 35 Länder; eigene text im Silicon-Saxony-Profil)",
+"de": "~19 000 (Netzwerk Actemium weltweit, 300 business units, 35 Länder; eigener Text im Silicon-Saxony-Profil)",
 "en": "~19 000 (network Actemium worldwide, 300 business units, 35 countries; own text in the Silicon Saxony profile)"
 },
 "rev": {
 "cs": ">2 mld. EUR (síť Actemium; vlastní text v profilu Silicon Saxony)",
-"de": ">2 Mrd. EUR (Netzwerk Actemium; eigene text im Silicon-Saxony-Profil)",
+"de": ">2 Mrd. EUR (Netzwerk Actemium; eigener Text im Silicon-Saxony-Profil)",
 "en": ">2 billion EUR (network Actemium; own text in the Silicon Saxony profile)"
 },
 "rel": "mixed",
@@ -3717,8 +3717,8 @@
 "afpro-filters-gmbh": {
 "legal": {
 "cs": "GmbH (Bönen, Severní Porýní-Vestfálsko) · AFPRO Filters B.V., Alkmaar (Nizozemsko, založena 1979) – součást Filtration Group, kterou převzala Parker Hannifin",
-"de": "GmbH (Bönen, Nordrhein-Westfalen) · AFPRO Filters B.V., Alkmaar (Niederlande, gegründet 1979) – Teil von Filtration Group, kterou übernahm Parker Hannifin",
-"en": "GmbH (Bönen, North Rhine-Westphalia) · AFPRO Filters B.V., Alkmaar (Netherlands, founded 1979) – part of Filtration Group, kterou acquired Parker Hannifin"
+"de": "GmbH (Bönen, Nordrhein-Westfalen) · AFPRO Filters B.V., Alkmaar (Niederlande, gegründet 1979) – Teil von Filtration Group, die von Parker Hannifin übernommen wurde",
+"en": "GmbH (Bönen, North Rhine-Westphalia) · AFPRO Filters B.V., Alkmaar (Netherlands, founded 1979) – part of Filtration Group, which was acquired by Parker Hannifin"
 },
 "emp_g": {
 "cs": "cca 160 (skupina AFPRO, agregátor, neověřeno); AFPRO Filters B.V. 38 (výkaz dle agregátoru, neověřeno)",
@@ -3957,8 +3957,8 @@
 "asys-automatic-systems-gmbh-co-kg": {
 "legal": {
 "cs": "GmbH & Co. KG (Dornstadt u Ulmu, Bádensko-Württembersko); holdingem skupiny je ASYS Automatisierungssysteme GmbH · soukromě vlastněná skupina ASYS Group (založena 1992)",
-"de": "GmbH & Co. KG (Dornstadt bei Ulmu, Baden-Württemberg); holdingem des Konzerns je ASYS Automatisierungssysteme GmbH · in Privatbesitz Konzern ASYS Group (gegründet 1992)",
-"en": "GmbH & Co. KG (Dornstadt near Ulmu, Baden-Württemberg); holdingem of the group je ASYS Automatisierungssysteme GmbH · privately owned group ASYS Group (founded 1992)"
+"de": "GmbH & Co. KG (Dornstadt bei Ulm, Baden-Württemberg); Holding des Konzerns ist ASYS Automatisierungssysteme GmbH · in Privatbesitz Konzern ASYS Group (gegründet 1992)",
+"en": "GmbH & Co. KG (Dornstadt near Ulm, Baden-Württemberg); the group holding company is ASYS Automatisierungssysteme GmbH · privately owned group ASYS Group (founded 1992)"
 },
 "emp_g": {
 "cs": "1 001–5 000 (pásmo, profil zaměstnavatele StepStone); cca 1 250 (adresář ENF Solar, neověřeno)",
@@ -3977,8 +3977,8 @@
 "atp-planungs-gmbh": {
 "legal": {
 "cs": "Planungs GmbH; holdingem skupiny je ATP Planungs- und Beteiligungs AG (Innsbruck, FN 186368x) · soukromě vlastněná skupina (partnerská struktura ATP)",
-"de": "Planungs GmbH; holdingem des Konzerns je ATP Planungs- und Beteiligungs AG (Innsbruck, FN 186368x) · in Privatbesitz Konzern (Partnerstruktur ATP)",
-"en": "Planungs GmbH; holdingem of the group je ATP Planungs- und Beteiligungs AG (Innsbruck, FN 186368x) · privately owned group (ATP partner structure)"
+"de": "Planungs GmbH; Holding des Konzerns ist ATP Planungs- und Beteiligungs AG (Innsbruck, FN 186368x) · in Privatbesitz Konzern (Partnerstruktur ATP)",
+"en": "Planungs GmbH; the group holding company is ATP Planungs- und Beteiligungs AG (Innsbruck, FN 186368x) · privately owned group (ATP partner structure)"
 },
 "emp_g": {
 "cs": "přes 1 500 (skupina ATP architekten ingenieure, 14 evropských poboček, údaj WKO 2026)",
@@ -4042,8 +4042,8 @@
 },
 "emp_g": {
 "cs": "800 (vlastní zpráva „Mitarbeiterzahl erreicht 800“ na webu firmy; rok neuveden) – Bayern International uvádí 230 v Ambergu",
-"de": "800 (eigene Meldung „Mitarbeiterzahl erreicht 800“ auf Website Unternehmens; Jahr nicht angegeben) – Bayern International nennt 230 in Ambergu",
-"en": "800 (own news item „Mitarbeiterzahl erreicht 800“ on website company; year not stated) – Bayern International lists 230 in Ambergu"
+"de": "800 (eigene Meldung „Mitarbeiterzahl erreicht 800“ auf Website Unternehmens; Jahr nicht angegeben) – Bayern International nennt 230 in Amberg",
+"en": "800 (own news item „Mitarbeiterzahl erreicht 800“ on website company; year not stated) – Bayern International lists 230 in Amberg"
 },
 "rev": {
 "cs": "~135 mil. EUR (FY2023 dle agregátoru craft.co – neověřeno)",
@@ -4162,13 +4162,13 @@
 },
 "emp_g": {
 "cs": "neuveden (vlastní údaj Bosch Sensortec nezveřejněn); skupina Bosch v Reutlingenu cca 10 000 (2025)",
-"de": "neuveden (eigene Angabe Bosch Sensortec nicht veröffentlicht); Konzern Bosch in Reutlingenu ca. 10 000 (2025)",
-"en": "neuveden (own figure Bosch Sensortec not published); group Bosch in Reutlingenu approx. 10 000 (2025)"
+"de": "nicht angegeben (eigene Angabe Bosch Sensortec nicht veröffentlicht); Konzern Bosch in Reutlingen ca. 10 000 (2025)",
+"en": "not stated (own figure Bosch Sensortec not published); group Bosch in Reutlingen approx. 10 000 (2025)"
 },
 "rev": {
 "cs": "neuvedeno (dceřiná společnost nezveřejňuje samostatně); 2024 dodala přes 1 mld. MEMS senzorů",
-"de": "neuvedeno (Tochtergesellschaft weist nicht separat aus); 2024 über 1 Mrd. MEMS-Sensoren ausgeliefert",
-"en": "neuvedeno (subsidiary does not report separately); over 1 billion MEMS sensors shipped in 2024"
+"de": "nicht angegeben (Tochtergesellschaft weist nicht separat aus); 2024 über 1 Mrd. MEMS-Sensoren ausgeliefert",
+"en": "not stated (subsidiary does not report separately); over 1 billion MEMS sensors shipped in 2024"
 },
 "rel": "mixed",
 "relraw": "mixed",
@@ -4287,13 +4287,13 @@
 "camline-gmbh": {
 "legal": {
 "cs": "GmbH (Petershausen u Mnichova; HRB 88821 Mnichov, založena 1989); mateřská Elisa camLine Holding GmbH · Elisa IndustrIQ / Elisa Oyj, Helsinky (od ledna 2021)",
-"de": "GmbH (Petershausen bei München; HRB 88821 München, gegründet 1989); Muttergesellschaft Elisa camLine Holding GmbH · Elisa IndustrIQ / Elisa Oyj, Helsinky (seit ledna 2021)",
-"en": "GmbH (Petershausen near Munich; HRB 88821 Munich, founded 1989); parent company Elisa camLine Holding GmbH · Elisa IndustrIQ / Elisa Oyj, Helsinky (since ledna 2021)"
+"de": "GmbH (Petershausen bei München; HRB 88821 München, gegründet 1989); Muttergesellschaft Elisa camLine Holding GmbH · Elisa IndustrIQ / Elisa Oyj, Helsinki (seit Januar 2021)",
+"en": "GmbH (Petershausen near Munich; HRB 88821 Munich, founded 1989); parent company Elisa camLine Holding GmbH · Elisa IndustrIQ / Elisa Oyj, Helsinki (since January 2021)"
 },
 "emp_g": {
 "cs": "neuveden (vlastní údaj nezveřejněn); přes 1 200 zákazníků v 50 zemích (vlastní údaj)",
-"de": "neuveden (eigene Angabe nicht veröffentlicht); über 1 200 Kunden in 50 Ländern (eigene Angabe)",
-"en": "neuveden (own figure not published); over 1.200 customers in 50 countries (own figure)"
+"de": "nicht angegeben (eigene Angabe nicht veröffentlicht); über 1 200 Kunden in 50 Ländern (eigene Angabe)",
+"en": "not stated (own figure not published); over 1.200 customers in 50 countries (own figure)"
 },
 "rel": "estimated",
 "relraw": "estimated",
@@ -4522,8 +4522,8 @@
 "daikin-chemical-europe-gmbh": {
 "legal": {
 "cs": "GmbH (Düsseldorf, HRB 28249; založena 1992; evropská centrála chemické divize Daikin) · 100% dceřiná společnost DAIKIN INDUSTRIES Ltd., Ósaka (Japonsko)",
-"de": "GmbH (Düsseldorf, HRB 28249; gegründet 1992; europäische Zentrale der Chemiesparte Daikin) · 100% Tochtergesellschaft DAIKIN INDUSTRIES Ltd., Ósaka (Japan)",
-"en": "GmbH (Düsseldorf, HRB 28249; founded 1992; European headquarters of the Daikin chemicals division) · 100% subsidiary DAIKIN INDUSTRIES Ltd., Ósaka (Japan)"
+"de": "GmbH (Düsseldorf, HRB 28249; gegründet 1992; europäische Zentrale der Chemiesparte Daikin) · 100% Tochtergesellschaft DAIKIN INDUSTRIES Ltd., Osaka (Japan)",
+"en": "GmbH (Düsseldorf, HRB 28249; founded 1992; European headquarters of the Daikin chemicals division) · 100% subsidiary DAIKIN INDUSTRIES Ltd., Osaka (Japan)"
 },
 "emp_g": {
 "cs": "137 v průměru (Daikin Chemical Europe GmbH, FY 2024/25, výroční zpráva); předchozí rok 127",
@@ -4602,7 +4602,7 @@
 },
 "emp_g": {
 "cs": "~780 (skupina Dockweiler celosvětově; vlastní text v profilu Silicon Saxony)",
-"de": "~780 (Konzern Dockweiler weltweit; eigene text im Silicon-Saxony-Profil)",
+"de": "~780 (Konzern Dockweiler weltweit; eigener Text im Silicon-Saxony-Profil)",
 "en": "~780 (group Dockweiler worldwide; own text in the Silicon Saxony profile)"
 },
 "rev": {
@@ -4637,8 +4637,8 @@
 "dream-chip-technologies-gmbh": {
 "legal": {
 "cs": "GmbH (Garbsen u Hannoveru; založena 1990 jako Sican, od 2010 management buy-out) · Tessolve Semiconductor (Indie) – akvizice oznámena v listopadu 2024",
-"de": "GmbH (Garbsen bei Hannoveru; gegründet 1990 als Sican, seit 2010 management buy-out) · Tessolve Semiconductor (Indie) – Übernahme angekündigt in listopadu 2024",
-"en": "GmbH (Garbsen near Hannoveru; founded 1990 as Sican, since 2010 management buy-out) · Tessolve Semiconductor (Indie) – acquisition announced in listopadu 2024"
+"de": "GmbH (Garbsen bei Hannover; gegründet 1990 als Sican, seit 2010 management buy-out) · Tessolve Semiconductor (Indie) – Übernahme angekündigt im November 2024",
+"en": "GmbH (Garbsen near Hanover; founded 1990 as Sican, since 2010 management buy-out) · Tessolve Semiconductor (Indie) – acquisition announced in November 2024"
 },
 "emp_g": {
 "cs": "více než 120 inženýrů v Německu a Nizozemsku (vlastní profil v katalogu Design & Reuse, rok neuveden); 74 (agregátor, neověřeno)",
@@ -4667,13 +4667,13 @@
 "edag-production-solutions-gmbh-co-kg": {
 "legal": {
 "cs": "GmbH & Co. KG · EDAG Engineering Group AG (kotovaná, Frankfurt; segment Production Solutions)",
-"de": "GmbH & Co. KG · EDAG Engineering Group AG (börsennotiert, Frankfurt; segment Production Solutions)",
-"en": "GmbH & Co. KG · EDAG Engineering Group AG (listed, Frankfurt; segment Production Solutions)"
+"de": "GmbH & Co. KG · EDAG Engineering Group AG (börsennotiert, Frankfurt; Segment Production Solutions)",
+"en": "GmbH & Co. KG · EDAG Engineering Group AG (listed, Frankfurt; Production Solutions segment)"
 },
 "rev": {
 "cs": "111,5 mil. EUR (segment EDAG Production Solutions, 2025); 714,0 mil. EUR (EDAG Group, 2025)",
-"de": "111,5 Mio. EUR (segment EDAG Production Solutions, 2025); 714,0 Mio. EUR (EDAG Group, 2025)",
-"en": "111.5 million EUR (segment EDAG Production Solutions, 2025); 714.0 million EUR (EDAG Group, 2025)"
+"de": "111,5 Mio. EUR (Segment EDAG Production Solutions, 2025); 714,0 Mio. EUR (EDAG Group, 2025)",
+"en": "111.5 million EUR (EDAG Production Solutions segment, 2025); 714.0 million EUR (EDAG Group, 2025)"
 },
 "rel": "verified",
 "relraw": "verified",
@@ -4867,8 +4867,8 @@
 "fei-germany-gmbh": {
 "legal": {
 "cs": "GmbH (Dreieich u Frankfurtu) – německá dceřiná společnost pro elektronovou mikroskopii (dříve FEI Company) · Thermo Fisher Scientific Inc., Waltham, MA (NYSE: TMO)",
-"de": "GmbH (Dreieich bei Frankfurt) – deutsche Tochtergesellschaft für elektronovou mikroskopii (früher FEI Company) · Thermo Fisher Scientific Inc., Waltham, MA (NYSE: TMO)",
-"en": "GmbH (Dreieich near Frankfurt) – German subsidiary for elektronovou mikroskopii (formerly FEI Company) · Thermo Fisher Scientific Inc., Waltham, MA (NYSE: TMO)"
+"de": "GmbH (Dreieich bei Frankfurt) – deutsche Tochtergesellschaft für Elektronenmikroskopie (früher FEI Company) · Thermo Fisher Scientific Inc., Waltham, MA (NYSE: TMO)",
+"en": "GmbH (Dreieich near Frankfurt) – German subsidiary for electron microscopy (formerly FEI Company) · Thermo Fisher Scientific Inc., Waltham, MA (NYSE: TMO)"
 },
 "emp_g": {
 "cs": "neuveden samostatně; skupina Thermo Fisher cca 125 000 (2025)",
@@ -4887,8 +4887,8 @@
 "ferrotec-europe-gmbh": {
 "legal": {
 "cs": "GmbH (hlavní sídlo Frankfurt nad Mohanem – The Squaire; výroba a prodej Unterensingen u Stuttgartu) · Ferrotec Corporation (do 7/2025 Ferrotec Holdings), Tokio (TSE: 6890)",
-"de": "GmbH (Haupt- Sitz Frankfurt am Main – The Squaire; Fertigung und Verkauf Unterensingen bei Stuttgartu) · Ferrotec Corporation (bis 7/2025 Ferrotec Holdings), Tokio (TSE: 6890)",
-"en": "GmbH (main HQ Frankfurt am Main – The Squaire; manufacturing and sale Unterensingen near Stuttgartu) · Ferrotec Corporation (until 7/2025 Ferrotec Holdings), Tokyo (TSE: 6890)"
+"de": "GmbH (Haupt- Sitz Frankfurt am Main – The Squaire; Fertigung und Verkauf Unterensingen bei Stuttgart) · Ferrotec Corporation (bis 7/2025 Ferrotec Holdings), Tokio (TSE: 6890)",
+"en": "GmbH (main HQ Frankfurt am Main – The Squaire; manufacturing and sale Unterensingen near Stuttgart) · Ferrotec Corporation (until 7/2025 Ferrotec Holdings), Tokyo (TSE: 6890)"
 },
 "emp_g": {
 "cs": "neuveden samostatně; skupina Ferrotec cca 15 980 (FY 2024/25, finanční datová služba)",
@@ -5107,8 +5107,8 @@
 "industriepark-lausitz-basf-infraservice-": {
 "legal": {
 "cs": "GmbH · BASF SE (Ludwigshafen) – BASF InfraService & Solutions Lausitz GmbH je provozovatel Industrieparku Lausitz (Schwarzheide, Braniborsko; součást BASF od 1990)",
-"de": "GmbH · BASF SE (Ludwigshafen) – BASF InfraService & Solutions Lausitz GmbH je Betreiber Industrieparku Lausitz (Schwarzheide, Braniborsko; Teil von BASF seit 1990)",
-"en": "GmbH · BASF SE (Ludwigshafen) – BASF InfraService & Solutions Lausitz GmbH je operator Industrieparku Lausitz (Schwarzheide, Braniborsko; part of BASF since 1990)"
+"de": "GmbH · BASF SE (Ludwigshafen) – BASF InfraService & Solutions Lausitz GmbH ist Betreiber des Industrieparks Lausitz (Schwarzheide, Brandenburg; Teil von BASF seit 1990)",
+"en": "GmbH · BASF SE (Ludwigshafen) – BASF InfraService & Solutions Lausitz GmbH is the operator of Industriepark Lausitz (Schwarzheide, Brandenburg; part of BASF since 1990)"
 },
 "emp_g": {
 "cs": ">900 (BASF InfraService & Solutions Lausitz GmbH); ~2 000 (celý areál Schwarzheide dle vlastního profilu); 2 176 (BASF Schwarzheide GmbH k 31. 12. 2022)",
@@ -5142,8 +5142,8 @@
 },
 "rev": {
 "cs": "673,7 mil. USD (INFICON Group, 2025 – rekord, +0,4 %)",
-"de": "673,7 Mio. USD (INFICON Group, 2025 – rekord, +0,4 %)",
-"en": "673.7 million USD (INFICON Group, 2025 – rekord, +0.4 %)"
+"de": "673,7 Mio. USD (INFICON Group, 2025 – Rekord, +0,4 %)",
+"en": "673.7 million USD (INFICON Group, 2025 – record, +0.4 %)"
 },
 "rel": "verified",
 "relraw": "verified",
@@ -5202,8 +5202,8 @@
 "inova-semiconductors-gmbh": {
 "legal": {
 "cs": "GmbH (Mnichov; od ledna 2025 nové sídlo Zielstattstraße; založena 1999) · soukromá společnost (fabless)",
-"de": "GmbH (München; seit ledna 2025 neu Sitz Zielstattstraße; gegründet 1999) · Privatgesellschaft (fabless)",
-"en": "GmbH (Munich; since ledna 2025 new HQ Zielstattstraße; founded 1999) · private company (fabless)"
+"de": "GmbH (München; seit Januar 2025 neu Sitz Zielstattstraße; gegründet 1999) · Privatgesellschaft (fabless)",
+"en": "GmbH (Munich; since January 2025 new HQ Zielstattstraße; founded 1999) · private company (fabless)"
 },
 "rel": "estimated",
 "relraw": "estimated",
@@ -5212,8 +5212,8 @@
 "integrated-dynamics-engineering-gmbh": {
 "legal": {
 "cs": "GmbH (Raunheim u Frankfurtu; založena 1990 ve Flörsheimu); skupina IDE s pobočkami v USA (Randolph, MA) a Japonsku · Aalberts N.V., Utrecht (Euronext Amsterdam) – od 2008, divize Aalberts advanced mechatronics / SMT",
-"de": "GmbH (Raunheim bei Frankfurt; gegründet 1990 in Flörsheimu); Konzern IDE mit Niederlassungen in USA (Randolph, MA) und Japonsku · Aalberts N.V., Utrecht (Euronext Amsterdam) – seit 2008, Sparte Aalberts advanced mechatronics / SMT",
-"en": "GmbH (Raunheim near Frankfurt; founded 1990 in Flörsheimu); group IDE with branches in USA (Randolph, MA) and Japonsku · Aalberts N.V., Utrecht (Euronext Amsterdam) – since 2008, division Aalberts advanced mechatronics / SMT"
+"de": "GmbH (Raunheim bei Frankfurt; gegründet 1990 in Flörsheim); Konzern IDE mit Niederlassungen in USA (Randolph, MA) und Japan · Aalberts N.V., Utrecht (Euronext Amsterdam) – seit 2008, Sparte Aalberts advanced mechatronics / SMT",
+"en": "GmbH (Raunheim near Frankfurt; founded 1990 in Flörsheim); group IDE with branches in USA (Randolph, MA) and Japan · Aalberts N.V., Utrecht (Euronext Amsterdam) – since 2008, division Aalberts advanced mechatronics / SMT"
 },
 "rel": "estimated",
 "relraw": "estimated",
@@ -5272,8 +5272,8 @@
 },
 "emp_g": {
 "cs": "~1 000 (celosvětově; vlastní text v profilu Silicon Saxony) – 2022: 1 007 celosvětově, 742 v Německu (vlastní prezentace)",
-"de": "~1 000 (weltweit; eigene text im Silicon-Saxony-Profil) – 2022: 1 007 weltweit, 742 in Deutschland (eigene prezentace)",
-"en": "~1 000 (worldwide; own text in the Silicon Saxony profile) – 2022: 1 007 worldwide, 742 in Germany (own prezentace)"
+"de": "~1 000 (weltweit; eigener Text im Silicon-Saxony-Profil) – 2022: 1 007 weltweit, 742 in Deutschland (eigene Präsentation)",
+"en": "~1 000 (worldwide; own text in the Silicon Saxony profile) – 2022: 1 007 worldwide, 742 in Germany (own presentation)"
 },
 "rel": "verified",
 "relraw": "verified",
@@ -5303,7 +5303,7 @@
 "emp_g": {
 "cs": "130 (vlastní firemní profil v tiskovém servisu, rok neuveden); nový výrobní a technologický komplex v Jeně pro cca 140 pracovníků (2019)",
 "de": "130 (eigenes Firmenprofil im Presseportal, Jahr nicht angegeben); neuer Produktions- und Technologiekomplex in Jena für ca. 140 Beschäftigte (2019)",
-"en": "130 (own company profile on and press portal, year not stated); new production and technology complex in Jena for approx. 140 staff (2019)"
+"en": "130 (own company profile on a press portal, year not stated); new production and technology complex in Jena for approx. 140 staff (2019)"
 },
 "rel": "verified",
 "relraw": "verified",
@@ -5312,8 +5312,8 @@
 "keyence-deutschland-gmbh": {
 "legal": {
 "cs": "GmbH · KEYENCE Corporation (Ósaka, Japonsko; TSE 6861; založena 1974) – německá prodejní dcera",
-"de": "GmbH · KEYENCE Corporation (Ósaka, Japan; TSE 6861; gegründet 1974) – deutsche Vertriebs- Tochter",
-"en": "GmbH · KEYENCE Corporation (Ósaka, Japan; TSE 6861; founded 1974) – German sales subsidiary"
+"de": "GmbH · KEYENCE Corporation (Osaka, Japan; TSE 6861; gegründet 1974) – deutsche Vertriebs- Tochter",
+"en": "GmbH · KEYENCE Corporation (Osaka, Japan; TSE 6861; founded 1974) – German sales subsidiary"
 },
 "emp_g": {
 "cs": "12 261 (KEYENCE celosvětově k 20. 3. 2025)",
@@ -5412,8 +5412,8 @@
 "kretz-wahl-gebaudetechnik-gmbh-co-kg": {
 "legal": {
 "cs": "GmbH & Co. KG (Fernwald-Steinbach u Gießenu, Hesensko; HRA 1497 Gießen; založena 1979); holding KLE Holding GmbH, sesterská Kretz + Wahl Service GmbH & Co. KG · skupina KLE; podle M&A databáze s účastí investora Hannover Finanz",
-"de": "GmbH & Co. KG (Fernwald-Steinbach bei Gießenu, Hessen; HRA 1497 Gießen; gegründet 1979); holding KLE Holding GmbH, Schwester- Kretz + Wahl Service GmbH & Co. KG · Konzern KLE; laut M&A-Datenbank mit Beteiligung des Investors Hannover Finanz",
-"en": "GmbH & Co. KG (Fernwald-Steinbach near Gießenu, Hesse; HRA 1497 Gießen; founded 1979); holding KLE Holding GmbH, sister Kretz + Wahl Service GmbH & Co. KG · group KLE; per M&A database with participation of investor Hannover Finanz"
+"de": "GmbH & Co. KG (Fernwald-Steinbach bei Gießen, Hessen; HRA 1497 Gießen; gegründet 1979); holding KLE Holding GmbH, Schwester- Kretz + Wahl Service GmbH & Co. KG · Konzern KLE; laut M&A-Datenbank mit Beteiligung des Investors Hannover Finanz",
+"en": "GmbH & Co. KG (Fernwald-Steinbach near Gießen, Hesse; HRA 1497 Gießen; founded 1979); holding KLE Holding GmbH, sister Kretz + Wahl Service GmbH & Co. KG · group KLE; per M&A database with participation of investor Hannover Finanz"
 },
 "emp_g": {
 "cs": "cca 140 (rozhovor s vedením skupiny KLE, Wirtschaftsforum, rok neuveden)",
@@ -5422,7 +5422,7 @@
 },
 "rev": {
 "cs": "cca 40 mil. EUR ročně (rozhovor s vedením skupiny KLE, Wirtschaftsforum, rok neuveden)",
-"de": "ca. 40 Mio. EUR für Jahr (Interview mit der Geschäftsführung der KLE-Gruppe, Wirtschaftsforum, Jahr nicht angegeben)",
+"de": "ca. 40 Mio. EUR pro Jahr (Interview mit der Geschäftsführung der KLE-Gruppe, Wirtschaftsforum, Jahr nicht angegeben)",
 "en": "approx. 40 million EUR per year (interview with KLE group management, Wirtschaftsforum, year not stated)"
 },
 "rel": "mixed",
@@ -5617,8 +5617,8 @@
 "lr-pure-systems-gmbh": {
 "legal": {
 "cs": "GmbH (Ditzingen-Heimerdingen u Stuttgartu; založena 2015); sesterská LR Pure Beilngries GmbH (dříve Biersack Aerospace) · soukromá společnost",
-"de": "GmbH (Ditzingen-Heimerdingen bei Stuttgartu; gegründet 2015); Schwester- LR Pure Beilngries GmbH (früher Biersack Aerospace) · Privatgesellschaft",
-"en": "GmbH (Ditzingen-Heimerdingen near Stuttgartu; founded 2015); sister LR Pure Beilngries GmbH (formerly Biersack Aerospace) · private company"
+"de": "GmbH (Ditzingen-Heimerdingen bei Stuttgart; gegründet 2015); Schwester- LR Pure Beilngries GmbH (früher Biersack Aerospace) · Privatgesellschaft",
+"en": "GmbH (Ditzingen-Heimerdingen near Stuttgart; founded 2015); sister LR Pure Beilngries GmbH (formerly Biersack Aerospace) · private company"
 },
 "emp_g": {
 "cs": "50–100 (pásmo, profil zaměstnavatele, neověřeno); přes 50 (agregátor)",
@@ -5712,8 +5712,8 @@
 "mcrt-gmbh": {
 "legal": {
 "cs": "GmbH (MCRT Micro CleanRoom Technology GmbH; Heuchelheim u Gießenu, Hesensko; založena 1999) · soukromá společnost",
-"de": "GmbH (MCRT Micro CleanRoom Technology GmbH; Heuchelheim bei Gießenu, Hessen; gegründet 1999) · Privatgesellschaft",
-"en": "GmbH (MCRT Micro CleanRoom Technology GmbH; Heuchelheim near Gießenu, Hesse; founded 1999) · private company"
+"de": "GmbH (MCRT Micro CleanRoom Technology GmbH; Heuchelheim bei Gießen, Hessen; gegründet 1999) · Privatgesellschaft",
+"en": "GmbH (MCRT Micro CleanRoom Technology GmbH; Heuchelheim near Gießen, Hesse; founded 1999) · private company"
 },
 "emp_g": {
 "cs": "cca 40 (vlastní údaj v profilu Silicon Saxony, rok neuveden)",
@@ -5922,8 +5922,8 @@
 },
 "rev": {
 "cs": "4,41 bil. JPY (skupina, FY2024 do 31. 3. 2025; agregátor, neověřeno)",
-"de": "4,41 bil. JPY (Konzern, GJ2024 bis 31. 3. 2025; Aggregator, unbestätigt)",
-"en": "4.41 bil. JPY (group, FY2024 until 31. 3. 2025; aggregator, unverified)"
+"de": "4,41 Bio. JPY (Konzern, GJ2024 bis 31. 3. 2025; Aggregator, unbestätigt)",
+"en": "4.41 trillion JPY (group, FY2024 until 31. 3. 2025; aggregator, unverified)"
 },
 "rel": "estimated",
 "relraw": "estimated",
@@ -6152,8 +6152,8 @@
 "ovivo-deutschland-gmbh": {
 "legal": {
 "cs": "GmbH (Ditzingen u Stuttgartu) · skupina Ovivo, Montreal (Kanada)",
-"de": "GmbH (Ditzingen bei Stuttgartu) · Konzern Ovivo, Montreal (Kanada)",
-"en": "GmbH (Ditzingen near Stuttgartu) · group Ovivo, Montreal (Kanada)"
+"de": "GmbH (Ditzingen bei Stuttgart) · Konzern Ovivo, Montreal (Kanada)",
+"en": "GmbH (Ditzingen near Stuttgart) · group Ovivo, Montreal (Canada)"
 },
 "rel": "estimated",
 "relraw": "estimated",
@@ -6402,18 +6402,18 @@
 "psg-germany-gmbh": {
 "legal": {
 "cs": "GmbH (Duisburg) – pobočka PSG (Pump Solutions Group), značky Quantex, Almatec aj. · Dover Corporation, Downers Grove, IL (NYSE: DOV) – segment Pumps & Process Solutions",
-"de": "GmbH (Duisburg) – Niederlassung PSG (Pump Solutions Group), Marken Quantex, Almatec u. a. · Dover Corporation, Downers Grove, IL (NYSE: DOV) – segment Pumps & Process Solutions",
-"en": "GmbH (Duisburg) – branch PSG (Pump Solutions Group), brands Quantex, Almatec etc. · Dover Corporation, Downers Grove, IL (NYSE: DOV) – segment Pumps & Process Solutions"
+"de": "GmbH (Duisburg) – Niederlassung PSG (Pump Solutions Group), Marken Quantex, Almatec u. a. · Dover Corporation, Downers Grove, IL (NYSE: DOV) – Segment Pumps & Process Solutions",
+"en": "GmbH (Duisburg) – branch PSG (Pump Solutions Group), brands Quantex, Almatec etc. · Dover Corporation, Downers Grove, IL (NYSE: DOV) – Pumps & Process Solutions segment"
 },
 "emp_g": {
 "cs": "neuveden samostatně; skupina Dover přes 23 000 (vlastní údaj v inzerci, rok neuveden)",
-"de": "nicht separat ausgewiesen; Konzern Dover über 23 000 (eigene Angabe in inzerci, Jahr nicht angegeben)",
-"en": "not reported separately; group Dover over 23 000 (own figure in inzerci, year not stated)"
+"de": "nicht separat ausgewiesen; Konzern Dover über 23 000 (eigene Angabe in Stellenanzeigen, Jahr nicht angegeben)",
+"en": "not reported separately; group Dover over 23 000 (own figure in job adverts, year not stated)"
 },
 "rev": {
 "cs": "neuvedeno samostatně; skupina Dover cca 7 mld. USD ročně (vlastní údaj v inzerci, rok neuveden)",
-"de": "nicht separat ausgewiesen; Konzern Dover ca. 7 Mrd. USD für Jahr (eigene Angabe in inzerci, Jahr nicht angegeben)",
-"en": "not reported separately; group Dover approx. 7 billion USD per year (own figure in inzerci, year not stated)"
+"de": "nicht separat ausgewiesen; Konzern Dover ca. 7 Mrd. USD pro Jahr (eigene Angabe in Stellenanzeigen, Jahr nicht angegeben)",
+"en": "not reported separately; group Dover approx. 7 billion USD per year (own figure in job adverts, year not stated)"
 },
 "rel": "mixed",
 "relraw": "mixed",
@@ -6537,8 +6537,8 @@
 "rikutec-germany-gmbh-co-kg": {
 "legal": {
 "cs": "GmbH & Co. KG (Altenkirchen, Westerwald, Porýní-Falc); skupina vznikla z RIKUTEC Richter Kunststofftechnik GmbH & Co. KG (založena 1986) · rodinná skupina RIKUTEC (5 lokalit celosvětově, vč. Rikutec America)",
-"de": "GmbH & Co. KG (Altenkirchen, Westerwald, Rheinland-Pfalz); Konzern vznikla aus RIKUTEC Richter Kunststofftechnik GmbH & Co. KG (gegründet 1986) · Familienunternehmensgruppe RIKUTEC (5 Standorte weltweit, inkl. Rikutec America)",
-"en": "GmbH & Co. KG (Altenkirchen, Westerwald, Rhineland-Palatinate); group vznikla from RIKUTEC Richter Kunststofftechnik GmbH & Co. KG (founded 1986) · family-owned group RIKUTEC (5 sites worldwide, incl. Rikutec America)"
+"de": "GmbH & Co. KG (Altenkirchen, Westerwald, Rheinland-Pfalz); der Konzern entstand aus RIKUTEC Richter Kunststofftechnik GmbH & Co. KG (gegründet 1986) · Familienunternehmensgruppe RIKUTEC (5 Standorte weltweit, inkl. Rikutec America)",
+"en": "GmbH & Co. KG (Altenkirchen, Westerwald, Rhineland-Palatinate); the group originated from RIKUTEC Richter Kunststofftechnik GmbH & Co. KG (founded 1986) · family-owned group RIKUTEC (5 sites worldwide, incl. Rikutec America)"
 },
 "emp_g": {
 "cs": "přes 245 (skupina RIKUTEC, vlastní údaj v profilu Silicon Saxony, rok neuveden)",
@@ -6557,8 +6557,8 @@
 },
 "emp_g": {
 "cs": "cca 2 000 (skupina celosvětově, z toho 900 v Lucembursku)",
-"de": "ca. 2 000 (Konzern weltweit, davon 900 in Lucembursku)",
-"en": "approx. 2 000 (group worldwide, of which 900 in Lucembursku)"
+"de": "ca. 2 000 (Konzern weltweit, davon 900 in Luxemburg)",
+"en": "approx. 2 000 (group worldwide, of which 900 in Luxembourg)"
 },
 "rev": {
 "cs": "cca 300 mil. EUR (skupina, 2022)",
@@ -6888,7 +6888,7 @@
 "legal": {
 "cs": "AG (akciová společnost, Kahl am Main, Bavorsko), kótovaná ve Frankfurtu (ISIN DE000A1681X5) · veřejně obchodovaná společnost; 2026 refinancování strategickým partnerem v segmentu Solar",
 "de": "AG (Aktiengesellschaft, Kahl am Main, Bayern), börsennotiert in Frankfurt (ISIN DE000A1681X5) · börsennotierte Gesellschaft; 2026 Refinanzierung durch einen strategischen Partner im Segment Solar",
-"en": "AG (stock corporation, Kahl am Main, Bavaria), listed in Frankfurt (ISIN DE000A1681X5) · publicly traded company; 2026 refinancing by and strategic partner in the Solar segment"
+"en": "AG (stock corporation, Kahl am Main, Bavaria), listed in Frankfurt (ISIN DE000A1681X5) · publicly traded company; 2026 refinancing by a strategic partner in the Solar segment"
 },
 "rev": {
 "cs": "48,3 mil. EUR (2025; 2024: 75,9 mil. EUR)",
@@ -6952,8 +6952,8 @@
 },
 "emp_g": {
 "cs": "cca 200 (vlastní údaj v inzerci a profilech, 2025); 180 (2021, tisková zpráva k 30. výročí)",
-"de": "ca. 200 (eigene Angabe in inzerci und profilech, 2025); 180 (2021, Pressemitteilung zum 30. Jubiläum)",
-"en": "approx. 200 (own figure in inzerci and profilech, 2025); 180 (2021, press release for the 30th anniversary)"
+"de": "ca. 200 (eigene Angabe in Stellenanzeigen und Profilen, 2025); 180 (2021, Pressemitteilung zum 30. Jubiläum)",
+"en": "approx. 200 (own figure in job adverts and profiles, 2025); 180 (2021, press release for the 30th anniversary)"
 },
 "rel": "verified",
 "relraw": "verified",
@@ -7027,8 +7027,8 @@
 },
 "emp_g": {
 "cs": "cca 540 v Deggendorfu, Plzni a Freibergu (vlastní profil vystavovatele Cleanzone, rok neuveden)",
-"de": "ca. 540 in Deggendorfu, Plzni und Freibergu (eigenes Profil vystavovatele Cleanzone, Jahr nicht angegeben)",
-"en": "approx. 540 in Deggendorfu, Plzni and Freibergu (own profile vystavovatele Cleanzone, year not stated)"
+"de": "ca. 540 in Deggendorf, Pilsen und Freiberg (eigenes Ausstellerprofil Cleanzone, Jahr nicht angegeben)",
+"en": "approx. 540 in Deggendorf, Pilsen and Freiberg (own exhibitor profile Cleanzone, year not stated)"
 },
 "rel": "verified",
 "relraw": "verified",
@@ -7077,18 +7077,18 @@
 "takenaka-europe-gmbh": {
 "legal": {
 "cs": "GmbH (Düsseldorf, HRB 4453; založena 1973) – evropská centrála s pobočkami ve 13 zemích (vč. Slovenska, Polska, Maďarska) · Takenaka Corporation, Ósaka (Japonsko), rodinná skupina (zakladatelská rodina)",
-"de": "GmbH (Düsseldorf, HRB 4453; gegründet 1973) – europäische Zentrale mit Niederlassungen in 13 Ländern (inkl. Slowakei, Polen, Ungarn) · Takenaka Corporation, Ósaka (Japan), Familienkonzern (Gründerfamilie)",
-"en": "GmbH (Düsseldorf, HRB 4453; founded 1973) – European headquarters with branches in 13 countries (incl. Slovakia, Poland, Hungary) · Takenaka Corporation, Ósaka (Japan), family-owned group (founding family)"
+"de": "GmbH (Düsseldorf, HRB 4453; gegründet 1973) – europäische Zentrale mit Niederlassungen in 13 Ländern (inkl. Slowakei, Polen, Ungarn) · Takenaka Corporation, Osaka (Japan), Familienkonzern (Gründerfamilie)",
+"en": "GmbH (Düsseldorf, HRB 4453; founded 1973) – European headquarters with branches in 13 countries (incl. Slovakia, Poland, Hungary) · Takenaka Corporation, Osaka (Japan), family-owned group (founding family)"
 },
 "emp_g": {
 "cs": "cca 600 v Evropě, z toho 90 v Düsseldorfu, Frankfurtu a Hamburku (rozhovor s vedením, EME Outlook, rok neuveden); skupina Takenaka cca 7 500 (starší údaj)",
-"de": "ca. 600 in Europa, davon 90 in Düsseldorfu, Frankfurt und Hamburku (Interview mit der Geschäftsführung, EME Outlook, Jahr nicht angegeben); Konzern Takenaka ca. 7 500 (ältere Angabe)",
-"en": "approx. 600 in Europe, of which 90 in Düsseldorfu, Frankfurt and Hamburku (interview with management, EME Outlook, year not stated); group Takenaka approx. 7 500 (older figure)"
+"de": "ca. 600 in Europa, davon 90 in Düsseldorf, Frankfurt und Hamburg (Interview mit der Geschäftsführung, EME Outlook, Jahr nicht angegeben); Konzern Takenaka ca. 7 500 (ältere Angabe)",
+"en": "approx. 600 in Europe, of which 90 in Düsseldorf, Frankfurt and Hamburg (interview with management, EME Outlook, year not stated); group Takenaka approx. 7 500 (older figure)"
 },
 "rev": {
 "cs": "neuvedeno samostatně; slovenská pobočka uvádí pásmo 50–300 mil. EUR (2024)",
 "de": "nicht separat ausgewiesen; slowakische Niederlassung nennt Größenklasse 50–300 Mio. EUR (2024)",
-"en": "not reported separately; Slovak branch states and band 50–300 million EUR (2024)"
+"en": "not reported separately; Slovak branch states a band 50–300 million EUR (2024)"
 },
 "rel": "mixed",
 "relraw": "mixed",
@@ -7112,8 +7112,8 @@
 "tegraic-b-v": {
 "legal": {
 "cs": "B.V. (Eindhoven, Nizozemsko) – společný podnik ElectraIC a ATEK MIDAS · joint venture ElectraIC a ATEK MIDAS (Turecko) – podle vlastního profilu",
-"de": "B.V. (Eindhoven, Niederlande) – gemeinsam Unternehmen ElectraIC und ATEK MIDAS · joint venture ElectraIC und ATEK MIDAS (Turecko) – laut eigenen Profil",
-"en": "B.V. (Eindhoven, Netherlands) – joint enterprise ElectraIC and ATEK MIDAS · joint venture ElectraIC and ATEK MIDAS (Turecko) – per own profile"
+"de": "B.V. (Eindhoven, Niederlande) – gemeinsam Unternehmen ElectraIC und ATEK MIDAS · joint venture ElectraIC und ATEK MIDAS (Türkei) – laut eigenen Profil",
+"en": "B.V. (Eindhoven, Netherlands) – joint enterprise ElectraIC and ATEK MIDAS · joint venture ElectraIC and ATEK MIDAS (Turkey) – per own profile"
 },
 "rel": "estimated",
 "relraw": "estimated",
@@ -7147,8 +7147,8 @@
 "tofwerk-ag": {
 "legal": {
 "cs": "AG (Thun/Gwatt, Švýcarsko; CHE-109.807.630; založena 2002) · Bruker Corporation, Billerica, MA (NASDAQ: BRKR) – akvizice oznámena v lednu 2026",
-"de": "AG (Thun/Gwatt, Schweiz; CHE-109.807.630; gegründet 2002) · Bruker Corporation, Billerica, MA (NASDAQ: BRKR) – Übernahme angekündigt in lednu 2026",
-"en": "AG (Thun/Gwatt, Switzerland; CHE-109.807.630; founded 2002) · Bruker Corporation, Billerica, MA (NASDAQ: BRKR) – acquisition announced in lednu 2026"
+"de": "AG (Thun/Gwatt, Schweiz; CHE-109.807.630; gegründet 2002) · Bruker Corporation, Billerica, MA (NASDAQ: BRKR) – Übernahme angekündigt im Januar 2026",
+"en": "AG (Thun/Gwatt, Switzerland; CHE-109.807.630; founded 2002) · Bruker Corporation, Billerica, MA (NASDAQ: BRKR) – acquisition announced in January 2026"
 },
 "emp_g": {
 "cs": "51–200 (pásmo, agregátor, neověřeno)",
@@ -7167,8 +7167,8 @@
 "toyo-tanso-germany-gmbh-ttg": {
 "legal": {
 "cs": "GmbH (Německo) – evropská dceřiná společnost (v Evropě též GTD Graphit Technologie GmbH) · Toyo Tanso Co., Ltd., Ósaka (TSE: 5310)",
-"de": "GmbH (Deutschland) – europäische Tochtergesellschaft (in Europa auch GTD Graphit Technologie GmbH) · Toyo Tanso Co., Ltd., Ósaka (TSE: 5310)",
-"en": "GmbH (Germany) – European subsidiary (in Europe also GTD Graphit Technologie GmbH) · Toyo Tanso Co., Ltd., Ósaka (TSE: 5310)"
+"de": "GmbH (Deutschland) – europäische Tochtergesellschaft (in Europa auch GTD Graphit Technologie GmbH) · Toyo Tanso Co., Ltd., Osaka (TSE: 5310)",
+"en": "GmbH (Germany) – European subsidiary (in Europe also GTD Graphit Technologie GmbH) · Toyo Tanso Co., Ltd., Osaka (TSE: 5310)"
 },
 "emp_g": {
 "cs": "neuveden samostatně; skupina Toyo Tanso cca 1 680–1 785 (2024/25, finanční datové služby)",
@@ -7282,13 +7282,13 @@
 "vacom-vakuum-komponenten-messtechnik-gmb": {
 "legal": {
 "cs": "GmbH (Großlöbichau u Jeny, Durynsko), založena 1992 · rodinná firma vedená vlastníky (druhá generace)",
-"de": "GmbH (Großlöbichau bei Jeny, Thüringen), gegründet 1992 · Familienunternehmen inhabergeführt (zweite Generation)",
-"en": "GmbH (Großlöbichau near Jeny, Thuringia), founded 1992 · family-owned company owner-managed (second generation)"
+"de": "GmbH (Großlöbichau bei Jena, Thüringen), gegründet 1992 · Familienunternehmen inhabergeführt (zweite Generation)",
+"en": "GmbH (Großlöbichau near Jena, Thuringia), founded 1992 · family-owned company owner-managed (second generation)"
 },
 "emp_g": {
 "cs": "cca 370 + 53 učňů (4/2021, firemní profil); cca 450 (údaj zaměstnavatele v inzerátu, 2026)",
 "de": "ca. 370 + 53 Auszubildende (4/2021, Firmenprofil); ca. 450 (Arbeitgeberangabe in der Stellenanzeige, 2026)",
-"en": "approx. 370 + 53 apprentices (4/2021, company profile); approx. 450 (employer'with figure in and job advertisement, 2026)"
+"en": "approx. 370 + 53 apprentices (4/2021, company profile); approx. 450 (employer's figure in a job advertisement, 2026)"
 },
 "rel": "mixed",
 "relraw": "mixed",
@@ -7492,13 +7492,13 @@
 "weiss-klimatechnik-gmbh": {
 "legal": {
 "cs": "GmbH (Reiskirchen-Lindenstruth u Gießenu, Hesensko); součást Weiss Technik / Weiss Group · Schunk Group, Heuchelheim (od 1978)",
-"de": "GmbH (Reiskirchen-Lindenstruth bei Gießenu, Hessen); Teil von Weiss Technik / Weiss Group · Schunk Group, Heuchelheim (seit 1978)",
-"en": "GmbH (Reiskirchen-Lindenstruth near Gießenu, Hesse); part of Weiss Technik / Weiss Group · Schunk Group, Heuchelheim (since 1978)"
+"de": "GmbH (Reiskirchen-Lindenstruth bei Gießen, Hessen); Teil von Weiss Technik / Weiss Group · Schunk Group, Heuchelheim (seit 1978)",
+"en": "GmbH (Reiskirchen-Lindenstruth near Gießen, Hesse); part of Weiss Technik / Weiss Group · Schunk Group, Heuchelheim (since 1978)"
 },
 "emp_g": {
 "cs": "dobrých 250 v Reiskirchenu (oborový článek haustechnikdialog, rok neuveden); skupina Schunk přes 7 000 (tamtéž)",
 "de": "gut 250 in Reiskirchen (Fachartikel haustechnikdialog, Jahr nicht angegeben); Konzern Schunk über 7 000 (ebenda)",
-"en": "and good 250 in Reiskirchen (trade article haustechnikdialog, year not stated); group Schunk over 7 000 (ibid.)"
+"en": "a good 250 in Reiskirchen (trade article haustechnikdialog, year not stated); group Schunk over 7 000 (ibid.)"
 },
 "rel": "mixed",
 "relraw": "mixed",
@@ -7532,8 +7532,8 @@
 "won-ik-quartz-europe-gmbh": {
 "legal": {
 "cs": "GmbH (Geesthacht u Hamburku; založena v 50. letech jako Westdeutsche Quarzschmelze) · WONIK QnC Corporation, Gumi (Jižní Korea; KOSDAQ: 074600) – skupina WONIK",
-"de": "GmbH (Geesthacht bei Hamburku; gegründet in 50. letech als Westdeutsche Quarzschmelze) · WONIK QnC Corporation, Gumi (Südkorea; KOSDAQ: 074600) – Konzern WONIK",
-"en": "GmbH (Geesthacht near Hamburku; founded in 50. letech as Westdeutsche Quarzschmelze) · WONIK QnC Corporation, Gumi (South Korea; KOSDAQ: 074600) – group WONIK"
+"de": "GmbH (Geesthacht bei Hamburg; gegründet in den 1950er Jahren als Westdeutsche Quarzschmelze) · WONIK QnC Corporation, Gumi (Südkorea; KOSDAQ: 074600) – Konzern WONIK",
+"en": "GmbH (Geesthacht near Hamburg; founded in the 1950s as Westdeutsche Quarzschmelze) · WONIK QnC Corporation, Gumi (South Korea; KOSDAQ: 074600) – group WONIK"
 },
 "emp_g": {
 "cs": "neuveden samostatně; skupina Wonik QnC cca 1 200 (2025, databáze EMIS)",

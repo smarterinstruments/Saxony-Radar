@@ -807,8 +807,8 @@
 },
 "emp_g": {
 "cs": ">250 (EPME v Evropě a Izraeli); >19 000 (EBARA Corporation celosvětově)",
-"de": ">250 (EPME in Europa und Izraeli); >19 000 (EBARA Corporation weltweit)",
-"en": ">250 (EPME in Europe and Izraeli); >19 000 (EBARA Corporation worldwide)"
+"de": ">250 (EPME in Europa und Israel); >19 000 (EBARA Corporation weltweit)",
+"en": ">250 (EPME in Europe and Israel); >19 000 (EBARA Corporation worldwide)"
 },
 "rev": {
 "cs": "~4,7 mld. EUR ročně (EBARA Corporation)",
@@ -1042,8 +1042,8 @@
 "kontron-ais-gmbh": {
 "legal": {
 "cs": "GmbH (HRB 26860 Dresden; od 11/2019 součást Kontron AG / dříve S&T Group) · Kontron AG (Linec, kotovaná); založena 1990 jako AIS Automation Dresden",
-"de": "GmbH (HRB 26860 Dresden; seit 11/2019 Teil von Kontron AG / früher S&T Group) · Kontron AG (Linec, börsennotiert); gegründet 1990 als AIS Automation Dresden",
-"en": "GmbH (HRB 26860 Dresden; since 11/2019 part of Kontron AG / formerly S&T Group) · Kontron AG (Linec, listed); founded 1990 as AIS Automation Dresden"
+"de": "GmbH (HRB 26860 Dresden; seit 11/2019 Teil von Kontron AG / früher S&T Group) · Kontron AG (Linz, börsennotiert); gegründet 1990 als AIS Automation Dresden",
+"en": "GmbH (HRB 26860 Dresden; since 11/2019 part of Kontron AG / formerly S&T Group) · Kontron AG (Linz, listed); founded 1990 as AIS Automation Dresden"
 },
 "emp_by": {
 "cs": ">250 (sídlo Drážďany)",
@@ -1893,7 +1893,7 @@
 "legal": {
 "cs": "GmbH (založena 2011; německá dcera Critical Manufacturing S.A., Maia/Porto, Portugalsko) · Critical Manufacturing S.A. (Maia/Porto) – od 8/2018 dceřiná společnost ASMPT (ASM Pacific Technology, Hongkong); kancelář v Drážďanech od 2014 v NanoelektronikZentrumDresden",
 "de": "GmbH (gegründet 2011; deutsche Tochter Critical Manufacturing S.A., Maia/Porto, Portugal) · Critical Manufacturing S.A. (Maia/Porto) – seit 8/2018 Tochtergesellschaft ASMPT (ASM Pacific Technology, Hongkong); Büro in Dresden seit 2014 in NanoelektronikZentrumDresden",
-"en": "GmbH (founded 2011; German subsidiary Critical Manufacturing S.A., Maia/Porto, Portugal) · Critical Manufacturing S.A. (Maia/Porto) – since 8/2018 subsidiary ASMPT (ASM Pacific Technology, Hongkong); office in Dresden since 2014 in NanoelektronikZentrumDresden"
+"en": "GmbH (founded 2011; German subsidiary Critical Manufacturing S.A., Maia/Porto, Portugal) · Critical Manufacturing S.A. (Maia/Porto) – since 8/2018 subsidiary ASMPT (ASM Pacific Technology, Hong Kong); office in Dresden since 2014 in NanoelektronikZentrumDresden"
 },
 "emp_by": {
 "cs": "<50 nebo <10 mil. EUR (pásmo Silicon Saxony; počet v Drážďanech nezveřejněn)",
@@ -4637,8 +4637,8 @@
 "dream-chip-technologies-gmbh": {
 "legal": {
 "cs": "GmbH (Garbsen u Hannoveru; založena 1990 jako Sican, od 2010 management buy-out) · Tessolve Semiconductor (Indie) – akvizice oznámena v listopadu 2024",
-"de": "GmbH (Garbsen bei Hannover; gegründet 1990 als Sican, seit 2010 management buy-out) · Tessolve Semiconductor (Indie) – Übernahme angekündigt im November 2024",
-"en": "GmbH (Garbsen near Hanover; founded 1990 as Sican, since 2010 management buy-out) · Tessolve Semiconductor (Indie) – acquisition announced in November 2024"
+"de": "GmbH (Garbsen bei Hannover; gegründet 1990 als Sican, seit 2010 management buy-out) · Tessolve Semiconductor (Indien) – Übernahme angekündigt im November 2024",
+"en": "GmbH (Garbsen near Hanover; founded 1990 as Sican, since 2010 management buy-out) · Tessolve Semiconductor (India) – acquisition announced in November 2024"
 },
 "emp_g": {
 "cs": "více než 120 inženýrů v Německu a Nizozemsku (vlastní profil v katalogu Design & Reuse, rok neuveden); 74 (agregátor, neověřeno)",
@@ -5452,8 +5452,8 @@
 "lam-research-salzburg-gmbh": {
 "legal": {
 "cs": "GmbH (Salcburk, Rakousko) – vývojové/kompetenční centrum · Lam Research Corporation, Fremont, CA (NASDAQ: LRCX)",
-"de": "GmbH (Salcburk, Österreich) – Entwicklungs-/Kompetenzzentrum · Lam Research Corporation, Fremont, CA (NASDAQ: LRCX)",
-"en": "GmbH (Salcburk, Austria) – development/competence centre · Lam Research Corporation, Fremont, CA (NASDAQ: LRCX)"
+"de": "GmbH (Salzburg, Österreich) – Entwicklungs-/Kompetenzzentrum · Lam Research Corporation, Fremont, CA (NASDAQ: LRCX)",
+"en": "GmbH (Salzburg, Austria) – development/competence centre · Lam Research Corporation, Fremont, CA (NASDAQ: LRCX)"
 },
 "emp_g": {
 "cs": "neuveden samostatně; skupina Lam Research cca 19 000 (k 29. 6. 2025)",
@@ -6552,8 +6552,8 @@
 "rotarex-ceodeux-s-a": {
 "legal": {
 "cs": "S.A. (Lucembursko; Rotarex SA, RCS B30984, Roost) · rodinná skupina Rotarex, Lucembursko, založena 1922",
-"de": "S.A. (Lucembursko; Rotarex SA, RCS B30984, Roost) · Familienunternehmensgruppe Rotarex, Lucembursko, gegründet 1922",
-"en": "S.A. (Lucembursko; Rotarex SA, RCS B30984, Roost) · family-owned group Rotarex, Lucembursko, founded 1922"
+"de": "S.A. (Luxemburg; Rotarex SA, RCS B30984, Roost) · Familienunternehmensgruppe Rotarex, Luxemburg, gegründet 1922",
+"en": "S.A. (Luxembourg; Rotarex SA, RCS B30984, Roost) · family-owned group Rotarex, Luxembourg, founded 1922"
 },
 "emp_g": {
 "cs": "cca 2 000 (skupina celosvětově, z toho 900 v Lucembursku)",

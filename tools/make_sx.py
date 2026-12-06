@@ -319,7 +319,7 @@ if os.path.exists(ECOF):
         if e: m['eco']=e; _n+=1
     print('economics attached',_n,'of',len(members))
     src.append(["Ekonomické údaje: veřejné zdroje (profily členů Silicon Saxony – velikostní pásma, výroční zprávy, firemní weby, rejstříky, tiskové zprávy; rešerše CNSC) / Wirtschaftsdaten: öffentliche Quellen (Silicon-Saxony-Mitgliederprofile – Größenklassen, Geschäftsberichte, Unternehmenswebsites, Register, Pressemitteilungen; CNSC-Recherche)","https://silicon-saxony.de/mitglieder/"])
-import news_rewords; news_rewords.apply(N); news_rewords.check(N); news_rewords.apply(EV); news_rewords.check(EV, "events")  # persons -> functions (radars never name persons)
+import news_rewords; news_rewords.apply(N); news_rewords.check(N); news_rewords.apply(EV); news_rewords.check(EV, "events"); news_rewords.apply(members); news_rewords.check(members, "members")  # persons -> functions (radars never name persons)
 d={"meta":meta,"segments":SEG,"rings":pilot['rings'],"types":TYPES,"sourcesKinds":SRCK,"members":members,"centres":[],"news":N,"events":EV,"sources":src}
 json.dump(d,open('data/radar_sx.json','w'),ensure_ascii=False)
 print('members',len(members),cnt.most_common(),'news',len(N),'events',len(EV))

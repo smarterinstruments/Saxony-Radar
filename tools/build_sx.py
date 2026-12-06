@@ -303,6 +303,8 @@ function ecoHtml(m){ const t=ECOT[LANG]||ECOT.en; const e=m.eco; const v=o=>o?(o
 """
 T=T.replace("function renderAll() {",ECO_JS+"function renderAll() {",1)
 T=T.replace("</style>",".eco{margin:4px 0 6px;font-size:12.5px}.eco summary{cursor:pointer;color:var(--accent);font-weight:600;list-style:none}.eco summary::before{content:'+ ';}.eco[open] summary::before{content:'– ';}.eco dl{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:3px 8px;margin:6px 0 0;align-items:start}.eco dt{color:var(--muted);line-height:1.3}.eco dd{margin:0;min-width:0;overflow-wrap:anywhere;line-height:1.3;font-variant-numeric:tabular-nums}.eco-src{margin:6px 0 0;color:var(--muted);font-size:11.5px;line-height:1.35}.eco-src span{font-weight:600}.chip.eco-rel{margin-left:6px;font-weight:500}.chip.eco-rel.verified{color:var(--ok,#1a7f37);border:1px solid var(--ok,#1a7f37);background:transparent}.chip.eco-rel.estimated,.chip.eco-rel.mixed{color:var(--warn);border:1px solid var(--warn);background:transparent}\n</style>",1)
+# ---- phones: the title wraps (the template keeps it on one line, which widened the page beyond the viewport) ----
+T=T.replace("</style>","@media(max-width:700px){#h1t{white-space:normal!important}.eyebrow{flex-wrap:wrap;letter-spacing:.12em}}\n</style>",1)
 assert 'renderMap();' in T and 'id="p-map"' in T and "'map','news'" in T
 
 # --- geographic map block at the top of the Overview (organisations per city, Chips Act layers, critical nodes) ---

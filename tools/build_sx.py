@@ -1,5 +1,9 @@
 import json, re
 d=json.load(open('data/radar_sx.json'))
+import os, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from geo_block import GEO_CSS, GEO_HTML, GEO_JS   # geographic map at the top of the Overview (data/geo.json from the radar-builder's gen_geo.mjs)
+if os.path.exists('data/geo.json'): d['geo']=json.load(open('data/geo.json',encoding='utf-8'))
 L=open('tools/template.html',encoding='utf-8').read().split('\n')
 def idx(prefix,start=0):
     for i in range(start,len(L)):
@@ -301,6 +305,18 @@ T=T.replace("function renderAll() {",ECO_JS+"function renderAll() {",1)
 T=T.replace("</style>",".eco{margin:4px 0 6px;font-size:12.5px}.eco summary{cursor:pointer;color:var(--accent);font-weight:600;list-style:none}.eco summary::before{content:'+ ';}.eco[open] summary::before{content:'– ';}.eco dl{display:grid;grid-template-columns:6.4em minmax(0,1fr);gap:3px 8px;margin:6px 0 0;align-items:start}.eco dt{color:var(--muted);line-height:1.3}.eco dd{margin:0;min-width:0;overflow-wrap:anywhere;line-height:1.3;font-variant-numeric:tabular-nums}.eco-src{margin:6px 0 0;color:var(--muted);font-size:11.5px;line-height:1.35}.eco-src span{font-weight:600}.chip.eco-rel{margin-left:6px;font-weight:500}.chip.eco-rel.verified{color:var(--ok,#1a7f37);border:1px solid var(--ok,#1a7f37);background:transparent}.chip.eco-rel.estimated,.chip.eco-rel.mixed{color:var(--warn);border:1px solid var(--warn);background:transparent}\n</style>",1)
 assert 'renderMap();' in T and 'id="p-map"' in T and "'map','news'" in T
 
+# --- geographic map block at the top of the Overview (organisations per city, Chips Act layers, critical nodes) ---
+OLD_STATS='    <div class="stats" id="stats"></div>'
+assert T.count(OLD_STATS)==1
+T=T.replace(OLD_STATS, GEO_HTML+OLD_STATS,1)
+T=T.replace("</style>",GEO_CSS+"</style>",1)
+T=T.replace("function renderAll() {",GEO_JS+"function renderAll() {",1)
+assert T.count("renderAbout(); renderMap(); }")==1
+T=T.replace("renderAbout(); renderMap(); }","renderAbout(); renderMap(); renderGeo(); }",1)
+assert T.count(OLD_RUN)==1
+T=T.replace(OLD_RUN,"""    document.querySelectorAll('#geoSvg g.cty').forEach(g => { if (!words.length){ g.classList.remove('qdim'); return; } const c = (typeof GCL !== 'undefined' && GCL[+g.dataset.i]) || {ids: []}; const hit = c.ids.some(id => { const m = memById[id]; const n = m && last[m.id]; const txt = norm(m ? [m.n, m.short, m.city, m.code, m.cs, m.en, m.de, n && n.cs, n && n.en, n && n.de].filter(Boolean).join(' ') : ''); return words.every(w => txt.includes(w)); }); g.classList.toggle('qdim', !hit); });
+"""+OLD_RUN,1)
+assert 'renderGeo(); }' in T and 'id="geo"' in T
 # --- hub breadcrumb (Global and EU Semiconductor Value Chain Radar > country card > this radar) ---
 T=T.replace('<div class="eyebrow" id="eyebrow"></div>','<nav class="crumbs" id="crumbs" aria-label="Breadcrumb"></nav>\n      <div class="eyebrow" id="eyebrow"></div>',1)
 T=T.replace("</style>",".crumbs{font-size:12.5px;color:var(--muted);margin:0 0 10px;display:flex;flex-wrap:wrap;gap:6px;align-items:center}.crumbs a{color:var(--blue);text-decoration:none;border-bottom:1px solid transparent}.crumbs a:hover{border-bottom-color:var(--blue)}.crumbs span.sep{opacity:.6}\n</style>",1)
